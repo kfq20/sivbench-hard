@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Data files
+videos/
+*.mp4
+*.avi
+*.mov
+
+# Results and temporary files
+*_temp.json
+*_results_temp.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Personal config files (create config.py for local settings)
+config_local.py
+secrets.py
+.env

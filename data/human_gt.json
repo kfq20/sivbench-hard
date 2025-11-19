@@ -1,0 +1,1405 @@
+{
+  "total_questions": 200,
+  "answers": [
+    {
+      "question_id": 0,
+      "video_file": "video_000.mp4",
+      "question": "为什么他们会在这种情况下拥抱呢？",
+      "correct_answer": 3,
+      "correct_option": "因为他们被眼前的美丽景色所震撼。"
+    },
+    {
+      "question_id": 1,
+      "video_file": "video_001.mp4",
+      "question": "裁判的判罚是否合理？",
+      "correct_answer": 1,
+      "correct_option": "完全合理。"
+    },
+    {
+      "question_id": 2,
+      "video_file": "video_002.mp4",
+      "question": "该视频出现在什么时间段？",
+      "correct_answer": 2,
+      "correct_option": "下午。"
+    },
+    {
+      "question_id": 3,
+      "video_file": "video_003.mp4",
+      "question": "为什么他们都穿着衣服？",
+      "correct_answer": 0,
+      "correct_option": "他们正在参加一个正式活动。"
+    },
+    {
+      "question_id": 4,
+      "video_file": "video_004.mp4",
+      "question": "宝宝几个月了？",
+      "correct_answer": 2,
+      "correct_option": "大约九到十个月。"
+    },
+    {
+      "question_id": 5,
+      "video_file": "video_005.mp4",
+      "question": "他们以后还会去日本旅游吗？",
+      "correct_answer": 4,
+      "correct_option": "他们明年可能会去日本旅行。"
+    },
+    {
+      "question_id": 6,
+      "video_file": "video_006.mp4",
+      "question": "背景音乐的情绪是怎样的？",
+      "correct_answer": 3,
+      "correct_option": "戏剧性且紧张"
+    },
+    {
+      "question_id": 7,
+      "video_file": "video_007.mp4",
+      "question": "你觉得两个人谁更强呢？",
+      "correct_answer": 1,
+      "correct_option": "左边的人显得更强。"
+    },
+    {
+      "question_id": 8,
+      "video_file": "video_008.mp4",
+      "question": "床上的病人是不是很痛苦？",
+      "correct_answer": 1,
+      "correct_option": "他们的情况稳定。"
+    },
+    {
+      "question_id": 9,
+      "video_file": "video_009.mp4",
+      "question": "这次沟通能否达到预期目的？",
+      "correct_answer": 3,
+      "correct_option": "不可能有任何收获。"
+    },
+    {
+      "question_id": 10,
+      "video_file": "video_010.mp4",
+      "question": "为什么第一位发言者不礼貌？",
+      "correct_answer": 0,
+      "correct_option": "第二个发言者有可能侵犯了第一个发言者的利益。"
+    },
+    {
+      "question_id": 11,
+      "video_file": "video_011.mp4",
+      "question": "两个女人之间的关系",
+      "correct_answer": 2,
+      "correct_option": "母亲和女儿"
+    },
+    {
+      "question_id": 12,
+      "video_file": "video_012.mp4",
+      "question": "他们为什么要追另一个人？",
+      "correct_answer": 1,
+      "correct_option": "他侮辱了他们的朋友。"
+    },
+    {
+      "question_id": 13,
+      "video_file": "video_013.mp4",
+      "question": "这个视频里出现了多少人？",
+      "correct_answer": 0,
+      "correct_option": "8"
+    },
+    {
+      "question_id": 14,
+      "video_file": "video_014.mp4",
+      "question": "视频中的人最有可能来自哪个地区？",
+      "correct_answer": 4,
+      "correct_option": "东南亚"
+    },
+    {
+      "question_id": 15,
+      "video_file": "video_015.mp4",
+      "question": "男人为什么不穿鞋？",
+      "correct_answer": 2,
+      "correct_option": "这是领导的特权。"
+    },
+    {
+      "question_id": 16,
+      "video_file": "video_016.mp4",
+      "question": "当一个男人说他把她当作女朋友时，这是否表明他相信？",
+      "correct_answer": 2,
+      "correct_option": "表示一种怀疑的态度。"
+    },
+    {
+      "question_id": 17,
+      "video_file": "video_017.mp4",
+      "question": "这两个人之间可能是什么关系？",
+      "correct_answer": 2,
+      "correct_option": "兄弟姐妹"
+    },
+    {
+      "question_id": 18,
+      "video_file": "video_018.mp4",
+      "question": "白衣男孩似乎对红衣孩子揪耳朵感到愤怒？",
+      "correct_answer": 3,
+      "correct_option": "他看起来很惊讶，但并不生气。"
+    },
+    {
+      "question_id": 19,
+      "video_file": "video_019.mp4",
+      "question": "孩子为什么会突然摔倒？",
+      "correct_answer": 1,
+      "correct_option": "孩子们在玩耍时有时会失去平衡。"
+    },
+    {
+      "question_id": 20,
+      "video_file": "video_020.mp4",
+      "question": "人们喜欢这种模仿吗？",
+      "correct_answer": 3,
+      "correct_option": "大多数人都觉得无法接受；太无聊了。"
+    },
+    {
+      "question_id": 21,
+      "video_file": "video_021.mp4",
+      "question": "您认为印度人的普遍素质如何？",
+      "correct_answer": 3,
+      "correct_option": "种姓制度导致低种姓印度人的素质普遍较低。"
+    },
+    {
+      "question_id": 22,
+      "video_file": "video_022.mp4",
+      "question": "有多少支队伍参加比赛？",
+      "correct_answer": 1,
+      "correct_option": "五。"
+    },
+    {
+      "question_id": 23,
+      "video_file": "video_023.mp4",
+      "question": "他们可能在做什么？",
+      "correct_answer": 4,
+      "correct_option": "拍摄。"
+    },
+    {
+      "question_id": 24,
+      "video_file": "video_024.mp4",
+      "question": "穿牛仔夹克的女人在哪里工作？",
+      "correct_answer": 0,
+      "correct_option": "一家咖啡店。"
+    },
+    {
+      "question_id": 25,
+      "video_file": "video_025.mp4",
+      "question": "孩子们是不是感觉很幸福？",
+      "correct_answer": 0,
+      "correct_option": "他们没有任何感觉。"
+    },
+    {
+      "question_id": 26,
+      "video_file": "video_026.mp4",
+      "question": "当红衣女子出现时，男子有何反应？",
+      "correct_answer": 3,
+      "correct_option": "他看起来很惊讶。"
+    },
+    {
+      "question_id": 27,
+      "video_file": "video_027.mp4",
+      "question": "黑衬衫男子因用工具触碰他而被击中后会发生什么？",
+      "correct_answer": 0,
+      "correct_option": "他会报复。"
+    },
+    {
+      "question_id": 28,
+      "video_file": "video_028.mp4",
+      "question": "客户最后会下订单吗？",
+      "correct_answer": 2,
+      "correct_option": "不，他们没有订购就离开了。"
+    },
+    {
+      "question_id": 29,
+      "video_file": "video_029.mp4",
+      "question": "当你见到一个许久未见的朋友时，你讨论的第一件事是什么？",
+      "correct_answer": 0,
+      "correct_option": "家庭"
+    },
+    {
+      "question_id": 30,
+      "video_file": "video_030.mp4",
+      "question": "商场里的女员工在与黑衬衫人交流时是什么态度？",
+      "correct_answer": 2,
+      "correct_option": "友好和包容。"
+    },
+    {
+      "question_id": 31,
+      "video_file": "video_031.mp4",
+      "question": "这两个人可能来自哪个国家？",
+      "correct_answer": 4,
+      "correct_option": "泰国"
+    },
+    {
+      "question_id": 32,
+      "video_file": "video_032.mp4",
+      "question": "视频的主题是否明确？",
+      "correct_answer": 0,
+      "correct_option": "不清楚，我完全困惑了。"
+    },
+    {
+      "question_id": 33,
+      "video_file": "video_033.mp4",
+      "question": "女性吃饭时会感到恶心吗？",
+      "correct_answer": 1,
+      "correct_option": "不，这取决于食物。"
+    },
+    {
+      "question_id": 34,
+      "video_file": "video_034.mp4",
+      "question": "面对妈妈的责任，爷爷的反应是什么？",
+      "correct_answer": 1,
+      "correct_option": "他再也无法保护自己的孙子了。"
+    },
+    {
+      "question_id": 35,
+      "video_file": "video_035.mp4",
+      "question": "学生被教练批评后会有什么反应？",
+      "correct_answer": 1,
+      "correct_option": "他们可能会受到启发来提高自己的技能。"
+    },
+    {
+      "question_id": 36,
+      "video_file": "video_036.mp4",
+      "question": "什么线索表明这可能是毕业季节？",
+      "correct_answer": 1,
+      "correct_option": "当学生穿着配套的礼服时。"
+    },
+    {
+      "question_id": 37,
+      "video_file": "video_037.mp4",
+      "question": "如果黑衣女子直接说出问题会怎样？",
+      "correct_answer": 1,
+      "correct_option": "对于所有相关人员来说，情况都会变得更加复杂。"
+    },
+    {
+      "question_id": 38,
+      "video_file": "video_038.mp4",
+      "question": "视频好像是在哪里拍摄的？",
+      "correct_answer": 4,
+      "correct_option": "在一个体育馆里。"
+    },
+    {
+      "question_id": 39,
+      "video_file": "video_039.mp4",
+      "question": "如果教练对球员不严格的话会发生什么？",
+      "correct_answer": 4,
+      "correct_option": "球员不会取得重大进步。"
+    },
+    {
+      "question_id": 40,
+      "video_file": "video_040.mp4",
+      "question": "你有经历过这样浪漫的事情吗？",
+      "correct_answer": 0,
+      "correct_option": "我希望我有！"
+    },
+    {
+      "question_id": 41,
+      "video_file": "video_041.mp4",
+      "question": "小老鼠的行为表达了什么样的情感？",
+      "correct_answer": 1,
+      "correct_option": "悲伤、孤独"
+    },
+    {
+      "question_id": 42,
+      "video_file": "video_042.mp4",
+      "question": "肌肉发达的人臂力一定很强吗？",
+      "correct_answer": 4,
+      "correct_option": "肌肉大小并不总是表明力量。"
+    },
+    {
+      "question_id": 43,
+      "video_file": "video_043.mp4",
+      "question": "如果另一个人不断往她的杯子里倒水，这位女士会怎么做？",
+      "correct_answer": 0,
+      "correct_option": "她可能会骂他。"
+    },
+    {
+      "question_id": 44,
+      "video_file": "video_044.mp4",
+      "question": "中国人喜欢橄榄球吗？",
+      "correct_answer": 1,
+      "correct_option": "不，他们觉得这太暴力了！"
+    },
+    {
+      "question_id": 45,
+      "video_file": "video_045.mp4",
+      "question": "经理向员工扔了什么？",
+      "correct_answer": 4,
+      "correct_option": "地上有一块石头。"
+    },
+    {
+      "question_id": 46,
+      "video_file": "video_046.mp4",
+      "question": "这里的教练指的是什么？",
+      "correct_answer": 3,
+      "correct_option": "它指的是担任领导职务的人。"
+    },
+    {
+      "question_id": 47,
+      "video_file": "video_047.mp4",
+      "question": "购买昂贵的钻戒还有价值吗？",
+      "correct_answer": 0,
+      "correct_option": "理性的消费者不会购买昂贵的钻戒。"
+    },
+    {
+      "question_id": 48,
+      "video_file": "video_048.mp4",
+      "question": "他们两个在做什么？",
+      "correct_answer": 0,
+      "correct_option": "互相调情。"
+    },
+    {
+      "question_id": 49,
+      "video_file": "video_049.mp4",
+      "question": "愤怒的老师接下来会做什么？",
+      "correct_answer": 4,
+      "correct_option": "忽略情况"
+    },
+    {
+      "question_id": 50,
+      "video_file": "video_050.mp4",
+      "question": "如果你是顾客，你更喜欢哪位服务员？",
+      "correct_answer": 1,
+      "correct_option": "第三个。"
+    },
+    {
+      "question_id": 51,
+      "video_file": "video_051.mp4",
+      "question": "为什么当他被告知要快点时他会生气？",
+      "correct_answer": 1,
+      "correct_option": "因为那不是他的工作。"
+    },
+    {
+      "question_id": 52,
+      "video_file": "video_052.mp4",
+      "question": "是什么让他们高兴？",
+      "correct_answer": 4,
+      "correct_option": "他们结识了新朋友。"
+    },
+    {
+      "question_id": 53,
+      "video_file": "video_053.mp4",
+      "question": "如果有人邀请你参加户外探险，你会同意吗？",
+      "correct_answer": 3,
+      "correct_option": "不，我不会；没有训练的话太危险了。"
+    },
+    {
+      "question_id": 54,
+      "video_file": "video_054.mp4",
+      "question": "男孩离开后女孩会去哪里？",
+      "correct_answer": 4,
+      "correct_option": "去男孩家"
+    },
+    {
+      "question_id": 55,
+      "video_file": "video_055.mp4",
+      "question": "学校停课会让孩子们没有书可看吗？",
+      "correct_answer": 2,
+      "correct_option": "是的。"
+    },
+    {
+      "question_id": 56,
+      "video_file": "video_056.mp4",
+      "question": "他们与那位女士说话时用什么语气？",
+      "correct_answer": 2,
+      "correct_option": "快速地。"
+    },
+    {
+      "question_id": 57,
+      "video_file": "video_057.mp4",
+      "question": "为什么这个男人最终独自跳舞？",
+      "correct_answer": 1,
+      "correct_option": "他受到音乐的启发。"
+    },
+    {
+      "question_id": 58,
+      "video_file": "video_058.mp4",
+      "question": "为什么柜台里的人都在睡觉？",
+      "correct_answer": 3,
+      "correct_option": "因为现在是他们的休息时间。"
+    },
+    {
+      "question_id": 59,
+      "video_file": "video_059.mp4",
+      "question": "他们会尝试视频中的内容吗？",
+      "correct_answer": 3,
+      "correct_option": "他们可能会考虑。"
+    },
+    {
+      "question_id": 60,
+      "video_file": "video_060.mp4",
+      "question": "视频中的女孩用什么来打开啤酒呢？",
+      "correct_answer": 3,
+      "correct_option": "她用的是切菜板。"
+    },
+    {
+      "question_id": 61,
+      "video_file": "video_061.mp4",
+      "question": "视频中的男子为什么想打喷嚏？",
+      "correct_answer": 3,
+      "correct_option": "他想从女孩那里偷偷吻一下。"
+    },
+    {
+      "question_id": 62,
+      "video_file": "video_062.mp4",
+      "question": "如果他们的关系不好，为什么要一起拍视频呢？",
+      "correct_answer": 3,
+      "correct_option": "为了获得更多的追随者"
+    },
+    {
+      "question_id": 63,
+      "video_file": "video_063.mp4",
+      "question": "视频中队友为何打架？",
+      "correct_answer": 3,
+      "correct_option": "队友们产生了内部矛盾。"
+    },
+    {
+      "question_id": 64,
+      "video_file": "video_064.mp4",
+      "question": "接下来会发生什么？",
+      "correct_answer": 1,
+      "correct_option": "该男子逃离现场。"
+    },
+    {
+      "question_id": 65,
+      "video_file": "video_065.mp4",
+      "question": "他们的矛盾接下来会得到解决吗？",
+      "correct_answer": 2,
+      "correct_option": "不行，服务员态度很差。"
+    },
+    {
+      "question_id": 66,
+      "video_file": "video_066.mp4",
+      "question": "如果女孩违背父亲的意愿，坚持约会，男人会怎么做？",
+      "correct_answer": 0,
+      "correct_option": "他会限制这个女孩。"
+    },
+    {
+      "question_id": 67,
+      "video_file": "video_067.mp4",
+      "question": "服务员态度如何？",
+      "correct_answer": 0,
+      "correct_option": "不耐烦"
+    },
+    {
+      "question_id": 68,
+      "video_file": "video_068.mp4",
+      "question": "这个人接下来会做什么？",
+      "correct_answer": 0,
+      "correct_option": "他们会扰​​乱比赛。"
+    },
+    {
+      "question_id": 69,
+      "video_file": "video_069.mp4",
+      "question": "有多少玩家获得了视频片段？",
+      "correct_answer": 2,
+      "correct_option": "四"
+    },
+    {
+      "question_id": 70,
+      "video_file": "video_070.mp4",
+      "question": "这两个人有关系吗？",
+      "correct_answer": 3,
+      "correct_option": "他们是兄弟姐妹。"
+    },
+    {
+      "question_id": 71,
+      "video_file": "video_071.mp4",
+      "question": "他们的谈话有趣吗？",
+      "correct_answer": 1,
+      "correct_option": "是的，非常吸引人。"
+    },
+    {
+      "question_id": 72,
+      "video_file": "video_072.mp4",
+      "question": "如果他们的关系不太好的话，谈话会是什么样的？",
+      "correct_answer": 3,
+      "correct_option": "这会变得很尴尬。"
+    },
+    {
+      "question_id": 73,
+      "video_file": "video_073.mp4",
+      "question": "视频中的人计算有误吗？",
+      "correct_answer": 1,
+      "correct_option": "是的，有一个错误；他们说 1 + 2 = 2。"
+    },
+    {
+      "question_id": 74,
+      "video_file": "video_074.mp4",
+      "question": "三个人会因为自己的责任而感到不安吗？",
+      "correct_answer": 3,
+      "correct_option": "不，他们不会。"
+    },
+    {
+      "question_id": 75,
+      "video_file": "video_075.mp4",
+      "question": "孩子们有哪些具体行动来鼓励爷爷花钱呢？",
+      "correct_answer": 4,
+      "correct_option": "他们向他索要礼物。"
+    },
+    {
+      "question_id": 76,
+      "video_file": "video_076.mp4",
+      "question": "顾客为何要隐藏食物？",
+      "correct_answer": 1,
+      "correct_option": "以避免与他人分享。"
+    },
+    {
+      "question_id": 77,
+      "video_file": "video_077.mp4",
+      "question": "这个头饰来自哪个民族？",
+      "correct_answer": 0,
+      "correct_option": "维吾尔"
+    },
+    {
+      "question_id": 78,
+      "video_file": "video_078.mp4",
+      "question": "这些男孩中有多少是同性恋？",
+      "correct_answer": 0,
+      "correct_option": "没有任何"
+    },
+    {
+      "question_id": 79,
+      "video_file": "video_079.mp4",
+      "question": "孩子为什么要咬这个人？",
+      "correct_answer": 0,
+      "correct_option": "她不喜欢被男人抱着。"
+    },
+    {
+      "question_id": 80,
+      "video_file": "video_080.mp4",
+      "question": "如果这个男人说话再情绪化一些，他会站起来吗？",
+      "correct_answer": 3,
+      "correct_option": "他将继续坐着。"
+    },
+    {
+      "question_id": 81,
+      "video_file": "video_081.mp4",
+      "question": "如果这两个朋友存在利益冲突，他们还会保持这么亲密吗？",
+      "correct_answer": 2,
+      "correct_option": "他们会找到解决办法。"
+    },
+    {
+      "question_id": 82,
+      "video_file": "video_082.mp4",
+      "question": "视频最后女员工为何举起灭火器？",
+      "correct_answer": 1,
+      "correct_option": "她想把它砸在老板身上，以表达她的愤怒。"
+    },
+    {
+      "question_id": 83,
+      "video_file": "video_083.mp4",
+      "question": "服务员是合格的服务员吗？",
+      "correct_answer": 0,
+      "correct_option": "是的，他是一位非常好的服务员。"
+    },
+    {
+      "question_id": 84,
+      "video_file": "video_084.mp4",
+      "question": "情侣在一起真是太甜蜜了！",
+      "correct_answer": 2,
+      "correct_option": "我很羡慕。"
+    },
+    {
+      "question_id": 85,
+      "video_file": "video_085.mp4",
+      "question": "视频结束后，三人会做什么呢？",
+      "correct_answer": 4,
+      "correct_option": "他们可能会一起出去吃饭。"
+    },
+    {
+      "question_id": 86,
+      "video_file": "video_086.mp4",
+      "question": "你能接受被晒黑吗？",
+      "correct_answer": 4,
+      "correct_option": "不，我不能接受。"
+    },
+    {
+      "question_id": 87,
+      "video_file": "video_087.mp4",
+      "question": "女人穿成这样还发视频上网好吗？",
+      "correct_answer": 4,
+      "correct_option": "这取决于上下文和受众。"
+    },
+    {
+      "question_id": 88,
+      "video_file": "video_088.mp4",
+      "question": "如果他们的关系不那么好，会发生什么？",
+      "correct_answer": 4,
+      "correct_option": "坐着的人可能会感到困惑。"
+    },
+    {
+      "question_id": 89,
+      "video_file": "video_089.mp4",
+      "question": "男生不小心丢下女生会导致分手吗？",
+      "correct_answer": 0,
+      "correct_option": "他们很可能会一直在一起。"
+    },
+    {
+      "question_id": 90,
+      "video_file": "video_090.mp4",
+      "question": "谈话结束后他们会去哪里？",
+      "correct_answer": 3,
+      "correct_option": "购物"
+    },
+    {
+      "question_id": 91,
+      "video_file": "video_091.mp4",
+      "question": "视频中听到了多少人的声音？",
+      "correct_answer": 3,
+      "correct_option": "三"
+    },
+    {
+      "question_id": 92,
+      "video_file": "video_092.mp4",
+      "question": "红发女子拥抱时是什么态度？",
+      "correct_answer": 2,
+      "correct_option": "挑衅的"
+    },
+    {
+      "question_id": 93,
+      "video_file": "video_093.mp4",
+      "question": "拍摄视频后他们会做什么？",
+      "correct_answer": 3,
+      "correct_option": "编辑视频"
+    },
+    {
+      "question_id": 94,
+      "video_file": "video_094.mp4",
+      "question": "如果这位女士看到电脑屏幕上的内容，会有什么感受？",
+      "correct_answer": 1,
+      "correct_option": "她会感到生气。"
+    },
+    {
+      "question_id": 95,
+      "video_file": "video_095.mp4",
+      "question": "最终成交价是多少？",
+      "correct_answer": 0,
+      "correct_option": "31.25"
+    },
+    {
+      "question_id": 96,
+      "video_file": "video_096.mp4",
+      "question": "女人看到他的一系列举动后会作何感想？",
+      "correct_answer": 1,
+      "correct_option": "她一定会觉得他很傻。"
+    },
+    {
+      "question_id": 97,
+      "video_file": "video_097.mp4",
+      "question": "当他们发生身体接触时，男孩的表情是什么？",
+      "correct_answer": 0,
+      "correct_option": "开心，笑容灿烂。"
+    },
+    {
+      "question_id": 98,
+      "video_file": "video_098.mp4",
+      "question": "为什么男孩在采取行动之前先拥抱？",
+      "correct_answer": 2,
+      "correct_option": "去寻求安慰"
+    },
+    {
+      "question_id": 99,
+      "video_file": "video_099.mp4",
+      "question": "这两个人以后还会再见面吗？",
+      "correct_answer": 3,
+      "correct_option": "这是不确定的。"
+    },
+    {
+      "question_id": 100,
+      "video_file": "video_100.mp4",
+      "question": "比赛结束后蓝球衣男子对9号球员的表情是什么意思？",
+      "correct_answer": 0,
+      "correct_option": "钦佩"
+    },
+    {
+      "question_id": 101,
+      "video_file": "video_101.mp4",
+      "question": "男孩离开办公室后原本打算去哪里？",
+      "correct_answer": 4,
+      "correct_option": "去寻找奥克斯小姐。"
+    },
+    {
+      "question_id": 102,
+      "video_file": "video_102.mp4",
+      "question": "为什么女人一开始拒绝男人的吻，后来又同意了？",
+      "correct_answer": 0,
+      "correct_option": "她一开始很生气，但后来原谅了他。"
+    },
+    {
+      "question_id": 103,
+      "video_file": "video_103.mp4",
+      "question": "视频是在哪里拍摄的？",
+      "correct_answer": 3,
+      "correct_option": "一间办公室。"
+    },
+    {
+      "question_id": 104,
+      "video_file": "video_104.mp4",
+      "question": "店员的表情是什么？",
+      "correct_answer": 1,
+      "correct_option": "使困惑"
+    },
+    {
+      "question_id": 105,
+      "video_file": "video_105.mp4",
+      "question": "观众最常表现出什么表情？",
+      "correct_answer": 4,
+      "correct_option": "困惑"
+    },
+    {
+      "question_id": 106,
+      "video_file": "video_106.mp4",
+      "question": "男人最后的表情是什么样的？",
+      "correct_answer": 1,
+      "correct_option": "露出满足的笑容。"
+    },
+    {
+      "question_id": 107,
+      "video_file": "video_107.mp4",
+      "question": "他们最终会成为朋友吗？",
+      "correct_answer": 4,
+      "correct_option": "是的，他们会的。"
+    },
+    {
+      "question_id": 108,
+      "video_file": "video_108.mp4",
+      "question": "摄影师的说法正确吗？",
+      "correct_answer": 3,
+      "correct_option": "不"
+    },
+    {
+      "question_id": 109,
+      "video_file": "video_109.mp4",
+      "question": "一个穿白裙子的女孩不说话时的表情是什么样的？",
+      "correct_answer": 1,
+      "correct_option": "生气的"
+    },
+    {
+      "question_id": 110,
+      "video_file": "video_110.mp4",
+      "question": "他们打得很好",
+      "correct_answer": 1,
+      "correct_option": "还好"
+    },
+    {
+      "question_id": 111,
+      "video_file": "video_111.mp4",
+      "question": "为什么顾客最终没有退货？",
+      "correct_answer": 4,
+      "correct_option": "他告诉顾客，毛虫怪就是萌可宝。"
+    },
+    {
+      "question_id": 112,
+      "video_file": "video_112.mp4",
+      "question": "女孩会原谅男孩吗？",
+      "correct_answer": 1,
+      "correct_option": "她大概不会原谅他。"
+    },
+    {
+      "question_id": 113,
+      "video_file": "video_113.mp4",
+      "question": "为什么当女人简单地对男人说嘿时，男人会如此高兴？",
+      "correct_answer": 2,
+      "correct_option": "因为女性的病情很严重。"
+    },
+    {
+      "question_id": 114,
+      "video_file": "video_114.mp4",
+      "question": "如果男人不这样做会怎样？",
+      "correct_answer": 4,
+      "correct_option": "女人会很高兴。"
+    },
+    {
+      "question_id": 115,
+      "video_file": "video_115.mp4",
+      "question": "男人说话后女人会做什么？",
+      "correct_answer": 1,
+      "correct_option": "她可能会回家。"
+    },
+    {
+      "question_id": 116,
+      "video_file": "video_116.mp4",
+      "question": "两个人之间对话的本质是什么？",
+      "correct_answer": 2,
+      "correct_option": "幽默"
+    },
+    {
+      "question_id": 117,
+      "video_file": "video_117.mp4",
+      "question": "当男人看到女人哭时，他的表情是什么样的？",
+      "correct_answer": 1,
+      "correct_option": "冷漠，愤怒，根本不关心。"
+    },
+    {
+      "question_id": 118,
+      "video_file": "video_118.mp4",
+      "question": "卖家是什么态度？",
+      "correct_answer": 1,
+      "correct_option": "他们急于卖掉这些衣服。"
+    },
+    {
+      "question_id": 119,
+      "video_file": "video_119.mp4",
+      "question": "男人对孩子的语气是什么？",
+      "correct_answer": 3,
+      "correct_option": "这是纵容的。"
+    },
+    {
+      "question_id": 120,
+      "video_file": "video_120.mp4",
+      "question": "视频结束后他们会做什么？",
+      "correct_answer": 1,
+      "correct_option": "观看更多视频并在社交媒体上分享。"
+    },
+    {
+      "question_id": 121,
+      "video_file": "video_121.mp4",
+      "question": "顾客喝了毒汤后会做什么？",
+      "correct_answer": 4,
+      "correct_option": "他们会立即寻求帮助。"
+    },
+    {
+      "question_id": 122,
+      "video_file": "video_122.mp4",
+      "question": "这个教练靠谱吗？",
+      "correct_answer": 1,
+      "correct_option": "可能吧。"
+    },
+    {
+      "question_id": 123,
+      "video_file": "video_123.mp4",
+      "question": "武力是解决问题的方法吗？",
+      "correct_answer": 3,
+      "correct_option": "不，它总是会导致更多的冲突。"
+    },
+    {
+      "question_id": 124,
+      "video_file": "video_124.mp4",
+      "question": "咖啡店里其他人的心情如何？",
+      "correct_answer": 4,
+      "correct_option": "好奇并享受这一奇观。"
+    },
+    {
+      "question_id": 125,
+      "video_file": "video_125.mp4",
+      "question": "为什么女性会与坐着的人谈论她们的梦想？",
+      "correct_answer": 0,
+      "correct_option": "他们希望他们能够解释他们的梦想。"
+    },
+    {
+      "question_id": 126,
+      "video_file": "video_126.mp4",
+      "question": "为什么男人最后会从床上掉下来呢？",
+      "correct_answer": 0,
+      "correct_option": "他被他的妻子吓到了。"
+    },
+    {
+      "question_id": 127,
+      "video_file": "video_127.mp4",
+      "question": "会不会感觉很别扭？",
+      "correct_answer": 4,
+      "correct_option": "当然可以，但是肢体语言可以缓解尴尬。"
+    },
+    {
+      "question_id": 128,
+      "video_file": "video_128.mp4",
+      "question": "拿着纸和笔的人接下来会做什么？",
+      "correct_answer": 1,
+      "correct_option": "他可能会下订单。"
+    },
+    {
+      "question_id": 129,
+      "video_file": "video_129.mp4",
+      "question": "这是日出还是日落？",
+      "correct_answer": 4,
+      "correct_option": "日出"
+    },
+    {
+      "question_id": 130,
+      "video_file": "video_130.mp4",
+      "question": "如果你是一家餐馆老板，遇到这种情况你会怎么处理？",
+      "correct_answer": 1,
+      "correct_option": "扣留奖金。"
+    },
+    {
+      "question_id": 131,
+      "video_file": "video_131.mp4",
+      "question": "他们为什么要玩这样的游戏？",
+      "correct_answer": 0,
+      "correct_option": "这是一项社交活动。"
+    },
+    {
+      "question_id": 132,
+      "video_file": "video_132.mp4",
+      "question": "为什么教授不愿意回答女性的问题？",
+      "correct_answer": 4,
+      "correct_option": "因为他无法给出答案。"
+    },
+    {
+      "question_id": 133,
+      "video_file": "video_133.mp4",
+      "question": "在这段视频开始之前，最有可能是什么原因导致老人给年轻女子按摩？",
+      "correct_answer": 2,
+      "correct_option": "老人看到年轻女子痛苦不已。"
+    },
+    {
+      "question_id": 134,
+      "video_file": "video_134.mp4",
+      "question": "这位女士的行为可能会导致什么结果？",
+      "correct_answer": 2,
+      "correct_option": "收到报告。"
+    },
+    {
+      "question_id": 135,
+      "video_file": "video_135.mp4",
+      "question": "左边的视频和右边的视频有联系吗？",
+      "correct_answer": 0,
+      "correct_option": "不。"
+    },
+    {
+      "question_id": 136,
+      "video_file": "video_136.mp4",
+      "question": "如果所有非洲人都喜欢去日本，会发生什么？",
+      "correct_answer": 2,
+      "correct_option": "与旅游相关的业务将会增加。"
+    },
+    {
+      "question_id": 137,
+      "video_file": "video_137.mp4",
+      "question": "他们为什么聚集在一起？",
+      "correct_answer": 3,
+      "correct_option": "周末团队建设"
+    },
+    {
+      "question_id": 138,
+      "video_file": "video_138.mp4",
+      "question": "视频中的小男孩在做什么？",
+      "correct_answer": 3,
+      "correct_option": "他想要一个签名。"
+    },
+    {
+      "question_id": 139,
+      "video_file": "video_139.mp4",
+      "question": "这两个人将会有怎样的互动呢？",
+      "correct_answer": 3,
+      "correct_option": "他们即将作为竞争对手相互竞争。"
+    },
+    {
+      "question_id": 140,
+      "video_file": "video_140.mp4",
+      "question": "摄影师为什么要拍摄这个女人？",
+      "correct_answer": 3,
+      "correct_option": "这个女人是一个明星。"
+    },
+    {
+      "question_id": 141,
+      "video_file": "video_141.mp4",
+      "question": "对于对面三个女人的谈话，男人是什么态度？",
+      "correct_answer": 2,
+      "correct_option": "无语"
+    },
+    {
+      "question_id": 142,
+      "video_file": "video_142.mp4",
+      "question": "视频中沉默的女孩表达了怎样的情感？",
+      "correct_answer": 4,
+      "correct_option": "混乱和不确定性"
+    },
+    {
+      "question_id": 143,
+      "video_file": "video_143.mp4",
+      "question": "这两个人是什么关系？",
+      "correct_answer": 3,
+      "correct_option": "他们应该是夫妻。"
+    },
+    {
+      "question_id": 144,
+      "video_file": "video_144.mp4",
+      "question": "这中年男子为何要对着年轻人吹气？",
+      "correct_answer": 3,
+      "correct_option": "他可能是想引起年轻人的注意。"
+    },
+    {
+      "question_id": 145,
+      "video_file": "video_145.mp4",
+      "question": "他们是什么关系？",
+      "correct_answer": 3,
+      "correct_option": "他们是同学。"
+    },
+    {
+      "question_id": 146,
+      "video_file": "video_146.mp4",
+      "question": "四位女士想表达什么？",
+      "correct_answer": 2,
+      "correct_option": "他们想展示团队合作。"
+    },
+    {
+      "question_id": 147,
+      "video_file": "video_147.mp4",
+      "question": "你同意父母选择伴侣的看法吗？",
+      "correct_answer": 0,
+      "correct_option": "这取决于具体情况。"
+    },
+    {
+      "question_id": 148,
+      "video_file": "video_148.mp4",
+      "question": "演讲者离开时的心情如何？",
+      "correct_answer": 2,
+      "correct_option": "失望的"
+    },
+    {
+      "question_id": 149,
+      "video_file": "video_149.mp4",
+      "question": "谁将在赛场上引起关注？",
+      "correct_answer": 4,
+      "correct_option": "明星球员"
+    },
+    {
+      "question_id": 150,
+      "video_file": "video_150.mp4",
+      "question": "小女孩对这位奶奶怀有怎样的感情呢？",
+      "correct_answer": 0,
+      "correct_option": "爱、钦佩、好奇"
+    },
+    {
+      "question_id": 151,
+      "video_file": "video_151.mp4",
+      "question": "如果你是他们的同事，你会加入他们吗？",
+      "correct_answer": 4,
+      "correct_option": "当然，我喜欢充满活力的工作环境。"
+    },
+    {
+      "question_id": 152,
+      "video_file": "video_152.mp4",
+      "question": "右边的女子在两人接触后说别吻我，但为何互动过程中她却撅起嘴做出接吻的动作呢？",
+      "correct_answer": 0,
+      "correct_option": "这个动作是为了好玩，而不是严肃的。"
+    },
+    {
+      "question_id": 153,
+      "video_file": "video_153.mp4",
+      "question": "为什么老板进来后大家都开始做别的事情了？",
+      "correct_answer": 0,
+      "correct_option": "因为他们在做与工作无关的事情。"
+    },
+    {
+      "question_id": 154,
+      "video_file": "video_154.mp4",
+      "question": "如果这两个人是同性，会发生什么？",
+      "correct_answer": 1,
+      "correct_option": "他们会安静地看电视。"
+    },
+    {
+      "question_id": 155,
+      "video_file": "video_155.mp4",
+      "question": "视频中描述了大家和谐互动，两个女人积极帮助蒙面女人完成任务，对吗？",
+      "correct_answer": 0,
+      "correct_option": "不，这两个女人正在打扫卫生，以便更清楚地听到争论。"
+    },
+    {
+      "question_id": 156,
+      "video_file": "video_156.mp4",
+      "question": "如果女人快速脱掉衣服会发生什么？",
+      "correct_answer": 0,
+      "correct_option": "她可能会感到尴尬。"
+    },
+    {
+      "question_id": 157,
+      "video_file": "video_157.mp4",
+      "question": "拍摄视频后他们会做什么？",
+      "correct_answer": 1,
+      "correct_option": "他们可能会休息一下。"
+    },
+    {
+      "question_id": 158,
+      "video_file": "video_158.mp4",
+      "question": "乘客的行为应该让空乘人员生气吗？",
+      "correct_answer": 2,
+      "correct_option": "不，应该直接解决以引起乘客的注意。"
+    },
+    {
+      "question_id": 159,
+      "video_file": "video_159.mp4",
+      "question": "女人看到孩子是什么表情？",
+      "correct_answer": 3,
+      "correct_option": "困惑"
+    },
+    {
+      "question_id": 160,
+      "video_file": "video_160.mp4",
+      "question": "背景给我们带来什么感受？",
+      "correct_answer": 0,
+      "correct_option": "有点压抑。"
+    },
+    {
+      "question_id": 161,
+      "video_file": "video_161.mp4",
+      "question": "红衣女子高兴吗？",
+      "correct_answer": 1,
+      "correct_option": "是的，她很高兴。"
+    },
+    {
+      "question_id": 162,
+      "video_file": "video_162.mp4",
+      "question": "视频中表达了怎样的关系？",
+      "correct_answer": 0,
+      "correct_option": "男朋友和女朋友之间的关系"
+    },
+    {
+      "question_id": 163,
+      "video_file": "video_163.mp4",
+      "question": "当第一个零售人员面对顾客的无意义问题时，他的态度是什么？",
+      "correct_answer": 0,
+      "correct_option": "无言与否认"
+    },
+    {
+      "question_id": 164,
+      "video_file": "video_164.mp4",
+      "question": "这位老人有口音吗？",
+      "correct_answer": 4,
+      "correct_option": "是的。"
+    },
+    {
+      "question_id": 165,
+      "video_file": "video_165.mp4",
+      "question": "如果白衣队投不进，他们会进行什么样的互动？",
+      "correct_answer": 2,
+      "correct_option": "他们可以讨论改进策略。"
+    },
+    {
+      "question_id": 166,
+      "video_file": "video_166.mp4",
+      "question": "你家里还有更多这样的童年照片吗？",
+      "correct_answer": 1,
+      "correct_option": "有，但不多。"
+    },
+    {
+      "question_id": 167,
+      "video_file": "video_167.mp4",
+      "question": "房间里的人心情如何？",
+      "correct_answer": 0,
+      "correct_option": "冷静的"
+    },
+    {
+      "question_id": 168,
+      "video_file": "video_168.mp4",
+      "question": "孩子的学习能力取决于别人的指导吗？",
+      "correct_answer": 0,
+      "correct_option": "不，这取决于他们自己的能力。"
+    },
+    {
+      "question_id": 169,
+      "video_file": "video_169.mp4",
+      "question": "如果他们的关系不那么融洽的话会发生什么？",
+      "correct_answer": 0,
+      "correct_option": "他们会完全避开对方。"
+    },
+    {
+      "question_id": 170,
+      "video_file": "video_170.mp4",
+      "question": "您认为视频中的事件是真实的吗？",
+      "correct_answer": 2,
+      "correct_option": "这些视频通常经过编辑以创造更具戏剧性的叙述。"
+    },
+    {
+      "question_id": 171,
+      "video_file": "video_171.mp4",
+      "question": "更夸张的语气和表情会产生什么效果？",
+      "correct_answer": 1,
+      "correct_option": "它使人们只关注表达而忽视内容。"
+    },
+    {
+      "question_id": 172,
+      "video_file": "video_172.mp4",
+      "question": "这个上演的视频有趣吗？",
+      "correct_answer": 3,
+      "correct_option": "无聊，没兴趣。"
+    },
+    {
+      "question_id": 173,
+      "video_file": "video_173.mp4",
+      "question": "当被告知他可以处理吸烟投诉时，该男子的语气是什么？",
+      "correct_answer": 1,
+      "correct_option": "兴奋的"
+    },
+    {
+      "question_id": 174,
+      "video_file": "video_174.mp4",
+      "question": "他们的兴奋行为可能是什么原因？",
+      "correct_answer": 3,
+      "correct_option": "他们已经进行了大量的练习。"
+    },
+    {
+      "question_id": 175,
+      "video_file": "video_175.mp4",
+      "question": "会议结束后，灰衣女子会做什么？",
+      "correct_answer": 4,
+      "correct_option": "她将返回办公桌修改报告。"
+    },
+    {
+      "question_id": 176,
+      "video_file": "video_176.mp4",
+      "question": "做饭的人的肢体语言表达了什么样的情感？",
+      "correct_answer": 4,
+      "correct_option": "不耐烦。"
+    },
+    {
+      "question_id": 177,
+      "video_file": "video_177.mp4",
+      "question": "他们的关系会永远这样吗？",
+      "correct_answer": 1,
+      "correct_option": "不，不会的。"
+    },
+    {
+      "question_id": 178,
+      "video_file": "video_178.mp4",
+      "question": "中间那个人的裤子是什么颜色的？",
+      "correct_answer": 1,
+      "correct_option": "蓝色的"
+    },
+    {
+      "question_id": 179,
+      "video_file": "video_179.mp4",
+      "question": "为什么我们在经过团队中的某人时要鞠躬打招呼？",
+      "correct_answer": 3,
+      "correct_option": "此人是团队领导者。"
+    },
+    {
+      "question_id": 180,
+      "video_file": "video_180.mp4",
+      "question": "视频最后的西装领带是什么颜色的？",
+      "correct_answer": 0,
+      "correct_option": "黄色配黑色圆点"
+    },
+    {
+      "question_id": 181,
+      "video_file": "video_181.mp4",
+      "question": "大多数男孩会对女老师产生浪漫的感情吗？",
+      "correct_answer": 0,
+      "correct_option": "很少有男孩会这么做。"
+    },
+    {
+      "question_id": 182,
+      "video_file": "video_182.mp4",
+      "question": "这位先生今后会改变他的专制态度吗？",
+      "correct_answer": 3,
+      "correct_option": "是的，在某种程度上。"
+    },
+    {
+      "question_id": 183,
+      "video_file": "video_183.mp4",
+      "question": "如果他们的关系不是那么好的话，谈话会怎样呢？",
+      "correct_answer": 2,
+      "correct_option": "随意的"
+    },
+    {
+      "question_id": 184,
+      "video_file": "video_184.mp4",
+      "question": "他们的关系将如何发展？",
+      "correct_answer": 0,
+      "correct_option": "他们会逐渐疏远。"
+    },
+    {
+      "question_id": 185,
+      "video_file": "video_185.mp4",
+      "question": "当白背心女子在等待时为她按下电梯按钮而自己忘记按下后，女子有何反应？",
+      "correct_answer": 4,
+      "correct_option": "尴尬"
+    },
+    {
+      "question_id": 186,
+      "video_file": "video_186.mp4",
+      "question": "你喜欢吃西餐吗？",
+      "correct_answer": 2,
+      "correct_option": "不，我不。"
+    },
+    {
+      "question_id": 187,
+      "video_file": "video_187.mp4",
+      "question": "如果两个人互不相识会发生什么？",
+      "correct_answer": 1,
+      "correct_option": "他们的表情不会那么愉快。"
+    },
+    {
+      "question_id": 188,
+      "video_file": "video_188.mp4",
+      "question": "女人最后打他的动作表达了什么情感？",
+      "correct_answer": 3,
+      "correct_option": "害羞"
+    },
+    {
+      "question_id": 189,
+      "video_file": "video_189.mp4",
+      "question": "如果你有类似女员工的员工，你该怎么办？",
+      "correct_answer": 3,
+      "correct_option": "直接解雇他们吧，太累了。"
+    },
+    {
+      "question_id": 190,
+      "video_file": "video_190.mp4",
+      "question": "您喜欢过山车等游乐园设施吗？",
+      "correct_answer": 2,
+      "correct_option": "不，我不。"
+    },
+    {
+      "question_id": 191,
+      "video_file": "video_191.mp4",
+      "question": "兄妹俩的讨论如何反映他们父母的关系？",
+      "correct_answer": 3,
+      "correct_option": "他们彼此深情。"
+    },
+    {
+      "question_id": 192,
+      "video_file": "video_192.mp4",
+      "question": "为什么男孩躺在床上准备睡觉？",
+      "correct_answer": 3,
+      "correct_option": "因为他在等女孩不耐烦了。"
+    },
+    {
+      "question_id": 193,
+      "video_file": "video_193.mp4",
+      "question": "男人的行为是什么样的？",
+      "correct_answer": 0,
+      "correct_option": "不好"
+    },
+    {
+      "question_id": 194,
+      "video_file": "video_194.mp4",
+      "question": "这家餐厅最畅销的商品是什么？顾客喜欢这本畅销书吗？",
+      "correct_answer": 0,
+      "correct_option": "餐厅最畅销的是烤鸭，但顾客不太喜欢。"
+    },
+    {
+      "question_id": 195,
+      "video_file": "video_195.mp4",
+      "question": "老师的态度是怎样的？",
+      "correct_answer": 2,
+      "correct_option": "持怀疑态度"
+    },
+    {
+      "question_id": 196,
+      "video_file": "video_196.mp4",
+      "question": "老板会考虑新员工的建议吗？",
+      "correct_answer": 0,
+      "correct_option": "老板会反省自己的。"
+    },
+    {
+      "question_id": 197,
+      "video_file": "video_197.mp4",
+      "question": "女人为什么要跟老人说话？",
+      "correct_answer": 2,
+      "correct_option": "因为她在个人问题上寻求他的建议。"
+    },
+    {
+      "question_id": 198,
+      "video_file": "video_198.mp4",
+      "question": "视频中的三人似乎是什么关系？",
+      "correct_answer": 4,
+      "correct_option": "三人看上去是好朋友。"
+    },
+    {
+      "question_id": 199,
+      "video_file": "video_199.mp4",
+      "question": "你会鼓励你周围的男孩参与这项运动吗？",
+      "correct_answer": 1,
+      "correct_option": "是的，但前提是他们表现出兴趣。"
+    }
+  ]
+}

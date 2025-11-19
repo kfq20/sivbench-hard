@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 0,
+    "video_file": "video_000.mp4",
+    "question": "为什么他们会在这种情况下拥抱呢？",
+    "options": [
+      "因为他们正在庆祝一个特殊的日子。",
+      "因为他们已经很久没有见面了。",
+      "因为它是文化传统的一部分。",
+      "因为他们被眼前的美丽景色所震撼。",
+      "因为他们对最近发生的事件感到情绪激动。"
+    ],
+    "question_en": "Why did they embrace in this situation?",
+    "options_en": [
+      "Because they were celebrating a special occasion.",
+      "Because they hadn't seen each other in a long time.",
+      "Because it was part of a cultural tradition.",
+      "Because they were overwhelmed by the beautiful scenery before them.",
+      "Because they were feeling emotional about a recent event."
+    ]
+  },
+  {
+    "id": 1,
+    "video_file": "video_001.mp4",
+    "question": "裁判的判罚是否合理？",
+    "options": [
+      "非常值得怀疑。",
+      "完全合理。",
+      "部分合理。",
+      "不合理。",
+      "充其量是模棱两可的。"
+    ],
+    "question_en": "Is the referee's decision reasonable?",
+    "options_en": [
+      "Highly questionable.",
+      "Completely reasonable.",
+      "Partially reasonable.",
+      "Unreasonable.",
+      "Ambiguous at best."
+    ]
+  },
+  {
+    "id": 2,
+    "video_file": "video_002.mp4",
+    "question": "该视频出现在什么时间段？",
+    "options": [
+      "晚上。",
+      "清晨。",
+      "下午。",
+      "深夜。",
+      "中午的时候。"
+    ],
+    "question_en": "What time period does this video appear to be in?",
+    "options_en": [
+      "In the evening.",
+      "In the early morning.",
+      "In the afternoon.",
+      "Late at night.",
+      "At noon."
+    ]
+  },
+  {
+    "id": 3,
+    "video_file": "video_003.mp4",
+    "question": "为什么他们都穿着衣服？",
+    "options": [
+      "他们正在参加一个正式活动。",
+      "这让它们看起来很时尚。",
+      "他们想追随最新的趋势。",
+      "他们正在推销一个服装品牌。",
+      "他们正在努力保持温暖。"
+    ],
+    "question_en": "Why are they all wearing clothes?",
+    "options_en": [
+      "They are attending a formal event.",
+      "It makes them look fashionable.",
+      "They want to follow the latest trends.",
+      "They are promoting a clothing brand.",
+      "They are trying to stay warm."
+    ]
+  },
+  {
+    "id": 4,
+    "video_file": "video_004.mp4",
+    "question": "宝宝几个月了？",
+    "options": [
+      "大约七八个月。",
+      "接近十一到十二个月。",
+      "大约九到十个月。",
+      "大约三到四个月。",
+      "大约五到六个月。"
+    ],
+    "question_en": "How many months old is the baby?",
+    "options_en": [
+      "About seven to eight months.",
+      "Close to eleven to twelve months.",
+      "Around nine to ten months.",
+      "Approximately three to four months.",
+      "About five to six months."
+    ]
+  },
+  {
+    "id": 5,
+    "video_file": "video_005.mp4",
+    "question": "他们以后还会去日本旅游吗？",
+    "options": [
+      "目前还不清楚他们是否会回去。",
+      "不，他们不会。",
+      "他们正在考虑访问其他国家。",
+      "是的，他们计划再次访问。",
+      "他们明年可能会去日本旅行。"
+    ],
+    "question_en": "Will they travel to Japan again in the future?",
+    "options_en": [
+      "It's unclear if they will go back.",
+      "No, they won't.",
+      "They are considering visiting other countries.",
+      "Yes, they plan to visit again.",
+      "They might travel to Japan next year."
+    ]
+  },
+  {
+    "id": 6,
+    "video_file": "video_006.mp4",
+    "question": "背景音乐的情绪是怎样的？",
+    "options": [
+      "忧郁而忧郁",
+      "快乐而振奋",
+      "平静而平静",
+      "戏剧性且紧张",
+      "嘲讽又俏皮"
+    ],
+    "question_en": "What is the mood of the background music?",
+    "options_en": [
+      "Melancholic and somber",
+      "Joyful and uplifting",
+      "Serene and calming",
+      "Dramatic and tense",
+      "Mocking and playful"
+    ]
+  },
+  {
+    "id": 7,
+    "video_file": "video_007.mp4",
+    "question": "你觉得两个人谁更强呢？",
+    "options": [
+      "我相信个子越高的人就越强壮。",
+      "左边的人显得更强。",
+      "他们对我来说似乎同样强大。",
+      "很难说谁更强。",
+      "我认为个子矮的人力量更大。"
+    ],
+    "question_en": "Who do you think is stronger between the two people?",
+    "options_en": [
+      "I believe the taller person is stronger.",
+      "The person on the left appears stronger.",
+      "They seem equally strong to me.",
+      "It's hard to say who is stronger.",
+      "I think the shorter person is stronger."
+    ]
+  },
+  {
+    "id": 8,
+    "video_file": "video_008.mp4",
+    "question": "床上的病人是不是很痛苦？",
+    "options": [
+      "他们感觉好多了。",
+      "他们的情况稳定。",
+      "是的。",
+      "他们正在安静地睡觉。",
+      "不，他们看起来很舒服。"
+    ],
+    "question_en": "Is the patient on the bed in a lot of pain?",
+    "options_en": [
+      "They are feeling much better.",
+      "They are in a stable condition.",
+      "Yes.",
+      "They are sleeping peacefully.",
+      "No, they seem comfortable."
+    ]
+  },
+  {
+    "id": 9,
+    "video_file": "video_009.mp4",
+    "question": "这次沟通能否达到预期目的？",
+    "options": [
+      "双方都可能受益匪浅。",
+      "它可能会带来富有成效的成果。",
+      "这将是非常有效的。",
+      "不可能有任何收获。",
+      "或许可以达成一些谅解。"
+    ],
+    "question_en": "Can this communication achieve its intended purpose?",
+    "options_en": [
+      "Both parties might benefit significantly.",
+      "It could lead to a productive outcome.",
+      "It will be highly effective.",
+      "There can be no gain whatsoever.",
+      "Some understanding may be reached."
+    ]
+  },
+  {
+    "id": 10,
+    "video_file": "video_010.mp4",
+    "question": "为什么第一位发言者不礼貌？",
+    "options": [
+      "第二个发言者有可能侵犯了第一个发言者的利益。",
+      "第一个发言者误解了第二个发言者的观点。",
+      "第二位发言者对第一位发言者进行了人身攻击。",
+      "第一个发言者试图主导谈话。",
+      "第一位发言者在讨论期间感到不适。"
+    ],
+    "question_en": "Why was the first speaker impolite?",
+    "options_en": [
+      "It is possible the second speaker infringed on the first speaker's interests.",
+      "The first speaker misunderstood the second speaker's point.",
+      "The second speaker made a personal attack on the first speaker.",
+      "The first speaker was trying to dominate the conversation.",
+      "The first speaker was feeling unwell during the discussion."
+    ]
+  },
+  {
+    "id": 11,
+    "video_file": "video_011.mp4",
+    "question": "两个女人之间的关系",
+    "options": [
+      "同事",
+      "朋友们",
+      "母亲和女儿",
+      "邻居",
+      "姐妹"
+    ],
+    "question_en": "The relationship between two women",
+    "options_en": [
+      "Colleagues",
+      "Friends",
+      "Mother and daughter",
+      "Neighbors",
+      "Sisters"
+    ]
+  },
+  {
+    "id": 12,
+    "video_file": "video_012.mp4",
+    "question": "他们为什么要追另一个人？",
+    "options": [
+      "他从他们那里偷了东西。",
+      "他侮辱了他们的朋友。",
+      "他在一场比赛中向他们发起挑战。",
+      "被他驱逐了。",
+      "他忽略了他们的消息。"
+    ],
+    "question_en": "Why did they chase after another guy?",
+    "options_en": [
+      "He stole something from them.",
+      "He insulted their friend.",
+      "He challenged them in a game.",
+      "He was expelled by him.",
+      "He ignored their messages."
+    ]
+  },
+  {
+    "id": 13,
+    "video_file": "video_013.mp4",
+    "question": "这个视频里出现了多少人？",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "3",
+      "10"
+    ],
+    "question_en": "How many people appear in this video?",
+    "options_en": [
+      "8",
+      "6",
+      "5",
+      "3",
+      "10"
+    ]
+  },
+  {
+    "id": 14,
+    "video_file": "video_014.mp4",
+    "question": "视频中的人最有可能来自哪个地区？",
+    "options": [
+      "中美洲",
+      "东欧",
+      "北非",
+      "中东",
+      "东南亚"
+    ],
+    "question_en": "What region is the person in the video most likely from?",
+    "options_en": [
+      "Central America",
+      "Eastern Europe",
+      "North Africa",
+      "The Middle East",
+      "Southeast Asia"
+    ]
+  },
+  {
+    "id": 15,
+    "video_file": "video_015.mp4",
+    "question": "男人为什么不穿鞋？",
+    "options": [
+      "他更喜欢赤脚走路。",
+      "他在路上把它们弄丢了。",
+      "这是领导的特权。",
+      "天气太热了，穿不了鞋。",
+      "他忘了戴上它们。"
+    ],
+    "question_en": "Why is the man not wearing shoes?",
+    "options_en": [
+      "He prefers to go barefoot.",
+      "He lost them on the way.",
+      "It's a privilege of leadership.",
+      "It's too hot for shoes.",
+      "He forgot to put them on."
+    ]
+  },
+  {
+    "id": 16,
+    "video_file": "video_016.mp4",
+    "question": "当一个男人说他把她当作女朋友时，这是否表明他相信？",
+    "options": [
+      "它表明坚定的信心。",
+      "它体现了一种顽皮的态度。",
+      "表示一种怀疑的态度。",
+      "它暗示着偶然的兴趣。",
+      "它显示了先进的承诺。"
+    ],
+    "question_en": "When a man says he sees her as a girlfriend, does that indicate belief?",
+    "options_en": [
+      "It suggests strong confidence.",
+      "It reflects a playful attitude.",
+      "It indicates a doubtful attitude.",
+      "It implies casual interest.",
+      "It shows advanced commitment."
+    ]
+  },
+  {
+    "id": 17,
+    "video_file": "video_017.mp4",
+    "question": "这两个人之间可能是什么关系？",
+    "options": [
+      "熟人",
+      "同事",
+      "兄弟姐妹",
+      "友谊",
+      "浪漫的伙伴"
+    ],
+    "question_en": "What might the relationship between these two people be?",
+    "options_en": [
+      "Acquaintances",
+      "Colleagues",
+      "Siblings",
+      "Friendship",
+      "Romantic partners"
+    ]
+  },
+  {
+    "id": 18,
+    "video_file": "video_018.mp4",
+    "question": "白衣男孩似乎对红衣孩子揪耳朵感到愤怒？",
+    "options": [
+      "他似乎对此漠不关心。",
+      "是的，他看起来很沮丧。",
+      "他笑得很开心。",
+      "他看起来很惊讶，但并不生气。",
+      "不，他觉得这很有趣。"
+    ],
+    "question_en": "Does the white boy seem to be angry at the child in red for pulling his ears?",
+    "options_en": [
+      "He appears indifferent to it.",
+      "Yes, he looks very upset.",
+      "He is laughing and enjoying it.",
+      "He seems surprised but not angry.",
+      "No, he finds it amusing."
+    ]
+  },
+  {
+    "id": 19,
+    "video_file": "video_019.mp4",
+    "question": "孩子为什么会突然摔倒？",
+    "options": [
+      "孩子们试图引起大人的注意。",
+      "孩子们在玩耍时有时会失去平衡。",
+      "孩子们很容易被周围的环境分散注意力。",
+      "孩子们经常被自己的脚绊倒。",
+      "大人的注意力都集中在孩子的表情上。"
+    ],
+    "question_en": "Why do children suddenly fall down?",
+    "options_en": [
+      "Children are trying to get attention from adults.",
+      "Children sometimes lose their balance while playing.",
+      "Children are easily distracted by their surroundings.",
+      "Children often trip over their own feet.",
+      "Adults are focused on the child's expression."
+    ]
+  },
+  {
+    "id": 20,
+    "video_file": "video_020.mp4",
+    "question": "人们喜欢这种模仿吗？",
+    "options": [
+      "一些人觉得这很有趣；另一些人则觉得这很有趣。它是独一无二的。",
+      "每个人都喜欢它；这非常有趣。",
+      "有些人认为这很有创意且有趣。",
+      "大多数人都觉得无法接受；太无聊了。",
+      "很多人都喜欢它；太搞笑了。"
+    ],
+    "question_en": "Do people like this kind of parody?",
+    "options_en": [
+      "A few find it interesting; it's unique.",
+      "Everyone loves it; it's very entertaining.",
+      "Some people think it's creative and fun.",
+      "Most people find it unacceptable; it's too boring.",
+      "Many people enjoy it; it's hilarious."
+    ]
+  },
+  {
+    "id": 21,
+    "video_file": "video_021.mp4",
+    "question": "您认为印度人的普遍素质如何？",
+    "options": [
+      "许多印度人以其高水平的教育和智力而闻名。",
+      "高种姓印度人往往能更好地获得资源和机会。",
+      "印度的文化多样性极大地促进了其社会的丰富性。",
+      "种姓制度导致低种姓印度人的素质普遍较低。",
+      "印度人在全球范围内被认为是热情好客和友好的。"
+    ],
+    "question_en": "What do you think about the general qualities of Indian people?",
+    "options_en": [
+      "Many Indian people are known for their high levels of education and intelligence.",
+      "Upper caste Indians often have better access to resources and opportunities.",
+      "The cultural diversity of India significantly contributes to the richness of its society.",
+      "The caste system has resulted in generally lower qualities among the lower caste Indians.",
+      "Indians are regarded as highly hospitable and friendly across the globe."
+    ]
+  },
+  {
+    "id": 22,
+    "video_file": "video_022.mp4",
+    "question": "有多少支队伍参加比赛？",
+    "options": [
+      "三。",
+      "五。",
+      "六。",
+      "七。",
+      "四。"
+    ],
+    "question_en": "How many teams are participating in the competition?",
+    "options_en": [
+      "Three.",
+      "Five.",
+      "Six.",
+      "Seven.",
+      "Four."
+    ]
+  },
+  {
+    "id": 23,
+    "video_file": "video_023.mp4",
+    "question": "他们可能在做什么？",
+    "options": [
+      "正在开会。",
+      "拍照。",
+      "吃午饭。",
+      "练习线条。",
+      "拍摄。"
+    ],
+    "question_en": "What might they be doing?",
+    "options_en": [
+      "Having a meeting.",
+      "Taking photos.",
+      "Eating lunch.",
+      "Practicing lines.",
+      "Filming."
+    ]
+  },
+  {
+    "id": 24,
+    "video_file": "video_024.mp4",
+    "question": "穿牛仔夹克的女人在哪里工作？",
+    "options": [
+      "一家咖啡店。",
+      "一家餐厅。",
+      "一家服装店。",
+      "一家珍珠奶茶店。",
+      "一间办公室。"
+    ],
+    "question_en": "Where does the woman in the denim jacket work?",
+    "options_en": [
+      "A coffee shop.",
+      "A restaurant.",
+      "A clothing store.",
+      "A bubble tea shop.",
+      "An office."
+    ]
+  },
+  {
+    "id": 25,
+    "video_file": "video_025.mp4",
+    "question": "孩子们是不是感觉很幸福？",
+    "options": [
+      "他们没有任何感觉。",
+      "只有当他们收到礼物时。",
+      "是的。",
+      "有时，这取决于具体情况。",
+      "不，他们常常感到悲伤。"
+    ],
+    "question_en": "Do children feel very happy?",
+    "options_en": [
+      "They don't have any feelings.",
+      "Only when they receive gifts.",
+      "Yes.",
+      "Sometimes, it depends on the situation.",
+      "No, they often feel sad."
+    ]
+  },
+  {
+    "id": 26,
+    "video_file": "video_026.mp4",
+    "question": "当红衣女子出现时，男子有何反应？",
+    "options": [
+      "他会心地笑起来。",
+      "他走开了。",
+      "他礼貌地微笑。",
+      "他看起来很惊讶。",
+      "他感到嫉妒。"
+    ],
+    "question_en": "What is the man's reaction when the lady in the red dress appears?",
+    "options_en": [
+      "He laughs heartily.",
+      "He walks away.",
+      "He smiles politely.",
+      "He looks surprised.",
+      "He feels jealous."
+    ]
+  },
+  {
+    "id": 27,
+    "video_file": "video_027.mp4",
+    "question": "黑衬衫男子因用工具触碰他而被击中后会发生什么？",
+    "options": [
+      "他会报复。",
+      "他会走开。",
+      "他会一笑置之。",
+      "他会道歉的。",
+      "他会打电话寻求帮助。"
+    ],
+    "question_en": "What will happen after the man in the black shirt is hit for touching him with a tool?",
+    "options_en": [
+      "He will retaliate.",
+      "He will walk away.",
+      "He will laugh it off.",
+      "He will apologize.",
+      "He will call for help."
+    ]
+  },
+  {
+    "id": 28,
+    "video_file": "video_028.mp4",
+    "question": "客户最后会下订单吗？",
+    "options": [
+      "是的，他们做到了。",
+      "他们不确定，只是浏览了一下。",
+      "不，他们没有订购就离开了。",
+      "他们决定稍后再订购。",
+      "他们只点了饮料。"
+    ],
+    "question_en": "Will the customer place an order in the end?",
+    "options_en": [
+      "Yes, they did.",
+      "They were unsure and just browsed.",
+      "No, they left without ordering.",
+      "They decided to order later.",
+      "They placed a drink order only."
+    ]
+  },
+  {
+    "id": 29,
+    "video_file": "video_029.mp4",
+    "question": "当你见到一个许久未见的朋友时，你讨论的第一件事是什么？",
+    "options": [
+      "家庭",
+      "工作动态",
+      "兴趣爱好",
+      "最近的电影",
+      "旅行经历"
+    ],
+    "question_en": "What is the first thing you discuss when meeting a friend you haven't seen in a long time?",
+    "options_en": [
+      "Family",
+      "Work updates",
+      "Hobbies",
+      "Recent movies",
+      "Travel experiences"
+    ]
+  },
+  {
+    "id": 30,
+    "video_file": "video_030.mp4",
+    "question": "商场里的女员工在与黑衬衫人交流时是什么态度？",
+    "options": [
+      "彬彬有礼，热情好客。",
+      "好奇又细心。",
+      "友好和包容。",
+      "严肃、愤怒、不耐烦。",
+      "冷漠且无兴趣。"
+    ],
+    "question_en": "What is the attitude of the female employee in the mall when communicating with the person in the black shirt?",
+    "options_en": [
+      "Polite and welcoming.",
+      "Curious and attentive.",
+      "Friendly and accommodating.",
+      "Serious, angry, and impatient.",
+      "Indifferent and uninterested."
+    ]
+  },
+  {
+    "id": 31,
+    "video_file": "video_031.mp4",
+    "question": "这两个人可能来自哪个国家？",
+    "options": [
+      "越南",
+      "印度尼西亚",
+      "马来西亚",
+      "菲律宾",
+      "泰国"
+    ],
+    "question_en": "Which country are these two people likely from?",
+    "options_en": [
+      "Vietnam",
+      "Indonesia",
+      "Malaysia",
+      "Philippines",
+      "Thailand"
+    ]
+  },
+  {
+    "id": 32,
+    "video_file": "video_032.mp4",
+    "question": "视频的主题是否明确？",
+    "options": [
+      "不清楚，我完全困惑了。",
+      "我想这已经有些清楚了。",
+      "是的，非常清楚。",
+      "主题很明确，但表达得不好。",
+      "我不确定主题。"
+    ],
+    "question_en": "Is the theme of the video clear?",
+    "options_en": [
+      "Not clear, I'm completely confused.",
+      "I think it's somewhat clear.",
+      "Yes, it's very clear.",
+      "The theme is clear but poorly presented.",
+      "I'm not sure about the theme."
+    ]
+  },
+  {
+    "id": 33,
+    "video_file": "video_033.mp4",
+    "question": "女性吃饭时会感到恶心吗？",
+    "options": [
+      "是的，他们常常感到很无助。",
+      "不，这取决于食物。",
+      "是的，但他们很少表现出来。",
+      "不，他们通常很享受用餐。",
+      "是的，但只是偶尔。"
+    ],
+    "question_en": "Do women feel disgusted when eating?",
+    "options_en": [
+      "Yes, they often feel quite helpless.",
+      "No, it depends on the food.",
+      "Yes, but they rarely show it.",
+      "No, they usually enjoy their meals.",
+      "Yes, but only occasionally."
+    ]
+  },
+  {
+    "id": 34,
+    "video_file": "video_034.mp4",
+    "question": "面对妈妈的责任，爷爷的反应是什么？",
+    "options": [
+      "他支持女儿的决定。",
+      "他再也无法保护自己的孙子了。",
+      "他极力维护自己的孙子。",
+      "他完全忽略了这种情况。",
+      "他保持中立和沉默。"
+    ],
+    "question_en": "What was grandpa's reaction when faced with mom's accountability?",
+    "options_en": [
+      "He supported his daughter's decisions.",
+      "He could no longer protect his grandson.",
+      "He defended his grandson fiercely.",
+      "He ignored the situation entirely.",
+      "He remained neutral and silent."
+    ]
+  },
+  {
+    "id": 35,
+    "video_file": "video_035.mp4",
+    "question": "学生被教练批评后会有什么反应？",
+    "options": [
+      "他们可以向更有支持性的教练寻求建议。",
+      "他们可能会受到启发来提高自己的技能。",
+      "他们可能会忽略批评并继续训练。",
+      "他们可能不再想从事拳击运动。",
+      "他们可能会更加努力地训练来证明教练是错的。"
+    ],
+    "question_en": "What reaction might a student have after being criticized by a coach?",
+    "options_en": [
+      "They could seek advice from a more supportive coach.",
+      "They may feel inspired to improve their skills.",
+      "They might ignore the criticism and continue training.",
+      "They may no longer want to pursue boxing.",
+      "They might train harder to prove the coach wrong."
+    ]
+  },
+  {
+    "id": 36,
+    "video_file": "video_036.mp4",
+    "question": "什么线索表明这可能是毕业季节？",
+    "options": [
+      "当校园里挂满了横幅。",
+      "当学生穿着配套的礼服时。",
+      "当家人聚集在一起庆祝时。",
+      "期末考试举行时。",
+      "当帽子被抛在一起时。"
+    ],
+    "question_en": "What clue suggests that this might be graduation season?",
+    "options_en": [
+      "When the campus is decorated with banners.",
+      "When students wear matching gowns.",
+      "When families gather for celebrations.",
+      "When final exams are held.",
+      "When the caps are thrown up together."
+    ]
+  },
+  {
+    "id": 37,
+    "video_file": "video_037.mp4",
+    "question": "如果黑衣女子直接说出问题会怎样？",
+    "options": [
+      "橙衣女子会完全忽略这个问题。",
+      "对于所有相关人员来说，情况都会变得更加复杂。",
+      "黑衣女子一定会后悔开口的。",
+      "橙色衣服的女人会误解这个问题。",
+      "橙衣女子会理解并解决这个问题。"
+    ],
+    "question_en": "What would happen if the woman in black directly stated the problem?",
+    "options_en": [
+      "The woman in orange would ignore the problem entirely.",
+      "The situation would become more complicated for everyone involved.",
+      "The woman in black would regret speaking up.",
+      "The woman in orange would misinterpret the problem.",
+      "The woman in orange would understand and resolve the issue."
+    ]
+  },
+  {
+    "id": 38,
+    "video_file": "video_038.mp4",
+    "question": "视频好像是在哪里拍摄的？",
+    "options": [
+      "在一条街上。",
+      "在一个工作室里。",
+      "在一个公园。",
+      "在一间教室里。",
+      "在一个体育馆里。"
+    ],
+    "question_en": "Where does the video seem to be filmed?",
+    "options_en": [
+      "On a street.",
+      "In a studio.",
+      "At a park.",
+      "In a classroom.",
+      "In a gymnasium."
+    ]
+  },
+  {
+    "id": 39,
+    "video_file": "video_039.mp4",
+    "question": "如果教练对球员不严格的话会发生什么？",
+    "options": [
+      "球员们的进步会很快。",
+      "玩家会感到更有动力。",
+      "球员们将会变得自满。",
+      "玩家可能会失去兴趣。",
+      "球员不会取得重大进步。"
+    ],
+    "question_en": "What would happen if the coach is not strict with the players?",
+    "options_en": [
+      "The players will improve quickly.",
+      "The players will feel more motivated.",
+      "The players will become complacent.",
+      "The players may lose interest.",
+      "The players will not make significant progress."
+    ]
+  },
+  {
+    "id": 40,
+    "video_file": "video_040.mp4",
+    "question": "你有经历过这样浪漫的事情吗？",
+    "options": [
+      "我希望我有！",
+      "不，我没有。",
+      "这从来没有发生在我身上。",
+      "仅在电影中。",
+      "是的，好几次了。"
+    ],
+    "question_en": "Have you ever experienced something romantic like this?",
+    "options_en": [
+      "I wish I had!",
+      "No, I haven't.",
+      "It's never happened to me.",
+      "Only in movies.",
+      "Yes, quite a few times."
+    ]
+  },
+  {
+    "id": 41,
+    "video_file": "video_041.mp4",
+    "question": "小老鼠的行为表达了什么样的情感？",
+    "options": [
+      "恐惧、焦虑",
+      "悲伤、孤独",
+      "幸福、兴奋",
+      "好奇心、贪玩性",
+      "愤怒、沮丧"
+    ],
+    "question_en": "What emotions are expressed by the little mouse's behavior?",
+    "options_en": [
+      "Fear, anxiety",
+      "Sadness, loneliness",
+      "Happiness, excitement",
+      "Curiosity, playfulness",
+      "Anger, frustration"
+    ]
+  },
+  {
+    "id": 42,
+    "video_file": "video_042.mp4",
+    "question": "肌肉发达的人臂力一定很强吗？",
+    "options": [
+      "是的。",
+      "不是的，因人而异。",
+      "手臂力量与肌肉发育无关。",
+      "有些人可能有强壮的腿。",
+      "肌肉大小并不总是表明力量。"
+    ],
+    "question_en": "Do muscular people necessarily have strong arm strength?",
+    "options_en": [
+      "Yes.",
+      "No, it varies from person to person.",
+      "Arm strength is unrelated to muscle development.",
+      "Some may have strong legs instead.",
+      "Muscle size doesn't always indicate strength."
+    ]
+  },
+  {
+    "id": 43,
+    "video_file": "video_043.mp4",
+    "question": "如果另一个人不断往她的杯子里倒水，这位女士会怎么做？",
+    "options": [
+      "她可能会骂他。",
+      "她也许会感谢他。",
+      "她可能会把水倒掉。",
+      "她可能会无视他。",
+      "她可能会再倒一杯。"
+    ],
+    "question_en": "What might the woman do if another person keeps pouring water into her cup?",
+    "options_en": [
+      "She might scold him.",
+      "She might thank him.",
+      "She might pour the water out.",
+      "She might ignore him.",
+      "She might fill another cup."
+    ]
+  },
+  {
+    "id": 44,
+    "video_file": "video_044.mp4",
+    "question": "中国人喜欢橄榄球吗？",
+    "options": [
+      "很多人都是随便玩的。",
+      "不，他们觉得这太暴力了！",
+      "是的，它很受欢迎。",
+      "他们对此漠不关心。",
+      "它的粉丝群不断增长。"
+    ],
+    "question_en": "Do Chinese people like rugby?",
+    "options_en": [
+      "Many play it casually.",
+      "No, they find it too violent!",
+      "Yes, it's very popular.",
+      "They're indifferent to it.",
+      "It has a growing fan base."
+    ]
+  },
+  {
+    "id": 45,
+    "video_file": "video_045.mp4",
+    "question": "经理向员工扔了什么？",
+    "options": [
+      "一架纸飞机。",
+      "一支粉笔。",
+      "一个咖啡杯。",
+      "一个纸团。",
+      "地上有一块石头。"
+    ],
+    "question_en": "What did the manager throw at the employee?",
+    "options_en": [
+      "A paper airplane.",
+      "A piece of chalk.",
+      "A coffee cup.",
+      "A ball of paper.",
+      "A rock on the ground."
+    ]
+  },
+  {
+    "id": 46,
+    "video_file": "video_046.mp4",
+    "question": "这里的“教练”指的是什么？",
+    "options": [
+      "它指的是一种车辆。",
+      "它指的是包和教练。",
+      "它指的是一支运动队。",
+      "它指的是担任领导职务的人。",
+      "它指的是一种健身器材。"
+    ],
+    "question_en": "What does 'coach' refer to here?",
+    "options_en": [
+      "It refers to a type of vehicle.",
+      "It refers to a bag and a coach.",
+      "It refers to a sports team.",
+      "It refers to a person in a leadership role.",
+      "It refers to a type of exercise equipment."
+    ]
+  },
+  {
+    "id": 47,
+    "video_file": "video_047.mp4",
+    "question": "购买昂贵的钻戒还有价值吗？",
+    "options": [
+      "理性的消费者不会购买昂贵的钻戒。",
+      "有些消费者愿意为订婚戒指支付任何价格。",
+      "昂贵的钻戒通常被认为是身份的象征。",
+      "许多人认为昂贵的钻戒是有价值的投资。",
+      "对昂贵钻戒的需求正在增加。"
+    ],
+    "question_en": "Is there still value in purchasing an expensive diamond ring?",
+    "options_en": [
+      "Rational consumers will not buy expensive diamond rings.",
+      "Some consumers are willing to pay any price for an engagement ring.",
+      "Expensive diamond rings are often considered status symbols.",
+      "Many people believe expensive diamond rings are valuable investments.",
+      "The demand for expensive diamond rings is increasing."
+    ]
+  },
+  {
+    "id": 48,
+    "video_file": "video_048.mp4",
+    "question": "他们两个在做什么？",
+    "options": [
+      "互相调情。",
+      "读一本书。",
+      "一起玩游戏。",
+      "做饭。",
+      "为某事争论。"
+    ],
+    "question_en": "What are the two of them doing?",
+    "options_en": [
+      "Flirting with each other.",
+      "Reading a book.",
+      "Playing a game together.",
+      "Cooking a meal.",
+      "Arguing about something."
+    ]
+  },
+  {
+    "id": 49,
+    "video_file": "video_049.mp4",
+    "question": "愤怒的老师接下来会做什么？",
+    "options": [
+      "离开教室",
+      "表扬学生",
+      "召集会议",
+      "演讲",
+      "忽略情况"
+    ],
+    "question_en": "What will the angry teacher do next?",
+    "options_en": [
+      "Leave the classroom",
+      "Praise the students",
+      "Call for a meeting",
+      "Give a lecture",
+      "Ignore the situation"
+    ]
+  },
+  {
+    "id": 50,
+    "video_file": "video_050.mp4",
+    "question": "如果你是顾客，你更喜欢哪位服务员？",
+    "options": [
+      "第一个。",
+      "第三个。",
+      "第二个。",
+      "我没有偏好。",
+      "第四个。"
+    ],
+    "question_en": "If you were a customer, which waiter would you prefer?",
+    "options_en": [
+      "The first one.",
+      "The third one.",
+      "The second one.",
+      "I don't have a preference.",
+      "The fourth one."
+    ]
+  },
+  {
+    "id": 51,
+    "video_file": "video_051.mp4",
+    "question": "为什么当他被告知要快点时他会生气？",
+    "options": [
+      "因为他觉得工作压得喘不过气来。",
+      "因为那不是他的工作。",
+      "因为他不明白这个要求。",
+      "因为他已经很着急了。",
+      "因为他今天过得很糟糕。"
+    ],
+    "question_en": "Why did he get angry when told to hurry up?",
+    "options_en": [
+      "Because he felt overwhelmed with work.",
+      "Because that wasn't his job.",
+      "Because he didn't understand the request.",
+      "Because he was already in a hurry.",
+      "Because he was having a bad day."
+    ]
+  },
+  {
+    "id": 52,
+    "video_file": "video_052.mp4",
+    "question": "是什么让他们高兴？",
+    "options": [
+      "他们收到了一份礼物。",
+      "他们赢了一场比赛。",
+      "他们完成了一个项目。",
+      "他们享用了一顿美餐。",
+      "他们结识了新朋友。"
+    ],
+    "question_en": "What made them happy?",
+    "options_en": [
+      "They received a gift.",
+      "They won a game.",
+      "They finished a project.",
+      "They enjoyed a good meal.",
+      "They made new friends."
+    ]
+  },
+  {
+    "id": 53,
+    "video_file": "video_053.mp4",
+    "question": "如果有人邀请你参加户外探险，你会同意吗？",
+    "options": [
+      "是的，我有经验并且感觉很舒服。",
+      "不，我更喜欢待在安全的室内。",
+      "这取决于地点和所涉及的风险。",
+      "不，我不会；没有训练的话太危险了。",
+      "是的，如果我有合适的装备，我很想去。"
+    ],
+    "question_en": "Would you agree to participate in an outdoor adventure if someone invited you?",
+    "options_en": [
+      "Yes, I have experience and feel comfortable doing it.",
+      "No, I prefer to stay indoors where it's safe.",
+      "It depends on the location and the risks involved.",
+      "No, I wouldn’t; it’s too dangerous without training.",
+      "Yes, I would love to go if I have the right gear."
+    ]
+  },
+  {
+    "id": 54,
+    "video_file": "video_054.mp4",
+    "question": "男孩离开后女孩会去哪里？",
+    "options": [
+      "去公园",
+      "到她自己的家",
+      "去朋友家",
+      "到学校食堂",
+      "去男孩家"
+    ],
+    "question_en": "Where will the girl go after the boy leaves?",
+    "options_en": [
+      "To the park",
+      "To her own home",
+      "To a friend's house",
+      "To the school cafeteria",
+      "To the boy's house"
+    ]
+  },
+  {
+    "id": 55,
+    "video_file": "video_055.mp4",
+    "question": "学校停课会让孩子们没有书可看吗？",
+    "options": [
+      "他们可以从图书馆借书。",
+      "不，他们可以访问在线材料。",
+      "是的。",
+      "他们将继续在家里保留教科书。",
+      "父母会给他们提供书籍。"
+    ],
+    "question_en": "Will the school closure leave children without books to read?",
+    "options_en": [
+      "They can borrow books from libraries.",
+      "No, they can access online materials.",
+      "Yes.",
+      "They will continue to have textbooks at home.",
+      "Parents will provide them with books."
+    ]
+  },
+  {
+    "id": 56,
+    "video_file": "video_056.mp4",
+    "question": "他们与那位女士说话时用什么语气？",
+    "options": [
+      "有礼貌的。",
+      "慢的。",
+      "快速地。",
+      "残酷的。",
+      "随意的。"
+    ],
+    "question_en": "What was the tone they used when speaking to the woman?",
+    "options_en": [
+      "Polite.",
+      "Slow.",
+      "Fast.",
+      "Harsh.",
+      "Casual."
+    ]
+  },
+  {
+    "id": 57,
+    "video_file": "video_057.mp4",
+    "question": "为什么这个男人最终独自跳舞？",
+    "options": [
+      "他正在庆祝一个特殊的时刻。",
+      "他受到音乐的启发。",
+      "他想给别人留下深刻的印象。",
+      "他感到孤独，需要关注。",
+      "因为他很高兴。"
+    ],
+    "question_en": "Why did the man end up dancing by himself?",
+    "options_en": [
+      "He was celebrating a special occasion.",
+      "He was inspired by music.",
+      "He wanted to impress others.",
+      "He felt lonely and needed attention.",
+      "Because he was happy."
+    ]
+  },
+  {
+    "id": 58,
+    "video_file": "video_058.mp4",
+    "question": "为什么柜台里的人都在睡觉？",
+    "options": [
+      "因为他们很无聊。",
+      "因为他们在演戏。",
+      "因为他们工作累了。",
+      "因为现在是他们的休息时间。",
+      "因为商店关门了。"
+    ],
+    "question_en": "Why are the people at the counter sleeping?",
+    "options_en": [
+      "Because they are bored.",
+      "Because they are acting.",
+      "Because they are tired from work.",
+      "Because it's their break time.",
+      "Because the store is closed."
+    ]
+  },
+  {
+    "id": 59,
+    "video_file": "video_059.mp4",
+    "question": "他们会尝试视频中的内容吗？",
+    "options": [
+      "他们可能不会。",
+      "他们已经尝试过了。",
+      "他们肯定会的。",
+      "他们可能会考虑。",
+      "他们对此并不确定。"
+    ],
+    "question_en": "Will they try the content from the video?",
+    "options_en": [
+      "They probably won't.",
+      "They have already tried it.",
+      "They definitely will.",
+      "They might consider it.",
+      "They are unsure about it."
+    ]
+  },
+  {
+    "id": 60,
+    "video_file": "video_060.mp4",
+    "question": "视频中的女孩用什么来打开啤酒呢？",
+    "options": [
+      "她用手。",
+      "她用的是勺子。",
+      "她用的是开瓶器。",
+      "她用的是切菜板。",
+      "她用了桌边。"
+    ],
+    "question_en": "What did the girl use to open the beer in the video?",
+    "options_en": [
+      "She used her hands.",
+      "She used a spoon.",
+      "She used a bottle opener.",
+      "She used a cutting board.",
+      "She used a table edge."
+    ]
+  },
+  {
+    "id": 61,
+    "video_file": "video_061.mp4",
+    "question": "视频中的男子为什么想打喷嚏？",
+    "options": [
+      "他对花粉过敏。",
+      "他不想被人注意。",
+      "他正试图引起她的注意。",
+      "他想从女孩那里偷偷吻一下。",
+      "他在假装生病。"
+    ],
+    "question_en": "Why does the man in the video want to sneeze?",
+    "options_en": [
+      "He is allergic to pollen.",
+      "He doesn't want to be noticed.",
+      "He is trying to get her attention.",
+      "He wants to sneak a kiss from the girl.",
+      "He is pretending to be sick."
+    ]
+  },
+  {
+    "id": 62,
+    "video_file": "video_062.mp4",
+    "question": "如果他们的关系不好，为什么要一起拍视频呢？",
+    "options": [
+      "为了解决他们的分歧",
+      "因为他们正在领取报酬",
+      "执行",
+      "为了获得更多的追随者",
+      "为了宣传他们的品牌"
+    ],
+    "question_en": "If their relationship is poor, why would they want to film a video together?",
+    "options_en": [
+      "To settle their differences",
+      "Because they are being paid",
+      "To perform",
+      "To gain more followers",
+      "To promote their brand"
+    ]
+  },
+  {
+    "id": 63,
+    "video_file": "video_063.mp4",
+    "question": "视频中队友为何打架？",
+    "options": [
+      "他们正在庆祝胜利。",
+      "他们对规则存在分歧。",
+      "他们又累又沮丧。",
+      "队友们产生了内部矛盾。",
+      "他们正在实践一种新策略。"
+    ],
+    "question_en": "Why did the teammates end up fighting in the video?",
+    "options_en": [
+      "They were celebrating a win.",
+      "They had a disagreement over the rules.",
+      "They were tired and frustrated.",
+      "The teammates had an internal conflict.",
+      "They were practicing a new strategy."
+    ]
+  },
+  {
+    "id": 64,
+    "video_file": "video_064.mp4",
+    "question": "接下来会发生什么？",
+    "options": [
+      "男人坐在地上。",
+      "该男子逃离现场。",
+      "一群人聚集在周围。",
+      "警察到达现场。",
+      "该女子接近现场。"
+    ],
+    "question_en": "What will happen next?",
+    "options_en": [
+      "The man sits down on the ground.",
+      "The man flees the scene.",
+      "A crowd gathers around.",
+      "The police arrive at the scene.",
+      "The woman approaches the scene."
+    ]
+  },
+  {
+    "id": 65,
+    "video_file": "video_065.mp4",
+    "question": "他们的矛盾接下来会得到解决吗？",
+    "options": [
+      "是的，他们会找到妥协方案。",
+      "服务员会改变他的态度。",
+      "不行，服务员态度很差。",
+      "他们会同意不同意。",
+      "这取决于他们的沟通技巧。"
+    ],
+    "question_en": "Will their conflict be resolved next?",
+    "options_en": [
+      "Yes, they will find a compromise.",
+      "The waiter will change his attitude.",
+      "No, the waiter has a very poor attitude.",
+      "They will agree to disagree.",
+      "It depends on their communication skills."
+    ]
+  },
+  {
+    "id": 66,
+    "video_file": "video_066.mp4",
+    "question": "如果女孩违背父亲的意愿，坚持约会，男人会怎么做？",
+    "options": [
+      "他会限制这个女孩。",
+      "他会尽力说服她等待。",
+      "他会和她谈谈他的担忧。",
+      "他会支持她的决定。",
+      "他会完全无视她。"
+    ],
+    "question_en": "What will the man do if the girl insists on dating against her father's wishes?",
+    "options_en": [
+      "He will confine the girl.",
+      "He will try to convince her to wait.",
+      "He will talk to her about his concerns.",
+      "He will support her decision.",
+      "He will ignore her completely."
+    ]
+  },
+  {
+    "id": 67,
+    "video_file": "video_067.mp4",
+    "question": "服务员态度如何？",
+    "options": [
+      "不耐烦",
+      "粗鲁的",
+      "有帮助",
+      "冷漠",
+      "友好的"
+    ],
+    "question_en": "What is the waiter's attitude like?",
+    "options_en": [
+      "Impatient",
+      "Rude",
+      "Helpful",
+      "Indifferent",
+      "Friendly"
+    ]
+  },
+  {
+    "id": 68,
+    "video_file": "video_068.mp4",
+    "question": "这个人接下来会做什么？",
+    "options": [
+      "他们会扰​​乱比赛。",
+      "他们将为球队加油。",
+      "他们将开始对话。",
+      "他们将离开会场。",
+      "他们会帮助球员。"
+    ],
+    "question_en": "What will this person do next?",
+    "options_en": [
+      "They will disrupt the game.",
+      "They will cheer for the team.",
+      "They will start a conversation.",
+      "They will leave the venue.",
+      "They will help the players."
+    ]
+  },
+  {
+    "id": 69,
+    "video_file": "video_069.mp4",
+    "question": "有多少玩家获得了视频片段？",
+    "options": [
+      "五",
+      "三",
+      "四",
+      "六",
+      "二"
+    ],
+    "question_en": "How many players were given video footage?",
+    "options_en": [
+      "Five",
+      "Three",
+      "Four",
+      "Six",
+      "Two"
+    ]
+  },
+  {
+    "id": 70,
+    "video_file": "video_070.mp4",
+    "question": "这两个人有关系吗？",
+    "options": [
+      "是的，他们是朋友。",
+      "他们是同事。",
+      "他们刚刚认识。",
+      "他们是兄弟姐妹。",
+      "不，他们不是。"
+    ],
+    "question_en": "Are these two people in a relationship?",
+    "options_en": [
+      "Yes, they are friends.",
+      "They are coworkers.",
+      "They just met.",
+      "They are siblings.",
+      "No, they're not."
+    ]
+  },
+  {
+    "id": 71,
+    "video_file": "video_071.mp4",
+    "question": "他们的谈话有趣吗？",
+    "options": [
+      "绝对令人着迷。",
+      "是的，非常吸引人。",
+      "不。",
+      "不完全是，相当无聊。",
+      "这有点有趣。"
+    ],
+    "question_en": "Is their conversation interesting?",
+    "options_en": [
+      "Absolutely captivating.",
+      "Yes, very engaging.",
+      "No.",
+      "Not really, quite dull.",
+      "It was somewhat entertaining."
+    ]
+  },
+  {
+    "id": 72,
+    "video_file": "video_072.mp4",
+    "question": "如果他们的关系不太好的话，谈话会是什么样的？",
+    "options": [
+      "这会更有吸引力。",
+      "会变得更加轻松愉快。",
+      "事情会变得很严重。",
+      "这会变得很尴尬。",
+      "它将保持休闲。"
+    ],
+    "question_en": "What would the conversation be like if their relationship wasn't so good?",
+    "options_en": [
+      "It would be more engaging.",
+      "It would get more lighthearted.",
+      "It would become serious.",
+      "It would become awkward.",
+      "It would remain casual."
+    ]
+  },
+  {
+    "id": 73,
+    "video_file": "video_073.mp4",
+    "question": "视频中的人计算有误吗？",
+    "options": [
+      "不，他们的计算是正确的。",
+      "是的，有一个错误；他们说 1 + 2 = 2。",
+      "他们在另一次计算中犯了错误。",
+      "是的，他们说 1 + 2 = 4。",
+      "他们说 1 + 2 = 3。"
+    ],
+    "question_en": "Does the person in the video make a mistake in their calculations?",
+    "options_en": [
+      "No, their calculation is correct.",
+      "Yes, there's an error; they say 1 + 2 = 2.",
+      "They make a mistake in another calculation.",
+      "Yes, they say 1 + 2 = 4.",
+      "They say 1 + 2 = 3."
+    ]
+  },
+  {
+    "id": 74,
+    "video_file": "video_074.mp4",
+    "question": "三个人会因为自己的责任而感到不安吗？",
+    "options": [
+      "他们会为此感到兴奋。",
+      "他们会感到不知所措。",
+      "是的，他们可能会生气。",
+      "不，他们不会。",
+      "他们会无动于衷。"
+    ],
+    "question_en": "Will the three people be upset about their responsibilities?",
+    "options_en": [
+      "They will be excited about it.",
+      "They will feel overwhelmed.",
+      "Yes, they might get angry.",
+      "No, they won't be.",
+      "They will be indifferent."
+    ]
+  },
+  {
+    "id": 75,
+    "video_file": "video_075.mp4",
+    "question": "孩子们有哪些具体行动来鼓励爷爷花钱呢？",
+    "options": [
+      "他们互相奉承。",
+      "他们节省津贴。",
+      "他们为他做家务。",
+      "他们一起计划一次旅行。",
+      "他们向他索要礼物。"
+    ],
+    "question_en": "What specific actions do the children take to encourage Grandpa to spend money?",
+    "options_en": [
+      "They flatter each other.",
+      "They save their allowance.",
+      "They do chores for him.",
+      "They plan a trip together.",
+      "They ask him for gifts."
+    ]
+  },
+  {
+    "id": 76,
+    "video_file": "video_076.mp4",
+    "question": "顾客为何要隐藏食物？",
+    "options": [
+      "以确保他们有足够的资源供以后使用。",
+      "以避免与他人分享。",
+      "为了保护它不被盗。",
+      "为了利用折扣。",
+      "让其保鲜时间更长。"
+    ],
+    "question_en": "Why do customers hide food?",
+    "options_en": [
+      "To ensure they have enough for later.",
+      "To avoid sharing with others.",
+      "To protect it from being stolen.",
+      "To take advantage of discounts.",
+      "To keep it fresh longer."
+    ]
+  },
+  {
+    "id": 77,
+    "video_file": "video_077.mp4",
+    "question": "这个头饰来自哪个民族？",
+    "options": [
+      "维吾尔",
+      "彝族",
+      "藏",
+      "哈萨克语",
+      "蒙"
+    ],
+    "question_en": "Which ethnic group is this headdress from?",
+    "options_en": [
+      "Uighur",
+      "Yi",
+      "Tibetan",
+      "Kazakh",
+      "Mongolian"
+    ]
+  },
+  {
+    "id": 78,
+    "video_file": "video_078.mp4",
+    "question": "这些男孩中有多少是同性恋？",
+    "options": [
+      "没有任何",
+      "一",
+      "四",
+      "二",
+      "三"
+    ],
+    "question_en": "Among these boys, how many are gay?",
+    "options_en": [
+      "None",
+      "One",
+      "Four",
+      "Two",
+      "Three"
+    ]
+  },
+  {
+    "id": 79,
+    "video_file": "video_079.mp4",
+    "question": "孩子为什么要咬这个人？",
+    "options": [
+      "她不喜欢被男人抱着。",
+      "她害怕陌生人。",
+      "她正在尝试和他一起玩。",
+      "她感到饥饿并想要食物。",
+      "她喜欢咬东西。"
+    ],
+    "question_en": "Why did the baby bite this man?",
+    "options_en": [
+      "She doesn't like being held by men.",
+      "She is scared of strangers.",
+      "She is trying to play with him.",
+      "She feels hungry and wants food.",
+      "She loves biting things."
+    ]
+  },
+  {
+    "id": 80,
+    "video_file": "video_080.mp4",
+    "question": "如果这个男人说话再情绪化一些，他会站起来吗？",
+    "options": [
+      "是的",
+      "不",
+      "他会走开。",
+      "他将继续坐着。",
+      "他可能会坐下来。"
+    ],
+    "question_en": "If this man speaks with more emotion, will he stand up?",
+    "options_en": [
+      "Yes",
+      "No",
+      "He will walk away.",
+      "He will remain seated.",
+      "He might sit down."
+    ]
+  },
+  {
+    "id": 81,
+    "video_file": "video_081.mp4",
+    "question": "如果这两个朋友存在利益冲突，他们还会保持这么亲密吗？",
+    "options": [
+      "他们可能会疏远，但仍然很亲切。",
+      "是的，他们会一直是朋友。",
+      "他们会找到解决办法。",
+      "他们的友谊将会更加牢固。",
+      "不，他们不会。"
+    ],
+    "question_en": "Will these two friends remain this close if they have a conflict of interest?",
+    "options_en": [
+      "They might drift apart, but still be cordial.",
+      "Yes, they will stay friends.",
+      "They will find a way to resolve it.",
+      "Their friendship will strengthen.",
+      "No, they won't."
+    ]
+  },
+  {
+    "id": 82,
+    "video_file": "video_082.mp4",
+    "question": "视频最后女员工为何举起灭火器？",
+    "options": [
+      "她正在演示如何操作灭火器。",
+      "她想把它砸在老板身上，以表达她的愤怒。",
+      "她正试图引起同事的注意。",
+      "她打算扑灭办公室里的火灾。",
+      "她想用它作为演示的道具。"
+    ],
+    "question_en": "Why does the female employee hold up the fire extinguisher at the end of the video?",
+    "options_en": [
+      "She is demonstrating how to operate a fire extinguisher.",
+      "She wants to smash it on the boss to express her anger.",
+      "She is trying to get attention from her colleagues.",
+      "She intends to put out a fire in the office.",
+      "She wants to use it as a prop for a presentation."
+    ]
+  },
+  {
+    "id": 83,
+    "video_file": "video_083.mp4",
+    "question": "服务员是合格的服务员吗？",
+    "options": [
+      "是的，他是一位非常好的服务员。",
+      "是的，但他经验不足。",
+      "不，他经常不专心。",
+      "不，他不符合标准。",
+      "是的，但他需要更多的训练。"
+    ],
+    "question_en": "Is the waiter a qualified waiter?",
+    "options_en": [
+      "Yes, he is a very good waiter.",
+      "Yes, but he's not very experienced.",
+      "No, he is often inattentive.",
+      "No, he does not meet the standards.",
+      "Yes, but he needs more training."
+    ]
+  },
+  {
+    "id": 84,
+    "video_file": "video_084.mp4",
+    "question": "情侣在一起真是太甜蜜了！",
+    "options": [
+      "我觉得他们太粘人了。",
+      "这只是一个阶段。",
+      "我很羡慕。",
+      "我没有看到上诉。",
+      "他们看起来很般配。"
+    ],
+    "question_en": "Couples are so sweet together!",
+    "options_en": [
+      "I think they are too clingy.",
+      "It's just a phase.",
+      "I'm envious.",
+      "I don't see the appeal.",
+      "They look perfect for each other."
+    ]
+  },
+  {
+    "id": 85,
+    "video_file": "video_085.mp4",
+    "question": "视频结束后，三人会做什么呢？",
+    "options": [
+      "他们将各自离开，不说话。",
+      "他们可能会观看另一个视频。",
+      "他们将开始讨论该视频。",
+      "他们将计划下次会议。",
+      "他们可能会一起出去吃饭。"
+    ],
+    "question_en": "What will the three of them do after the video ends?",
+    "options_en": [
+      "They will leave separately without talking.",
+      "They might watch another video.",
+      "They will start a discussion about the video.",
+      "They will plan their next meeting.",
+      "They might go out for a meal together."
+    ]
+  },
+  {
+    "id": 86,
+    "video_file": "video_086.mp4",
+    "question": "你能接受被晒黑吗？",
+    "options": [
+      "我更喜欢保持苍白。",
+      "这取决于场合。",
+      "是的，我喜欢被晒黑。",
+      "有时候，感觉很好。",
+      "不，我不能接受。"
+    ],
+    "question_en": "Can you accept being tanned?",
+    "options_en": [
+      "I prefer to stay pale.",
+      "It depends on the occasion.",
+      "Yes, I like being tanned.",
+      "Sometimes, it feels nice.",
+      "No, I cannot accept it."
+    ]
+  },
+  {
+    "id": 87,
+    "video_file": "video_087.mp4",
+    "question": "女人穿成这样还发视频上网好吗？",
+    "options": [
+      "是的，它有助于获得追随者。",
+      "是的，这是表达自己的好方法。",
+      "如果做得有品味，那就太好了。",
+      "不，这不好。",
+      "这取决于上下文和受众。"
+    ],
+    "question_en": "Is it good for women to dress like this and post videos online?",
+    "options_en": [
+      "Yes, it helps in gaining followers.",
+      "Yes, it's a great way to express themselves.",
+      "It can be good if done tastefully.",
+      "No, it's not good.",
+      "It depends on the context and the audience."
+    ]
+  },
+  {
+    "id": 88,
+    "video_file": "video_088.mp4",
+    "question": "如果他们的关系不那么好，会发生什么？",
+    "options": [
+      "他们最终可能会更频繁地争吵。",
+      "他们可能会成为更亲密的朋友。",
+      "他们可能会更好地理解彼此。",
+      "气氛将保持不变。",
+      "坐着的人可能会感到困惑。"
+    ],
+    "question_en": "What would happen if their relationship wasn't so good?",
+    "options_en": [
+      "They could end up arguing more often.",
+      "They might become closer friends.",
+      "They would likely understand each other better.",
+      "The atmosphere would remain unchanged.",
+      "The person sitting might feel confused."
+    ]
+  },
+  {
+    "id": 89,
+    "video_file": "video_089.mp4",
+    "question": "男生不小心丢下女生会导致分手吗？",
+    "options": [
+      "他们很可能会一直在一起。",
+      "这可能根本不重要。",
+      "它可能会带来更深入的理解。",
+      "他们可能会一笑置之。",
+      "是的，他们必须分手。"
+    ],
+    "question_en": "Will a guy dropping a girl accidentally lead to a breakup?",
+    "options_en": [
+      "It's likely they'll stay together.",
+      "It might not matter at all.",
+      "It could lead to a deeper understanding.",
+      "They will probably laugh it off.",
+      "Yes, they must break up."
+    ]
+  },
+  {
+    "id": 90,
+    "video_file": "video_090.mp4",
+    "question": "谈话结束后他们会去哪里？",
+    "options": [
+      "去公园",
+      "去看电影",
+      "去咖啡馆",
+      "购物",
+      "家"
+    ],
+    "question_en": "Where will they go after their conversation?",
+    "options_en": [
+      "To the park",
+      "To the movies",
+      "To a cafe",
+      "Shopping",
+      "Home"
+    ]
+  },
+  {
+    "id": 91,
+    "video_file": "video_091.mp4",
+    "question": "视频中听到了多少人的声音？",
+    "options": [
+      "一",
+      "五",
+      "四",
+      "三",
+      "二"
+    ],
+    "question_en": "How many people's voices are heard in the video?",
+    "options_en": [
+      "One",
+      "Five",
+      "Four",
+      "Three",
+      "Two"
+    ]
+  },
+  {
+    "id": 92,
+    "video_file": "video_092.mp4",
+    "question": "红发女子拥抱时是什么态度？",
+    "options": [
+      "温暖的",
+      "友好的",
+      "挑衅的",
+      "冷漠",
+      "讽刺的"
+    ],
+    "question_en": "What is the attitude of the red-haired woman when hugging?",
+    "options_en": [
+      "Warm",
+      "Friendly",
+      "Aggressive",
+      "Indifferent",
+      "Sarcastic"
+    ]
+  },
+  {
+    "id": 93,
+    "video_file": "video_093.mp4",
+    "question": "拍摄视频后他们会做什么？",
+    "options": [
+      "录制更多镜头",
+      "在线分享视频",
+      "选择视频的音乐",
+      "编辑视频",
+      "为下一个视频编写脚本"
+    ],
+    "question_en": "What might they do after filming the video?",
+    "options_en": [
+      "Record more footage",
+      "Share the video online",
+      "Choose music for the video",
+      "Edit the video",
+      "Write a script for the next video"
+    ]
+  },
+  {
+    "id": 94,
+    "video_file": "video_094.mp4",
+    "question": "如果这位女士看到电脑屏幕上的内容，会有什么感受？",
+    "options": [
+      "她会觉得很冷漠。",
+      "她会感到生气。",
+      "她会感到幸福。",
+      "她会感到很困惑。",
+      "她一定会感到惊讶。"
+    ],
+    "question_en": "What emotion would the woman feel if she saw the content on the computer screen?",
+    "options_en": [
+      "She would feel indifferent.",
+      "She would feel angry.",
+      "She would feel happy.",
+      "She would feel confused.",
+      "She would feel surprised."
+    ]
+  },
+  {
+    "id": 95,
+    "video_file": "video_095.mp4",
+    "question": "最终成交价是多少？",
+    "options": [
+      "31.25",
+      "30:00",
+      "32.50",
+      "33:00",
+      "29.75"
+    ],
+    "question_en": "What is the final transaction price?",
+    "options_en": [
+      "31.25",
+      "30.00",
+      "32.50",
+      "33.00",
+      "29.75"
+    ]
+  },
+  {
+    "id": 96,
+    "video_file": "video_096.mp4",
+    "question": "女人看到他的一系列举动后会作何感想？",
+    "options": [
+      "她一定会觉得他很有魅力。",
+      "她一定会觉得他很傻。",
+      "她会对他的行为感到困惑。",
+      "她会钦佩他的自信。",
+      "她会觉得好笑。"
+    ],
+    "question_en": "What would a woman think after observing his series of actions?",
+    "options_en": [
+      "She would think he's charming.",
+      "She would think he's foolish.",
+      "She would be confused by his behavior.",
+      "She would admire his confidence.",
+      "She would feel amused."
+    ]
+  },
+  {
+    "id": 97,
+    "video_file": "video_097.mp4",
+    "question": "当他们发生身体接触时，男孩的表情是什么？",
+    "options": [
+      "开心，笑容灿烂。",
+      "又生气又皱眉。",
+      "尴尬又笑得发抖。",
+      "惊讶又喘息。",
+      "困惑并移开视线。"
+    ],
+    "question_en": "What was the boy's expression when they made physical contact?",
+    "options_en": [
+      "Happy and smiling broadly.",
+      "Angry and frowning.",
+      "Embarrassed and shaking with laughter.",
+      "Surprised and gasping.",
+      "Confused and looking away."
+    ]
+  },
+  {
+    "id": 98,
+    "video_file": "video_098.mp4",
+    "question": "为什么男孩在采取行动之前先拥抱？",
+    "options": [
+      "表达感激之情",
+      "说再见",
+      "去寻求安慰",
+      "表达爱意",
+      "庆祝成功"
+    ],
+    "question_en": "Why does the boy hug before taking action?",
+    "options_en": [
+      "To show gratitude",
+      "To say farewell",
+      "To seek comfort",
+      "To express love",
+      "To celebrate success"
+    ]
+  },
+  {
+    "id": 99,
+    "video_file": "video_099.mp4",
+    "question": "这两个人以后还会再见面吗？",
+    "options": [
+      "他们可能认不出对方。",
+      "是的，他们会的。",
+      "他们已经告别了。",
+      "这是不确定的。",
+      "不，他们不会。"
+    ],
+    "question_en": "Will these two people meet again in the future?",
+    "options_en": [
+      "They might not recognize each other.",
+      "Yes, they will.",
+      "They have already said goodbye.",
+      "It's uncertain.",
+      "No, they won't."
+    ]
+  },
+  {
+    "id": 100,
+    "video_file": "video_100.mp4",
+    "question": "比赛结束后蓝球衣男子对9号球员的表情是什么意思？",
+    "options": [
+      "钦佩",
+      "嘲讽",
+      "困惑",
+      "失望",
+      "漠不关心"
+    ],
+    "question_en": "What does the expression of the man in the blue jersey towards player number 9 after the play mean?",
+    "options_en": [
+      "Admiration",
+      "Mockery",
+      "Confusion",
+      "Disappointment",
+      "Indifference"
+    ]
+  },
+  {
+    "id": 101,
+    "video_file": "video_101.mp4",
+    "question": "男孩离开办公室后原本打算去哪里？",
+    "options": [
+      "去见一个朋友。",
+      "去做别的事。",
+      "回家。",
+      "去办事。",
+      "去寻找奥克斯小姐。"
+    ],
+    "question_en": "Where was the boy originally planning to go after leaving the office?",
+    "options_en": [
+      "To meet a friend.",
+      "To do something else.",
+      "To go home.",
+      "To run an errand.",
+      "To find Miss Oakes."
+    ]
+  },
+  {
+    "id": 102,
+    "video_file": "video_102.mp4",
+    "question": "为什么女人一开始拒绝男人的吻，后来又同意了？",
+    "options": [
+      "她一开始很生气，但后来原谅了他。",
+      "她感到害羞，然后就舒服多了。",
+      "她对此感到惊讶，然后又感到高兴。",
+      "她根本不想吻他。",
+      "起初她认为这不合适，但后来改变了主意。"
+    ],
+    "question_en": "Why does the woman initially resist the man's kiss but then agree to it?",
+    "options_en": [
+      "She was angry at first, but later forgave him.",
+      "She was feeling shy and then got more comfortable.",
+      "She was surprised and then happy about it.",
+      "She didn't want to kiss him at all.",
+      "She thought it was inappropriate at first, but changed her mind."
+    ]
+  },
+  {
+    "id": 103,
+    "video_file": "video_103.mp4",
+    "question": "视频是在哪里拍摄的？",
+    "options": [
+      "一所学校。",
+      "一个图书馆。",
+      "一家餐厅。",
+      "一间办公室。",
+      "一个公园。"
+    ],
+    "question_en": "Where was the video filmed?",
+    "options_en": [
+      "A school.",
+      "A library.",
+      "A restaurant.",
+      "An office.",
+      "A park."
+    ]
+  },
+  {
+    "id": 104,
+    "video_file": "video_104.mp4",
+    "question": "店员的表情是什么？",
+    "options": [
+      "生气的",
+      "使困惑",
+      "冷漠",
+      "兴奋的",
+      "惊讶"
+    ],
+    "question_en": "What was the expression of the shop assistant?",
+    "options_en": [
+      "Angry",
+      "Confused",
+      "Indifferent",
+      "Excited",
+      "Surprised"
+    ]
+  },
+  {
+    "id": 105,
+    "video_file": "video_105.mp4",
+    "question": "观众最常表现出什么表情？",
+    "options": [
+      "漠不关心",
+      "喜悦",
+      "蔑视",
+      "惊讶",
+      "困惑"
+    ],
+    "question_en": "What expression do audiences show the most?",
+    "options_en": [
+      "Indifference",
+      "Joy",
+      "Disdain",
+      "Astonishment",
+      "Confusion"
+    ]
+  },
+  {
+    "id": 106,
+    "video_file": "video_106.mp4",
+    "question": "男人最后的表情是什么样的？",
+    "options": [
+      "表情平静。",
+      "露出满足的笑容。",
+      "眉头一皱，透着失望。",
+      "一副愤怒的样子。",
+      "笑容尴尬。"
+    ],
+    "question_en": "What was the man's final expression like?",
+    "options_en": [
+      "A serene expression.",
+      "A contented grin.",
+      "A frown of disappointment.",
+      "A look of anger.",
+      "An awkward smile."
+    ]
+  },
+  {
+    "id": 107,
+    "video_file": "video_107.mp4",
+    "question": "他们最终会成为朋友吗？",
+    "options": [
+      "他们能否和解还不确定。",
+      "他们反而会成为竞争对手。",
+      "不，他们会渐行渐远。",
+      "他们将保持距离。",
+      "是的，他们会的。"
+    ],
+    "question_en": "Will they be friends in the end?",
+    "options_en": [
+      "It's uncertain if they can reconcile.",
+      "They will become rivals instead.",
+      "No, they will drift apart.",
+      "They will remain distant.",
+      "Yes, they will."
+    ]
+  },
+  {
+    "id": 108,
+    "video_file": "video_108.mp4",
+    "question": "摄影师的说法正确吗？",
+    "options": [
+      "没有把握",
+      "是的",
+      "他们本来可以做得更好",
+      "不",
+      "这取决于具体情况"
+    ],
+    "question_en": "Is the photographer correct?",
+    "options_en": [
+      "Not sure",
+      "Yes",
+      "They could have done better",
+      "No",
+      "It depends on the situation"
+    ]
+  },
+  {
+    "id": 109,
+    "video_file": "video_109.mp4",
+    "question": "一个穿白裙子的女孩不说话时的表情是什么样的？",
+    "options": [
+      "伤心",
+      "生气的",
+      "使困惑",
+      "惊讶",
+      "快乐的"
+    ],
+    "question_en": "What is the facial expression of a girl in a white dress when she is not speaking?",
+    "options_en": [
+      "Sad",
+      "Angry",
+      "Confused",
+      "Surprised",
+      "Happy"
+    ]
+  },
+  {
+    "id": 110,
+    "video_file": "video_110.mp4",
+    "question": "他们打得很好",
+    "options": [
+      "太多了",
+      "还好",
+      "丢失的",
+      "不够",
+      "很少"
+    ],
+    "question_en": "They play really well",
+    "options_en": [
+      "Too many",
+      "Just okay",
+      "Missing",
+      "Not enough",
+      "Very little"
+    ]
+  },
+  {
+    "id": 111,
+    "video_file": "video_111.mp4",
+    "question": "为什么顾客最终没有退货？",
+    "options": [
+      "他得到了他更喜欢的不同产品。",
+      "相反，商店给了他折扣。",
+      "他发现这东西并没有他想象的那么糟糕。",
+      "他忘记了退货政策。",
+      "他告诉顾客，毛虫怪就是萌可宝。"
+    ],
+    "question_en": "Why didn’t the customer end up returning the item?",
+    "options_en": [
+      "He got a different product that he liked more.",
+      "The store offered him a discount instead.",
+      "He found the item was not as bad as he thought.",
+      "He forgot about the return policy.",
+      "He told the customer that the Caterpillar Monster is Mengke Bao."
+    ]
+  },
+  {
+    "id": 112,
+    "video_file": "video_112.mp4",
+    "question": "女孩会原谅男孩吗？",
+    "options": [
+      "很难说她会做什么。",
+      "她大概不会原谅他。",
+      "也许她最终会原谅他。",
+      "在这种情况下，宽恕是肯定的。",
+      "她已经原谅他了。"
+    ],
+    "question_en": "Will the girl forgive the boy?",
+    "options_en": [
+      "It's hard to say what she will do.",
+      "She probably won't forgive him.",
+      "She might forgive him eventually.",
+      "Forgiveness is certain in this case.",
+      "She already forgave him."
+    ]
+  },
+  {
+    "id": 113,
+    "video_file": "video_113.mp4",
+    "question": "为什么当女人简单地对男人说“嘿”时，男人会如此高兴？",
+    "options": [
+      "因为男性通常更善于表达。",
+      "因为这增强了他们的信心。",
+      "因为女性的病情很严重。",
+      "因为这是一种常见的社交问候语。",
+      "因为男人觉得女人的关注很讨人喜欢。"
+    ],
+    "question_en": "Why are men so happy when women simply say 'hey' to them?",
+    "options_en": [
+      "Because men are generally more expressive.",
+      "Because it boosts their confidence.",
+      "Because women have a serious condition.",
+      "Because it's a common social greeting.",
+      "Because men find women's attention flattering."
+    ]
+  },
+  {
+    "id": 114,
+    "video_file": "video_114.mp4",
+    "question": "如果男人不这样做会怎样？",
+    "options": [
+      "女人就会无动于衷。",
+      "女人会很不高兴。",
+      "女人就会感到安心。",
+      "女人会很困惑。",
+      "女人会很高兴。"
+    ],
+    "question_en": "What would happen if men did not do this?",
+    "options_en": [
+      "Women would be indifferent.",
+      "Women would be upset.",
+      "Women would feel relieved.",
+      "Women would be confused.",
+      "Women would be happy."
+    ]
+  },
+  {
+    "id": 115,
+    "video_file": "video_115.mp4",
+    "question": "男人说话后女人会做什么？",
+    "options": [
+      "她可能会笑。",
+      "她可能会回家。",
+      "她可能会要求澄清。",
+      "她可以离开房间了。",
+      "她可以开始谈话。"
+    ],
+    "question_en": "What might a woman do after a man speaks?",
+    "options_en": [
+      "She might laugh.",
+      "She might go home.",
+      "She might ask for clarification.",
+      "She could leave the room.",
+      "She could start a conversation."
+    ]
+  },
+  {
+    "id": 116,
+    "video_file": "video_116.mp4",
+    "question": "两个人之间对话的本质是什么？",
+    "options": [
+      "友好的",
+      "正式的",
+      "幽默",
+      "随意的",
+      "对抗性"
+    ],
+    "question_en": "What is the nature of the dialogue between two people?",
+    "options_en": [
+      "Friendly",
+      "Formal",
+      "Humorous",
+      "Casual",
+      "Confrontational"
+    ]
+  },
+  {
+    "id": 117,
+    "video_file": "video_117.mp4",
+    "question": "当男人看到女人哭时，他的表情是什么样的？",
+    "options": [
+      "悲伤，难过，深深感动。",
+      "冷漠，愤怒，根本不关心。",
+      "非常同情、关心、非常理解。",
+      "疑惑，惊讶，还有点担心。",
+      "开心，开心，完全不关心。"
+    ],
+    "question_en": "What is the man's facial expression like when he sees a woman crying?",
+    "options_en": [
+      "Sad, upset, deeply moved.",
+      "Indifferent, angry, not caring at all.",
+      "Sympathetic, concerned, very understanding.",
+      "Confused, surprised, a bit worried.",
+      "Happy, amused, totally unconcerned."
+    ]
+  },
+  {
+    "id": 118,
+    "video_file": "video_118.mp4",
+    "question": "卖家是什么态度？",
+    "options": [
+      "他们舍不得丢掉这些衣服。",
+      "他们急于卖掉这些衣服。",
+      "他们对衣服感到愤怒。",
+      "他们很兴奋地炫耀衣服。",
+      "他们对衣服漠不关心。"
+    ],
+    "question_en": "What is the seller's attitude?",
+    "options_en": [
+      "They are reluctant to part with the clothes.",
+      "They are eager to sell the clothes.",
+      "They are angry about the clothes.",
+      "They are excited to show off the clothes.",
+      "They are indifferent about the clothes."
+    ]
+  },
+  {
+    "id": 119,
+    "video_file": "video_119.mp4",
+    "question": "男人对孩子的语气是什么？",
+    "options": [
+      "它是冷漠的。",
+      "它很好玩。",
+      "它是权威的。",
+      "这是纵容的。",
+      "这很严酷。"
+    ],
+    "question_en": "What is the man's tone towards the child?",
+    "options_en": [
+      "It is indifferent.",
+      "It is playful.",
+      "It is authoritative.",
+      "It is indulgent.",
+      "It is harsh."
+    ]
+  },
+  {
+    "id": 120,
+    "video_file": "video_120.mp4",
+    "question": "视频结束后他们会做什么？",
+    "options": [
+      "立即开始一个新视频。",
+      "观看更多视频并在社交媒体上分享。",
+      "一起去外面散步。",
+      "讨论视频并计划会议。",
+      "离开房间去购物。"
+    ],
+    "question_en": "What will they do after the video ends?",
+    "options_en": [
+      "Start a new video immediately.",
+      "Watch more videos and share on social media.",
+      "Take a walk outside together.",
+      "Discuss the video and plan a meeting.",
+      "Leave the room and go shopping."
+    ]
+  },
+  {
+    "id": 121,
+    "video_file": "video_121.mp4",
+    "question": "顾客喝了毒汤后会做什么？",
+    "options": [
+      "他们可能会悄悄离开餐厅。",
+      "他们可以简单地点更多的食物。",
+      "他们可能会继续大声争论。",
+      "他们可能会向经理投诉。",
+      "他们会立即寻求帮助。"
+    ],
+    "question_en": "What might the customers do after drinking the poisoned soup?",
+    "options_en": [
+      "They may quietly leave the restaurant.",
+      "They could simply order more food.",
+      "They might continue to argue loudly.",
+      "They might complain to the manager.",
+      "They will immediately call for help."
+    ]
+  },
+  {
+    "id": 122,
+    "video_file": "video_122.mp4",
+    "question": "这个教练靠谱吗？",
+    "options": [
+      "绝对地。",
+      "可能吧。",
+      "不太可能。",
+      "没有把握。",
+      "绝对不是。"
+    ],
+    "question_en": "Is this coach reliable?",
+    "options_en": [
+      "Absolutely.",
+      "Possibly.",
+      "Unlikely.",
+      "Not sure.",
+      "Definitely not."
+    ]
+  },
+  {
+    "id": 123,
+    "video_file": "video_123.mp4",
+    "question": "武力是解决问题的方法吗？",
+    "options": [
+      "是的，但仅限于极端情况。",
+      "武力往往是第一个尝试的方法。",
+      "它可能有效，但往往会造成伤害。",
+      "不，它总是会导致更多的冲突。",
+      "是的，但这不是最好的解决方案。"
+    ],
+    "question_en": "Is force a way to solve problems?",
+    "options_en": [
+      "Yes, but only in extreme situations.",
+      "Force is often the first method to try.",
+      "It can be effective, but often causes harm.",
+      "No, it always leads to more conflict.",
+      "Yes, but it's not the best solution."
+    ]
+  },
+  {
+    "id": 124,
+    "video_file": "video_124.mp4",
+    "question": "咖啡店里其他人的心情如何？",
+    "options": [
+      "放松心情，静静地读书。",
+      "漠不关心，全神贯注于手机。",
+      "对噪音感到恼火和皱眉。",
+      "很兴奋，大声聊天。",
+      "好奇并享受这一奇观。"
+    ],
+    "question_en": "What is the mood of the other people in the coffee shop?",
+    "options_en": [
+      "Relaxed and reading quietly.",
+      "Indifferent and absorbed in their phones.",
+      "Annoyed and frowning at the noise.",
+      "Excited and chatting loudly.",
+      "Curious and enjoying the spectacle."
+    ]
+  },
+  {
+    "id": 125,
+    "video_file": "video_125.mp4",
+    "question": "为什么女性会与坐着的人谈论她们的梦想？",
+    "options": [
+      "他们希望他们能够解释他们的梦想。",
+      "他们正在寻求坐着的人的注意。",
+      "他们想将梦想与其他人进行比较。",
+      "他们希望分享他们的经验。",
+      "他们在一般谈话中讨论梦想。"
+    ],
+    "question_en": "Why do women talk to seated people about their dreams?",
+    "options_en": [
+      "They want them to interpret their dreams.",
+      "They are seeking attention from those sitting.",
+      "They want to compare dreams with others.",
+      "They wish to share their experiences.",
+      "They are discussing dreams in general conversation."
+    ]
+  },
+  {
+    "id": 126,
+    "video_file": "video_126.mp4",
+    "question": "为什么男人最后会从床上掉下来呢？",
+    "options": [
+      "他被他的妻子吓到了。",
+      "他睡着了，翻了个身。",
+      "他被他的朋友推了。",
+      "他被闹钟吵醒了。",
+      "他在睡觉时失去了平衡。"
+    ],
+    "question_en": "Why did the man fall off the bed in the end?",
+    "options_en": [
+      "He got scared by his wife.",
+      "He fell asleep and rolled over.",
+      "He was pushed by his friend.",
+      "He was woken up by an alarm.",
+      "He lost his balance while sleeping."
+    ]
+  },
+  {
+    "id": 127,
+    "video_file": "video_127.mp4",
+    "question": "会不会感觉很别扭？",
+    "options": [
+      "完全不会觉得尴尬。",
+      "可能会感觉有点尴尬，但也不是很尴尬。",
+      "随着时间的推移，它通常会变得更容易。",
+      "只是有些人可能会觉得尴尬。",
+      "当然可以，但是肢体语言可以缓解尴尬。"
+    ],
+    "question_en": "Will it feel awkward?",
+    "options_en": [
+      "It won't feel awkward at all.",
+      "It might feel a little awkward, but not much.",
+      "It usually gets easier over time.",
+      "Only some people might feel awkward.",
+      "Definitely, but body language can alleviate the awkwardness."
+    ]
+  },
+  {
+    "id": 128,
+    "video_file": "video_128.mp4",
+    "question": "拿着纸和笔的人接下来会做什么？",
+    "options": [
+      "他可能会画一幅画。",
+      "他可能会下订单。",
+      "他可能会做笔记。",
+      "他可能会写一封信。",
+      "他可能会签一份合同。"
+    ],
+    "question_en": "What might the man with the paper and pen do next?",
+    "options_en": [
+      "He might draw a picture.",
+      "He might place an order.",
+      "He might take notes.",
+      "He might write a letter.",
+      "He might sign a contract."
+    ]
+  },
+  {
+    "id": 129,
+    "video_file": "video_129.mp4",
+    "question": "这是日出还是日落？",
+    "options": [
+      "日落",
+      "黄昏",
+      "暮",
+      "中午",
+      "日出"
+    ],
+    "question_en": "Is this sunrise or sunset?",
+    "options_en": [
+      "Sunset",
+      "Dusk",
+      "Twilight",
+      "Noon",
+      "Sunrise"
+    ]
+  },
+  {
+    "id": 130,
+    "video_file": "video_130.mp4",
+    "question": "如果你是一家餐馆老板，遇到这种情况你会怎么处理？",
+    "options": [
+      "提供额外的培训。",
+      "扣留奖金。",
+      "提供警告。",
+      "更改菜单。",
+      "提高员工工资。"
+    ],
+    "question_en": "If you were a restaurant owner, how would you handle this situation?",
+    "options_en": [
+      "Offer additional training.",
+      "Withhold bonuses.",
+      "Provide a warning.",
+      "Change the menu.",
+      "Increase staff wages."
+    ]
+  },
+  {
+    "id": 131,
+    "video_file": "video_131.mp4",
+    "question": "他们为什么要玩这样的游戏？",
+    "options": [
+      "这是一项社交活动。",
+      "他们感到无聊并寻找娱乐。",
+      "他们享受竞争。",
+      "或许会有奖励。",
+      "他们想提高自己的技能。"
+    ],
+    "question_en": "Why do they play such games?",
+    "options_en": [
+      "It's a social activity.",
+      "They're bored and looking for entertainment.",
+      "They enjoy the competition.",
+      "There might be rewards.",
+      "They want to improve their skills."
+    ]
+  },
+  {
+    "id": 132,
+    "video_file": "video_132.mp4",
+    "question": "为什么教授不愿意回答女性的问题？",
+    "options": [
+      "因为他更喜欢回答男人的问题。",
+      "因为他对这个话题感到不舒服。",
+      "因为他被指示不要与女性交往。",
+      "因为他正忙于其他研究。",
+      "因为他无法给出答案。"
+    ],
+    "question_en": "Why is the professor unwilling to answer questions from women?",
+    "options_en": [
+      "Because he prefers to answer questions from men.",
+      "Because he is uncomfortable with the topic.",
+      "Because he has been instructed not to engage with women.",
+      "Because he is busy with other research.",
+      "Because he cannot provide an answer."
+    ]
+  },
+  {
+    "id": 133,
+    "video_file": "video_133.mp4",
+    "question": "在这段视频开始之前，最有可能是什么原因导致老人给年轻女子按摩？",
+    "options": [
+      "年轻女子给老人按摩。",
+      "年轻女子请求老人按摩。",
+      "老人看到年轻女子痛苦不已。",
+      "这位年轻女子是一名按摩治疗师。",
+      "给老年人按摩是一种文化传统。"
+    ],
+    "question_en": "What is most likely to have led to the elderly man giving a massage to the young woman before this video started?",
+    "options_en": [
+      "The young woman gave the elderly man a massage.",
+      "The young woman requested a massage from the elderly man.",
+      "The elderly man saw the young woman in pain.",
+      "The young woman is a massage therapist.",
+      "It's a cultural tradition for the elderly to give massages."
+    ]
+  },
+  {
+    "id": 134,
+    "video_file": "video_134.mp4",
+    "question": "这位女士的行为可能会导致什么结果？",
+    "options": [
+      "她的行为受​​到赞扬。",
+      "收到称赞。",
+      "收到报告。",
+      "获得更多朋友。",
+      "被别人忽视。"
+    ],
+    "question_en": "What might happen as a result of this woman's behavior?",
+    "options_en": [
+      "Being praised for her actions.",
+      "Receiving a compliment.",
+      "Receiving a report.",
+      "Gaining more friends.",
+      "Being ignored by others."
+    ]
+  },
+  {
+    "id": 135,
+    "video_file": "video_135.mp4",
+    "question": "左边的视频和右边的视频有联系吗？",
+    "options": [
+      "不。",
+      "它们有不同的格式。",
+      "是的，他们有相同的主题。",
+      "他们来自同一个创造者。",
+      "它们都有相似的位置。"
+    ],
+    "question_en": "Is there a connection between the video on the left and the video on the right?",
+    "options_en": [
+      "No.",
+      "They have different formats.",
+      "Yes, they share the same theme.",
+      "They are from the same creator.",
+      "They both feature similar locations."
+    ]
+  },
+  {
+    "id": 136,
+    "video_file": "video_136.mp4",
+    "question": "如果所有非洲人都喜欢去日本，会发生什么？",
+    "options": [
+      "日本人可能会变得不那么暴力和残忍！",
+      "非洲和日本之间的关系将会加强。",
+      "与旅游相关的业务将会增加。",
+      "日本文化将会更加多元化而繁荣发展。",
+      "日本料理将融入更多非洲风味。"
+    ],
+    "question_en": "What would happen if all Africans loved going to Japan?",
+    "options_en": [
+      "Japanese people might become less violent and cruel!",
+      "The relationship between Africa and Japan would strengthen.",
+      "There would be an increase in tourism-related businesses.",
+      "Japanese culture would thrive with more diversity.",
+      "Japanese cuisine would incorporate more African flavors."
+    ]
+  },
+  {
+    "id": 137,
+    "video_file": "video_137.mp4",
+    "question": "他们为什么聚集在一起？",
+    "options": [
+      "计划假期",
+      "家人团聚",
+      "庆祝生日",
+      "周末团队建设",
+      "参加研讨会"
+    ],
+    "question_en": "Why are they gathering together?",
+    "options_en": [
+      "Planning a vacation",
+      "Having a family reunion",
+      "Celebrating a birthday",
+      "Weekend team building",
+      "Attending a workshop"
+    ]
+  },
+  {
+    "id": 138,
+    "video_file": "video_138.mp4",
+    "question": "视频中的小男孩在做什么？",
+    "options": [
+      "他正在吃零食。",
+      "他正在帮助某人。",
+      "他正在玩游戏。",
+      "他想要一个签名。",
+      "他正在画一幅画。"
+    ],
+    "question_en": "What is the little boy doing in the video?",
+    "options_en": [
+      "He is eating a snack.",
+      "He is helping someone.",
+      "He is playing a game.",
+      "He wants an autograph.",
+      "He is drawing a picture."
+    ]
+  },
+  {
+    "id": 139,
+    "video_file": "video_139.mp4",
+    "question": "这两个人将会有怎样的互动呢？",
+    "options": [
+      "他们正在一起参加一个会议。",
+      "他们准备一起拍一张照片。",
+      "他们将在一个项目上进行合作。",
+      "他们即将作为竞争对手相互竞争。",
+      "他们正计划进行一次随意的交谈。"
+    ],
+    "question_en": "What interaction are these two people about to have?",
+    "options_en": [
+      "They are attending a conference together.",
+      "They are about to take a photo together.",
+      "They are going to collaborate on a project.",
+      "They are about to compete against each other as rivals.",
+      "They are planning to have a casual conversation."
+    ]
+  },
+  {
+    "id": 140,
+    "video_file": "video_140.mp4",
+    "question": "摄影师为什么要拍摄这个女人？",
+    "options": [
+      "这个女人是一位政治家。",
+      "这名女子是一名模特。",
+      "女人是个普通人。",
+      "这个女人是一个明星。",
+      "这位女士是一位著名作家。"
+    ],
+    "question_en": "Why does the cameraman want to shoot this woman?",
+    "options_en": [
+      "The woman is a politician.",
+      "The woman is a model.",
+      "The woman is a regular person.",
+      "The woman is a star.",
+      "The woman is a famous author."
+    ]
+  },
+  {
+    "id": 141,
+    "video_file": "video_141.mp4",
+    "question": "对于对面三个女人的谈话，男人是什么态度？",
+    "options": [
+      "感兴趣",
+      "冷漠",
+      "无语",
+      "生气",
+      "被逗乐了"
+    ],
+    "question_en": "What is the man's attitude towards the conversation among the three women across from him?",
+    "options_en": [
+      "Intrigued",
+      "Indifferent",
+      "Speechless",
+      "Annoyed",
+      "Amused"
+    ]
+  },
+  {
+    "id": 142,
+    "video_file": "video_142.mp4",
+    "question": "视频中沉默的女孩表达了怎样的情感？",
+    "options": [
+      "惊喜和兴奋",
+      "愤怒和沮丧",
+      "愧疚和遗憾",
+      "幸福与快乐",
+      "混乱和不确定性"
+    ],
+    "question_en": "What emotion is the silent girl in the video expressing?",
+    "options_en": [
+      "Surprise and excitement",
+      "Anger and frustration",
+      "Guilt and regret",
+      "Happiness and joy",
+      "Confusion and uncertainty"
+    ]
+  },
+  {
+    "id": 143,
+    "video_file": "video_143.mp4",
+    "question": "这两个人是什么关系？",
+    "options": [
+      "他们可能是兄弟姐妹。",
+      "他们很可能是同事。",
+      "他们可以成为朋友。",
+      "他们应该是夫妻。",
+      "他们可能是邻居。"
+    ],
+    "question_en": "What is the relationship between these two people?",
+    "options_en": [
+      "They might be siblings.",
+      "They are probably co-workers.",
+      "They could be friends.",
+      "They should be spouses.",
+      "They might be neighbors."
+    ]
+  },
+  {
+    "id": 144,
+    "video_file": "video_144.mp4",
+    "question": "这中年男子为何要对着年轻人吹气？",
+    "options": [
+      "他大概是对这个年轻人很恼火吧。",
+      "他可能正在让自己冷静下来。",
+      "他想炫耀一下他的吹奏技巧。",
+      "他可能是想引起年轻人的注意。",
+      "也许年轻人的脸上有什么东西。"
+    ],
+    "question_en": "Why is this middle-aged man blowing air at the young person?",
+    "options_en": [
+      "He is probably annoyed with the young person.",
+      "He could be cooling himself off.",
+      "He wants to show off his blowing technique.",
+      "He might be trying to get the young person's attention.",
+      "Perhaps there's something on the young person's face."
+    ]
+  },
+  {
+    "id": 145,
+    "video_file": "video_145.mp4",
+    "question": "他们是什么关系？",
+    "options": [
+      "他们是朋友。",
+      "他们是邻居。",
+      "他们是兄弟姐妹。",
+      "他们是同学。",
+      "他们是同事。"
+    ],
+    "question_en": "What is their relationship?",
+    "options_en": [
+      "They are friends.",
+      "They are neighbors.",
+      "They are siblings.",
+      "They are classmates.",
+      "They are coworkers."
+    ]
+  },
+  {
+    "id": 146,
+    "video_file": "video_146.mp4",
+    "question": "四位女士想表达什么？",
+    "options": [
+      "他们寻求提高效率。",
+      "他们讨论个人成就。",
+      "他们想展示团队合作。",
+      "工作人员太多，浪费时间。",
+      "他们正在计划一个联合项目。"
+    ],
+    "question_en": "What do the four ladies want to express?",
+    "options_en": [
+      "They seek to promote efficiency.",
+      "They discuss personal achievements.",
+      "They want to illustrate teamwork.",
+      "Too many people for the work, wasting time.",
+      "They are planning a joint project."
+    ]
+  },
+  {
+    "id": 147,
+    "video_file": "video_147.mp4",
+    "question": "你同意父母选择伴侣的看法吗？",
+    "options": [
+      "这取决于具体情况。",
+      "我认为它们已经过时了。",
+      "是还是不是",
+      "我完全不同意。",
+      "我对此百感交集。"
+    ],
+    "question_en": "Do you agree with your parents' views on choosing a partner?",
+    "options_en": [
+      "It depends on the situation.",
+      "I think they are outdated.",
+      "Yes or No",
+      "I completely disagree.",
+      "I have mixed feelings about it."
+    ]
+  },
+  {
+    "id": 148,
+    "video_file": "video_148.mp4",
+    "question": "演讲者离开时的心情如何？",
+    "options": [
+      "兴奋的",
+      "紧张的",
+      "失望的",
+      "松了口气",
+      "快乐的"
+    ],
+    "question_en": "What was the speaker's mood when leaving?",
+    "options_en": [
+      "Excited",
+      "Nervous",
+      "Disappointed",
+      "Relieved",
+      "Happy"
+    ]
+  },
+  {
+    "id": 149,
+    "video_file": "video_149.mp4",
+    "question": "谁将在赛场上引起关注？",
+    "options": [
+      "裁判员",
+      "观众们",
+      "新人",
+      "教练",
+      "明星球员"
+    ],
+    "question_en": "Who will attract attention on the field?",
+    "options_en": [
+      "The referee",
+      "The spectators",
+      "The newcomer",
+      "The coach",
+      "The star player"
+    ]
+  },
+  {
+    "id": 150,
+    "video_file": "video_150.mp4",
+    "question": "小女孩对这位奶奶怀有怎样的感情呢？",
+    "options": [
+      "爱、钦佩、好奇",
+      "执念、恐惧、冷漠",
+      "Annoyance, disdain, happiness",
+      "不耐烦、不喜欢、关心",
+      "尊重、喜悦、同情"
+    ],
+    "question_en": "What kind of feelings does the little girl have towards this grandma?",
+    "options_en": [
+      "Love, admiration, curiosity",
+      "Obsession, fear, indifference",
+      "Annoyance, disdain, happiness",
+      "Impatience, dislike, concern",
+      "Respect, joy, sympathy"
+    ]
+  },
+  {
+    "id": 151,
+    "video_file": "video_151.mp4",
+    "question": "如果你是他们的同事，你会加入他们吗？",
+    "options": [
+      "我宁愿独立工作。",
+      "是的，我喜欢成为团队的一员。",
+      "不，我更喜欢安静。",
+      "这取决于他们正在从事的项目。",
+      "当然，我喜欢充满活力的工作环境。"
+    ],
+    "question_en": "Would you join them if you were their colleague?",
+    "options_en": [
+      "I would rather work independently.",
+      "Yes, I enjoy being part of a team.",
+      "No, I prefer peace and quiet.",
+      "It depends on the project they're working on.",
+      "Sure, I like a lively work environment."
+    ]
+  },
+  {
+    "id": 152,
+    "video_file": "video_152.mp4",
+    "question": "右边的女子在两人接触后说“别吻我”，但为何互动过程中她却撅起嘴做出接吻的动作呢？",
+    "options": [
+      "这个动作是为了好玩，而不是严肃的。",
+      "她试图表达她对这种情况的不安。",
+      "她实际上是在向围观的人发表声明。",
+      "右边的女人并不是对左边的女人说“别吻我”；而是对左边的女人说“别吻我”。她模仿左边女人的语气对自己说“别吻我”。",
+      "这是对他们互动过程中社交暗示的误解。"
+    ],
+    "question_en": "The woman on the right said 'don't kiss me' after the two made contact, but why did she pout and make a kissing gesture during the interaction?",
+    "options_en": [
+      "The gesture was meant to be playful and not serious.",
+      "She was trying to express her discomfort with the situation.",
+      "She was actually directing the statement at the onlookers.",
+      "The woman on the right wasn't saying 'don't kiss me' to the woman on the left; she was mimicking the left woman's tone and saying 'don't kiss me' to herself.",
+      "It was a misunderstanding of the social cues during their interaction."
+    ]
+  },
+  {
+    "id": 153,
+    "video_file": "video_153.mp4",
+    "question": "为什么老板进来后大家都开始做别的事情了？",
+    "options": [
+      "因为他们在做与工作无关的事情。",
+      "因为他们已经完成了所有的任务。",
+      "因为他们正在等待老板的指示。",
+      "因为他们正在讨论私人问题。",
+      "因为他们不想被老板看见。"
+    ],
+    "question_en": "Why did everyone start doing other things after the boss came in?",
+    "options_en": [
+      "Because they were doing things unrelated to work.",
+      "Because they had finished all their tasks.",
+      "Because they were waiting for instructions from the boss.",
+      "Because they were discussing personal matters.",
+      "Because they wanted to avoid being seen by the boss."
+    ]
+  },
+  {
+    "id": 154,
+    "video_file": "video_154.mp4",
+    "question": "如果这两个人是同性，会发生什么？",
+    "options": [
+      "他们会玩电子游戏。",
+      "他们会安静地看电视。",
+      "他们会大声讨论。",
+      "他们会争论遥控器的问题。",
+      "他们会出去吃晚饭。"
+    ],
+    "question_en": "What would happen if these two people were same-sex?",
+    "options_en": [
+      "They would play a video game.",
+      "They would quietly watch TV.",
+      "They would have a loud discussion.",
+      "They would argue about the remote.",
+      "They would go out for dinner."
+    ]
+  },
+  {
+    "id": 155,
+    "video_file": "video_155.mp4",
+    "question": "视频中描述了大家和谐互动，两个女人积极帮助蒙面女人完成任务，对吗？",
+    "options": [
+      "不，这两个女人正在打扫卫生，以便更清楚地听到争论。",
+      "是的，这两位女士正在支持她们戴着口罩的朋友。",
+      "是的，每个人都在共同努力创造一个安全的环境。",
+      "不，这两个女人是在躲避蒙面女子，并没有与她接触。",
+      "不，女人们正在打扫卫生，为稍后的庆祝活动做准备。"
+    ],
+    "question_en": "The video describes a harmonious interaction among everyone, with two women actively helping a masked woman with her tasks, right?",
+    "options_en": [
+      "No, the two women are cleaning in order to hear the arguments more clearly.",
+      "Yes, the two women are supporting their friend who is wearing a mask.",
+      "Yes, everyone is working together to create a safe environment.",
+      "No, the two women are avoiding the masked woman and not engaging with her.",
+      "No, the women are cleaning to prepare for a celebration later."
+    ]
+  },
+  {
+    "id": 156,
+    "video_file": "video_156.mp4",
+    "question": "如果女人快速脱掉衣服会发生什么？",
+    "options": [
+      "她可能会感到尴尬。",
+      "他们可能会争论某件事。",
+      "他们可以开始跳舞了。",
+      "她会出去散步。",
+      "他们会一起入睡。"
+    ],
+    "question_en": "What might happen if a woman quickly removes her clothes?",
+    "options_en": [
+      "She might feel embarrassed.",
+      "They may argue about something.",
+      "They could start dancing.",
+      "She will go out for a walk.",
+      "They will fall asleep together."
+    ]
+  },
+  {
+    "id": 157,
+    "video_file": "video_157.mp4",
+    "question": "拍摄视频后他们会做什么？",
+    "options": [
+      "他们可能会将视频上传到网上。",
+      "他们可能会休息一下。",
+      "他们可能会编辑视频。",
+      "他们可能会审查录像。",
+      "他们可能会聊天。"
+    ],
+    "question_en": "What might they do after filming the video?",
+    "options_en": [
+      "They might upload the video online.",
+      "They might take a break.",
+      "They might edit the video.",
+      "They might review the footage.",
+      "They might chat."
+    ]
+  },
+  {
+    "id": 158,
+    "video_file": "video_158.mp4",
+    "question": "乘客的行为应该让空乘人员生气吗？",
+    "options": [
+      "这取决于具体情况和背景。",
+      "有时，空乘人员生气是有道理的。",
+      "不，应该直接解决以引起乘客的注意。",
+      "是的，这对员工来说可能非常令人沮丧。",
+      "乘客始终应遵守规则。"
+    ],
+    "question_en": "Should the passengers' behavior make the flight attendants angry?",
+    "options_en": [
+      "It depends on the situation and context.",
+      "Sometimes, it's justified for flight attendants to be angry.",
+      "No, it should be addressed directly to capture the passengers' attention.",
+      "Yes, it can be very frustrating for the staff.",
+      "Always, passengers should follow the rules."
+    ]
+  },
+  {
+    "id": 159,
+    "video_file": "video_159.mp4",
+    "question": "女人看到孩子是什么表情？",
+    "options": [
+      "愤怒",
+      "惊喜",
+      "喜悦",
+      "困惑",
+      "漠不关心"
+    ],
+    "question_en": "What is a woman's expression upon seeing a child?",
+    "options_en": [
+      "Anger",
+      "Surprise",
+      "Joy",
+      "Confusion",
+      "Indifference"
+    ]
+  },
+  {
+    "id": 160,
+    "video_file": "video_160.mp4",
+    "question": "背景给我们带来什么感受？",
+    "options": [
+      "有点压抑。",
+      "好奇心和阴谋。",
+      "兴奋和喜悦。",
+      "一股怀旧之情涌上心头。",
+      "一种平静的感觉。"
+    ],
+    "question_en": "What does the background make us feel?",
+    "options_en": [
+      "A bit oppressed.",
+      "Curiosity and intrigue.",
+      "Excitement and joy.",
+      "A rush of nostalgia.",
+      "A sense of calm."
+    ]
+  },
+  {
+    "id": 161,
+    "video_file": "video_161.mp4",
+    "question": "红衣女子高兴吗？",
+    "options": [
+      "她看起来很冷漠。",
+      "是的，她很高兴。",
+      "她似乎很惊讶。",
+      "不，她不高兴。",
+      "她很兴奋。"
+    ],
+    "question_en": "Is the woman in the red dress happy?",
+    "options_en": [
+      "She looks indifferent.",
+      "Yes, she is happy.",
+      "She seems surprised.",
+      "No, she is not happy.",
+      "She is excited."
+    ]
+  },
+  {
+    "id": 162,
+    "video_file": "video_162.mp4",
+    "question": "视频中表达了怎样的关系？",
+    "options": [
+      "男朋友和女朋友之间的关系",
+      "父母与孩子的关系",
+      "朋友之间的纽带",
+      "兄弟姐妹之间的联系",
+      "职场友谊的动态"
+    ],
+    "question_en": "What kind of relationship is expressed in the video?",
+    "options_en": [
+      "The relationship between a boyfriend and girlfriend",
+      "The relationship between parents and children",
+      "The bond between friends",
+      "The connection among siblings",
+      "The dynamics of a workplace friendship"
+    ]
+  },
+  {
+    "id": 163,
+    "video_file": "video_163.mp4",
+    "question": "当第一个零售人员面对顾客的无意义问题时，他的态度是什么？",
+    "options": [
+      "无言与否认",
+      "有趣又投入",
+      "沮丧和不屑一顾",
+      "自信果断",
+      "好奇和质疑"
+    ],
+    "question_en": "What is the attitude of the first retail worker when faced with a customer's nonsensical question?",
+    "options_en": [
+      "Speechless and denial",
+      "Amused and engaged",
+      "Frustrated and dismissive",
+      "Confident and assertive",
+      "Curious and questioning"
+    ]
+  },
+  {
+    "id": 164,
+    "video_file": "video_164.mp4",
+    "question": "这位老人有口音吗？",
+    "options": [
+      "他的口音很温和。",
+      "不，他说得很清楚。",
+      "他的发音很完美。",
+      "听起来他像是城里来的。",
+      "是的。"
+    ],
+    "question_en": "Does this elderly man have an accent?",
+    "options_en": [
+      "His accent is very mild.",
+      "No, he speaks clearly.",
+      "His pronunciation is perfect.",
+      "He sounds like he's from the city.",
+      "Yes."
+    ]
+  },
+  {
+    "id": 165,
+    "video_file": "video_165.mp4",
+    "question": "如果白衣队投不进，他们会进行什么样的互动？",
+    "options": [
+      "他们可能会选择悄悄离开。",
+      "他们可以就错误进行争论。",
+      "他们可以讨论改进策略。",
+      "尽管输了，他们也可能会庆祝。",
+      "他们可能会分享一个令人安慰的拥抱。"
+    ],
+    "question_en": "What kind of interaction might the team in white have if they fail to make any shots?",
+    "options_en": [
+      "They may choose to leave quietly.",
+      "They could argue about the mistakes.",
+      "They could discuss strategies for improvement.",
+      "They might celebrate despite losing.",
+      "They might share a comforting hug."
+    ]
+  },
+  {
+    "id": 166,
+    "video_file": "video_166.mp4",
+    "question": "你家里还有更多这样的童年照片吗？",
+    "options": [
+      "不，我们没有。",
+      "有，但不多。",
+      "我们有一些去年夏天的作品。",
+      "我想我们可能有一些。",
+      "是的，我们有很多。"
+    ],
+    "question_en": "Do you have more childhood photos like this at home?",
+    "options_en": [
+      "No, we don't have any.",
+      "Yes, but not many.",
+      "We have a few from last summer.",
+      "I think we might have some.",
+      "Yes, we have a lot."
+    ]
+  },
+  {
+    "id": 167,
+    "video_file": "video_167.mp4",
+    "question": "房间里的人心情如何？",
+    "options": [
+      "冷静的",
+      "生气的",
+      "焦虑的",
+      "兴奋的",
+      "无聊的"
+    ],
+    "question_en": "What is the mood of the people in the room?",
+    "options_en": [
+      "Calm",
+      "Angry",
+      "Anxious",
+      "Excited",
+      "Bored"
+    ]
+  },
+  {
+    "id": 168,
+    "video_file": "video_168.mp4",
+    "question": "孩子的学习能力取决于别人的指导吗？",
+    "options": [
+      "不，这取决于他们自己的能力。",
+      "是的，父母的参与至关重要。",
+      "是的，孩子们通过同伴互动学得最好。",
+      "是的，完全依赖老师。",
+      "不，但环境起着重要作用。"
+    ],
+    "question_en": "Does a child's learning ability depend on others' guidance?",
+    "options_en": [
+      "No, it depends on their own abilities.",
+      "Yes, parental involvement is crucial.",
+      "Yes, children learn best through peer interactions.",
+      "Yes, it is entirely reliant on teachers.",
+      "No, but environment plays a significant role."
+    ]
+  },
+  {
+    "id": 169,
+    "video_file": "video_169.mp4",
+    "question": "如果他们的关系不那么融洽的话会发生什么？",
+    "options": [
+      "他们会完全避开对方。",
+      "以后彼此说话都会觉得尴尬。",
+      "他们会更频繁地争吵。",
+      "他们会更加开放地沟通。",
+      "他们会成为更亲密的朋友。"
+    ],
+    "question_en": "What would happen if their relationship weren't so harmonious?",
+    "options_en": [
+      "They would avoid each other completely.",
+      "They would feel awkward talking to each other in the future.",
+      "They would argue more frequently.",
+      "They would communicate more openly.",
+      "They would become closer friends."
+    ]
+  },
+  {
+    "id": 170,
+    "video_file": "video_170.mp4",
+    "question": "您认为视频中的事件是真实的吗？",
+    "options": [
+      "这些视频通常是准确的，但有时为了效果而夸大其词。",
+      "有些视频描述了真实情况，而另一些则纯粹是虚构的。",
+      "这些视频通常经过编辑以创造更具戏剧性的叙述。",
+      "这些视频大多是为了博取眼球而有剧本的表演，并不可信。",
+      "其中许多视频都是基于真实事件，应该认真对待。"
+    ],
+    "question_en": "Do you think the events in videos like this are real?",
+    "options_en": [
+      "These videos are usually accurate but sometimes exaggerate for effect.",
+      "Some videos depict real situations, while others are purely fictional.",
+      "These videos are often edited to create a more dramatic narrative.",
+      "Most of these videos are scripted performances aimed at gaining views and are not credible.",
+      "Many of these videos are based on real events and should be taken seriously."
+    ]
+  },
+  {
+    "id": 171,
+    "video_file": "video_171.mp4",
+    "question": "更夸张的语气和表情会产生什么效果？",
+    "options": [
+      "这让人们更容易将自己的想法投射到她的处境上。",
+      "它使人们只关注表达而忽视内容。",
+      "它使观众感到困惑并使信息不清楚。",
+      "这让表演显得不太真实。",
+      "它增加了误解的可能性。"
+    ],
+    "question_en": "What effect would more exaggerated tone and expression have?",
+    "options_en": [
+      "It makes it easier for people to project their own thoughts onto her situation.",
+      "It causes people to focus solely on the expression and ignore the content.",
+      "It confuses the audience and makes the message unclear.",
+      "It makes the performance seem less genuine.",
+      "It increases the likelihood of misunderstandings."
+    ]
+  },
+  {
+    "id": 172,
+    "video_file": "video_172.mp4",
+    "question": "这个上演的视频有趣吗？",
+    "options": [
+      "这有点有趣。",
+      "它有一些有趣的时刻。",
+      "观看起来非常有趣。",
+      "无聊，没兴趣。",
+      "非常有趣。"
+    ],
+    "question_en": "Is this staged video interesting?",
+    "options_en": [
+      "It's mildly amusing.",
+      "It has some interesting moments.",
+      "It's very fun to watch.",
+      "Boring, not interesting.",
+      "It's quite entertaining."
+    ]
+  },
+  {
+    "id": 173,
+    "video_file": "video_173.mp4",
+    "question": "当被告知他可以处理吸烟投诉时，该男子的语气是什么？",
+    "options": [
+      "冷漠",
+      "兴奋的",
+      "生气的",
+      "不屑一顾",
+      "使困惑"
+    ],
+    "question_en": "What is the man's tone when informed that he can handle the smoking complaint?",
+    "options_en": [
+      "Indifferent",
+      "Excited",
+      "Angry",
+      "Dismissive",
+      "Confused"
+    ]
+  },
+  {
+    "id": 174,
+    "video_file": "video_174.mp4",
+    "question": "他们的兴奋行为可能是什么原因？",
+    "options": [
+      "他们正在观看一场激动人心的比赛。",
+      "他们刚刚收到好消息。",
+      "他们受到了教练的鼓励。",
+      "他们已经进行了大量的练习。",
+      "他们正在等待一个惊喜。"
+    ],
+    "question_en": "What might be the reason for their excited behavior?",
+    "options_en": [
+      "They were watching an exciting game.",
+      "They just received good news.",
+      "They have been encouraged by their coach.",
+      "They have had plenty of practice.",
+      "They are waiting for a surprise."
+    ]
+  },
+  {
+    "id": 175,
+    "video_file": "video_175.mp4",
+    "question": "会议结束后，灰衣女子会做什么？",
+    "options": [
+      "她将离开办公室回家。",
+      "她会休息一下，去喝咖啡。",
+      "她将立即参加另一次会议。",
+      "她将向她的主管发送一封电子邮件。",
+      "她将返回办公桌修改报告。"
+    ],
+    "question_en": "What will the woman in the gray clothes do after the meeting?",
+    "options_en": [
+      "She will leave the office to go home.",
+      "She will take a break and go for coffee.",
+      "She will attend another meeting immediately.",
+      "She will send an email to her supervisor.",
+      "She will return to her desk to revise the report."
+    ]
+  },
+  {
+    "id": 176,
+    "video_file": "video_176.mp4",
+    "question": "做饭的人的肢体语言表达了什么样的情感？",
+    "options": [
+      "幸福。",
+      "激动。",
+      "冷静。",
+      "困惑。",
+      "不耐烦。"
+    ],
+    "question_en": "What emotion does the body language of the person cooking indicate?",
+    "options_en": [
+      "Happiness.",
+      "Excitement.",
+      "Calmness.",
+      "Confusion.",
+      "Impatience."
+    ]
+  },
+  {
+    "id": 177,
+    "video_file": "video_177.mp4",
+    "question": "他们的关系会永远这样吗？",
+    "options": [
+      "是的，会的。",
+      "不，不会的。",
+      "随着时间的推移，情况可能会有所改善。",
+      "目前还不确定。",
+      "他们会渐行渐远。"
+    ],
+    "question_en": "Will their relationship stay this way forever?",
+    "options_en": [
+      "Yes, it will.",
+      "No, it won't.",
+      "It might improve over time.",
+      "It's uncertain at this point.",
+      "They will drift apart."
+    ]
+  },
+  {
+    "id": 178,
+    "video_file": "video_178.mp4",
+    "question": "中间那个人的裤子是什么颜色的？",
+    "options": [
+      "绿色的",
+      "蓝色的",
+      "黑色的",
+      "灰色的",
+      "红色的"
+    ],
+    "question_en": "What color are the pants of the person in the middle?",
+    "options_en": [
+      "Green",
+      "Blue",
+      "Black",
+      "Gray",
+      "Red"
+    ]
+  },
+  {
+    "id": 179,
+    "video_file": "video_179.mp4",
+    "question": "为什么我们在经过团队中的某人时要鞠躬打招呼？",
+    "options": [
+      "该人是客户。",
+      "此人是访客。",
+      "此人是团队成员。",
+      "此人是团队领导者。",
+      "路过的人就是评价者。"
+    ],
+    "question_en": "Why do we bow and greet when passing someone in the team?",
+    "options_en": [
+      "The person is a client.",
+      "The person is a visitor.",
+      "The person is a team member.",
+      "The person is a team leader.",
+      "The person passing by is the evaluator."
+    ]
+  },
+  {
+    "id": 180,
+    "video_file": "video_180.mp4",
+    "question": "视频最后的西装领带是什么颜色的？",
+    "options": [
+      "黄色配黑色圆点",
+      "黑色带银色图案",
+      "绿色配黄色格子",
+      "蓝色纯色",
+      "红色带白色条纹"
+    ],
+    "question_en": "What color is the tie of the suit at the end of the video?",
+    "options_en": [
+      "Yellow with black polka dots",
+      "Black with silver patterns",
+      "Green with yellow checks",
+      "Blue solid color",
+      "Red with white stripes"
+    ]
+  },
+  {
+    "id": 181,
+    "video_file": "video_181.mp4",
+    "question": "大多数男孩会对女老师产生浪漫的感情吗？",
+    "options": [
+      "很少有男孩会这么做。",
+      "所有男孩都这样。",
+      "大多数男孩没有。",
+      "只有部分男孩会这样。",
+      "大多数男孩都是这样。"
+    ],
+    "question_en": "Do most teenage boys develop romantic feelings for female teachers?",
+    "options_en": [
+      "Very few boys do.",
+      "All boys do.",
+      "Most boys do not.",
+      "Only some boys do.",
+      "Most boys do."
+    ]
+  },
+  {
+    "id": 182,
+    "video_file": "video_182.mp4",
+    "question": "这位先生今后会改变他的专制态度吗？",
+    "options": [
+      "这取决于外部环境。",
+      "不，他将保持不变。",
+      "是的，完全如此。",
+      "是的，在某种程度上。",
+      "他可能会变得更加专制。"
+    ],
+    "question_en": "Will this gentleman change his authoritarian attitude in the future?",
+    "options_en": [
+      "It depends on external circumstances.",
+      "No, he will remain the same.",
+      "Yes, completely.",
+      "Yes, to some extent.",
+      "He might become more authoritarian."
+    ]
+  },
+  {
+    "id": 183,
+    "video_file": "video_183.mp4",
+    "question": "如果他们的关系不是那么好的话，谈话会怎样呢？",
+    "options": [
+      "严肃的",
+      "无聊的",
+      "随意的",
+      "冲突",
+      "轻快"
+    ],
+    "question_en": "If their relationship weren't so good, how would the conversation be?",
+    "options_en": [
+      "Serious",
+      "Boring",
+      "Casual",
+      "Conflicting",
+      "Light-hearted"
+    ]
+  },
+  {
+    "id": 184,
+    "video_file": "video_184.mp4",
+    "question": "他们的关系将如何发展？",
+    "options": [
+      "他们会逐渐疏远。",
+      "丈夫知道后。",
+      "它将保持不变。",
+      "他们会变得更加亲近。",
+      "会有冲突。"
+    ],
+    "question_en": "How will their relationship evolve?",
+    "options_en": [
+      "They will grow apart.",
+      "After the husband finds out.",
+      "It will stay the same.",
+      "They will become closer.",
+      "There will be a conflict."
+    ]
+  },
+  {
+    "id": 185,
+    "video_file": "video_185.mp4",
+    "question": "当白背心女子在等待时为她按下电梯按钮而自己忘记按下后，女子有何反应？",
+    "options": [
+      "宽慰",
+      "漠不关心",
+      "感激",
+      "挫折",
+      "尴尬"
+    ],
+    "question_en": "What was the woman's reaction after the woman in the white vest pressed the elevator button for her while she was waiting and had forgotten to press it herself?",
+    "options_en": [
+      "Relief",
+      "Indifference",
+      "Gratitude",
+      "Frustration",
+      "Embarrassment"
+    ]
+  },
+  {
+    "id": 186,
+    "video_file": "video_186.mp4",
+    "question": "你喜欢吃西餐吗？",
+    "options": [
+      "我对此百感交集。",
+      "我更喜欢亚洲菜。",
+      "不，我不。",
+      "我喜欢尝试新菜式。",
+      "是的，我真的很喜欢它。"
+    ],
+    "question_en": "Do you like Western food?",
+    "options_en": [
+      "I have mixed feelings about it.",
+      "I prefer Asian cuisine.",
+      "No, I don't.",
+      "I love trying new dishes.",
+      "Yes, I really enjoy it."
+    ]
+  },
+  {
+    "id": 187,
+    "video_file": "video_187.mp4",
+    "question": "如果两个人互不相识会发生什么？",
+    "options": [
+      "他们可以立即开始对话。",
+      "他们的表情不会那么愉快。",
+      "他们很可能会互相忽视。",
+      "他们的肢体语言是开放和友好的。",
+      "他们可能会感到尴尬但很有礼貌。"
+    ],
+    "question_en": "What would happen if two people do not know each other?",
+    "options_en": [
+      "They could start a conversation instantly.",
+      "Their expressions would not be so cheerful.",
+      "They would likely ignore each other.",
+      "Their body language would be open and friendly.",
+      "They might feel awkward but polite."
+    ]
+  },
+  {
+    "id": 188,
+    "video_file": "video_188.mp4",
+    "question": "女人最后打他的动作表达了什么情感？",
+    "options": [
+      "挫折",
+      "悲伤",
+      "愤怒",
+      "害羞",
+      "喜悦"
+    ],
+    "question_en": "What emotion does the woman's final action of hitting him express?",
+    "options_en": [
+      "Frustration",
+      "Sadness",
+      "Anger",
+      "Shyness",
+      "Joy"
+    ]
+  },
+  {
+    "id": 189,
+    "video_file": "video_189.mp4",
+    "question": "如果你有类似女员工的员工，你该怎么办？",
+    "options": [
+      "给他们警告并监控他们的行为。",
+      "将他们重新分配到不同的部门。",
+      "安排一次会议来讨论这些问题。",
+      "直接解雇他们吧，太累了。",
+      "提供额外的培训和支持。"
+    ],
+    "question_en": "What should you do if you have an employee similar to a female staff member?",
+    "options_en": [
+      "Give them a warning and monitor their behavior.",
+      "Reassign them to a different department.",
+      "Schedule a meeting to discuss the issues.",
+      "Just fire them, it's exhausting.",
+      "Provide additional training and support."
+    ]
+  },
+  {
+    "id": 190,
+    "video_file": "video_190.mp4",
+    "question": "您喜欢过山车等游乐园设施吗？",
+    "options": [
+      "它们是我最喜欢的景点。",
+      "我喜欢看别人骑它们。",
+      "不，我不。",
+      "是的，我爱他们。",
+      "我觉得它们令人兴奋。"
+    ],
+    "question_en": "Do you like amusement park rides like roller coasters?",
+    "options_en": [
+      "They are my favorite attractions.",
+      "I enjoy watching others ride them.",
+      "No, I don't.",
+      "Yes, I love them.",
+      "I find them thrilling."
+    ]
+  },
+  {
+    "id": 191,
+    "video_file": "video_191.mp4",
+    "question": "兄妹俩的讨论如何反映他们父母的关系？",
+    "options": [
+      "他们经常争论。",
+      "他们互相躲避。",
+      "他们模仿他们的父母。",
+      "他们彼此深情。",
+      "他们漠不关心。"
+    ],
+    "question_en": "How does the sibling duo's discussion reflect their parents' relationship?",
+    "options_en": [
+      "They argue frequently.",
+      "They avoid each other.",
+      "They mimic their parents.",
+      "They are affectionate towards each other.",
+      "They are indifferent."
+    ]
+  },
+  {
+    "id": 192,
+    "video_file": "video_192.mp4",
+    "question": "为什么男孩躺在床上准备睡觉？",
+    "options": [
+      "因为他想看书。",
+      "因为他更喜欢一个人睡。",
+      "因为一天下来他已经很累了。",
+      "因为他在等女孩不耐烦了。",
+      "因为房间太冷了。"
+    ],
+    "question_en": "Why is the boy lying in bed and getting ready to sleep?",
+    "options_en": [
+      "Because he wants to read a book.",
+      "Because he prefers sleeping alone.",
+      "Because he is tired from the day.",
+      "Because he is waiting for the girl to get impatient.",
+      "Because the room is too cold."
+    ]
+  },
+  {
+    "id": 193,
+    "video_file": "video_193.mp4",
+    "question": "男人的行为是什么样的？",
+    "options": [
+      "不好",
+      "令人困惑",
+      "非常好",
+      "挑衅的",
+      "不一致"
+    ],
+    "question_en": "What is a man's behavior like?",
+    "options_en": [
+      "Not good",
+      "Confusing",
+      "Very good",
+      "Aggressive",
+      "Inconsistent"
+    ]
+  },
+  {
+    "id": 194,
+    "video_file": "video_194.mp4",
+    "question": "这家餐厅最畅销的商品是什么？顾客喜欢这本畅销书吗？",
+    "options": [
+      "餐厅最畅销的是烤鸭，但顾客不太喜欢。",
+      "最畅销的是意大利面，顾客觉得很好吃。",
+      "最畅销的是牛排，但顾客却无动于衷。",
+      "最畅销的是炒饭，深受顾客喜爱。",
+      "最畅销的是寿司，顾客们都很喜欢。"
+    ],
+    "question_en": "What is the best-selling item at this restaurant? Do customers enjoy this best-seller?",
+    "options_en": [
+      "The restaurant's best-seller is roast duck, but customers don't like it very much.",
+      "The best-selling item is pasta, and customers find it delicious.",
+      "The best-selling item is steak, but customers are indifferent.",
+      "The best-selling item is fried rice, and customers love it.",
+      "The best-selling item is sushi, and customers enjoy it a lot."
+    ]
+  },
+  {
+    "id": 195,
+    "video_file": "video_195.mp4",
+    "question": "老师的态度是怎样的？",
+    "options": [
+      "严格的",
+      "冷漠",
+      "持怀疑态度",
+      "病人",
+      "兴奋的"
+    ],
+    "question_en": "What is the teacher's attitude like?",
+    "options_en": [
+      "Strict",
+      "Indifferent",
+      "Skeptical",
+      "Patient",
+      "Excited"
+    ]
+  },
+  {
+    "id": 196,
+    "video_file": "video_196.mp4",
+    "question": "老板会考虑新员工的建议吗？",
+    "options": [
+      "老板会反省自己的。",
+      "老板将安排一次会议来讨论想法。",
+      "老板会立即执行新员工的想法。",
+      "老板会对建议进行反馈。",
+      "老板会忽略新员工的意见。"
+    ],
+    "question_en": "Will the boss consider the new employee's suggestions?",
+    "options_en": [
+      "The boss will reflect on himself.",
+      "The boss will schedule a meeting to discuss ideas.",
+      "The boss will implement the new employee's ideas immediately.",
+      "The boss will provide feedback on the suggestions.",
+      "The boss will ignore the new employee's input."
+    ]
+  },
+  {
+    "id": 197,
+    "video_file": "video_197.mp4",
+    "question": "女人为什么要跟老人说话？",
+    "options": [
+      "因为她正在努力帮助他解决问题。",
+      "因为她想从他的人生经历中学习。",
+      "因为她在个人问题上寻求他的建议。",
+      "因为他们正在讨论一件重要的家庭大事。",
+      "因为他对她的态度让她不舒服。"
+    ],
+    "question_en": "Why does the woman talk to the elderly man?",
+    "options_en": [
+      "Because she is trying to help him with a problem.",
+      "Because she wants to learn from his life experiences.",
+      "Because she seeks his advice on a personal issue.",
+      "Because they are discussing an important family matter.",
+      "Because his attitude towards her makes her uncomfortable."
+    ]
+  },
+  {
+    "id": 198,
+    "video_file": "video_198.mp4",
+    "question": "视频中的三人似乎是什么关系？",
+    "options": [
+      "三人看上去是兄妹。",
+      "这三个人很可能是熟人。",
+      "三人看起来就像是远房亲戚。",
+      "三人看上去是同事。",
+      "三人看上去是好朋友。"
+    ],
+    "question_en": "What seems to be the relationship between the three people in the video?",
+    "options_en": [
+      "The three people appear to be siblings.",
+      "The three people are likely acquaintances.",
+      "The three people look like distant relatives.",
+      "The three people seem to be colleagues.",
+      "The three people appear to be good friends."
+    ]
+  },
+  {
+    "id": 199,
+    "video_file": "video_199.mp4",
+    "question": "你会鼓励你周围的男孩参与这项运动吗？",
+    "options": [
+      "不，这对他们来说太危险了。",
+      "是的，但前提是他们表现出兴趣。",
+      "是的，这会让男孩更有男子气概。",
+      "不，我认为他们应该专注于学术。",
+      "是的，但这取决于他们的年龄。"
+    ],
+    "question_en": "Would you encourage the boys around you to engage in this sport?",
+    "options_en": [
+      "No, it's too dangerous for them.",
+      "Yes, but only if they show interest.",
+      "Yes, it will make the boys more masculine.",
+      "No, I think they should focus on academics instead.",
+      "Yes, but it depends on their age."
+    ]
+  }
+]
