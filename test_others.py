@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Qwen Video Model Evaluation with Parallel Processing
-使用Qwen模型并行测试200道视频问答题
+Frame-based Video Model Evaluation with Parallel Processing
+Parallel evaluation of 200 video Q&A questions using frame extraction
 """
 
 import os
@@ -14,41 +14,41 @@ from typing import List, Dict
 import time
 from tqdm import tqdm
 
-# ============ 配置 ============
-API_KEY = "sk-eYCTwG0C6tIvrQLXTvr1yl2ekbdt6ewDWEe0A8F42W8dMzs6"
-API_BASE = "https://api.bltcy.ai/v1"
+# ============ Configuration ============
+API_KEY = "YOUR_API_KEY_HERE"
+API_BASE = "https://api.example.com/v1"
 MODEL = "gpt-4o-mini-2024-07-18"
 
-# 视频配置
-NUM_FRAMES = 16  # 每个视频提取16帧
+# Video configuration
+NUM_FRAMES = 16  # Extract 16 frames per video
 VIDEO_BASE_PATH = "./videos/"
 
-# 并行配置
-NUM_WORKERS = 10  # 并行开20个线程
-BATCH_SIZE = 10   # 每个batch 10题
+# Parallel processing configuration
+NUM_WORKERS = 10  # Number of parallel threads
+BATCH_SIZE = 10   # Questions per batch
 
-# 输出配置
+# Output configuration
 OUTPUT_FILE = f"./{MODEL}_results.json"
 TEMP_FILE = f"./{MODEL}_results_temp.json"
-SAVE_INTERVAL = 5  # 每处理5个问题保存一次
+SAVE_INTERVAL = 5  # Save every 5 questions
 
 
-# ============ 视频处理函数 ============
+# ============ Video Processing Functions ============
 def extract_frames_from_video(video_path: str, num_frames: int = 16) -> List[str]:
     """
-    从视频中均匀提取指定数量的帧，并转换为base64编码
+    Extract evenly spaced frames from video and convert to base64
 
     Args:
-        video_path: 视频文件路径
-        num_frames: 要提取的帧数
+        video_path: Path to video file
+        num_frames: Number of frames to extract
 
     Returns:
-        base64编码的帧列表
+        List of base64-encoded frames
     """
     base64_frames = []
 
     if not os.path.exists(video_path):
-        print(f"⚠️  视频文件不存在: {video_path}")
+        print(f"Warning: Video file not found: {video_path}")
         return base64_frames
 
     video = cv2.VideoCapture(video_path)
@@ -56,10 +56,10 @@ def extract_frames_from_video(video_path: str, num_frames: int = 16) -> List[str
 
     if total_frames <= 0:
         video.release()
-        print(f"⚠️  无法读取视频帧: {video_path}")
+        print(f"Warning: Unable to read video frames: {video_path}")
         return base64_frames
 
-    # 计算采样索引
+    # Calculate sampling indices
     if total_frames <= num_frames:
         sample_indices = list(range(total_frames))
     else:
@@ -67,14 +67,14 @@ def extract_frames_from_video(video_path: str, num_frames: int = 16) -> List[str
         sample_indices = [int(step * i) for i in range(num_frames)]
         sample_indices[-1] = total_frames - 1
 
-    # 提取并编码帧
+    # Extract and encode frames
     for idx in sample_indices:
         video.set(cv2.CAP_PROP_POS_FRAMES, idx)
         success, frame = video.read()
         if not success:
             continue
 
-        # 压缩并编码
+        # Compress and encode
         _, buffer = cv2.imencode(".jpg", frame, [cv2.IMWRITE_JPEG_QUALITY, 85])
         base64_frame = base64.b64encode(buffer).decode("utf-8")
         base64_frames.append(base64_frame)
@@ -83,23 +83,23 @@ def extract_frames_from_video(video_path: str, num_frames: int = 16) -> List[str
     return base64_frames
 
 
-# ============ API调用函数 ============
-def call_qwen_api(question_data: Dict, frames: List[str]) -> Dict:
+# ============ API Call Functions ============
+def call_model_api(question_data: Dict, frames: List[str]) -> Dict:
     """
-    调用Qwen API进行视频问答
+    Call model API for video Q&A
 
     Args:
-        question_data: 问题数据（包含question, options等）
-        frames: 视频帧的base64编码列表
+        question_data: Question data (includes question, options, etc.)
+        frames: List of base64-encoded video frames
 
     Returns:
-        包含答案的字典
+        Dictionary containing the answer
     """
-    # 构建提示词
+    # Build prompt
     question = question_data["question"]
     options = question_data["options"]
 
-    # 格式化选项
+    # Format options
     options_text = "\n".join([f"{chr(65+i)}. {opt}" for i, opt in enumerate(options)])
 
     prompt = f"""Please watch the video and answer the following multiple-choice question.
@@ -119,10 +119,10 @@ Important:
 2. Keep your explanation concise and clear
 3. Strictly follow the format above"""
 
-    # 构建请求内容
+    # Build request content
     content = [{"type": "text", "text": prompt}]
 
-    # 添加视频帧
+    # Add video frames
     for frame_b64 in frames:
         content.append({
             "type": "image_url",
@@ -144,7 +144,7 @@ Important:
                 "content": content
             }
         ],
-        "temperature": 0.1  # 低温度使输出更稳定
+        "temperature": 0.1  # Low temperature for stable output
     }
 
     try:
@@ -167,35 +167,35 @@ Important:
             else:
                 return {
                     "success": False,
-                    "error": "响应格式异常",
+                    "error": "Invalid response format",
                     "response": ""
                 }
         else:
             error_msg = response.text
             return {
                 "success": False,
-                "error": f"API错误 {response.status_code}: {error_msg}",
+                "error": f"API error {response.status_code}: {error_msg}",
                 "response": ""
             }
 
     except Exception as e:
         return {
             "success": False,
-            "error": f"请求异常: {str(e)}",
+            "error": f"Request exception: {str(e)}",
             "response": ""
         }
 
 
-# ============ 解析模型输出 ============
+# ============ Parse Model Output ============
 def parse_model_output(response_text: str) -> Dict:
     """
-    解析模型输出，提取答案和理由
+    Parse model output to extract answer and explanation
 
     Args:
-        response_text: 模型的原始输出
+        response_text: Raw model output
 
     Returns:
-        包含answer和explanation的字典
+        Dictionary containing answer and explanation
     """
     lines = response_text.strip().split('\n')
     answer = None
@@ -203,16 +203,14 @@ def parse_model_output(response_text: str) -> Dict:
 
     for line in lines:
         line = line.strip()
-        # 支持中英文格式
-        if line.startswith('答案：') or line.startswith('答案:') or \
-           line.startswith('Answer:') or line.startswith('Answer：'):
-            answer = line.split('：', 1)[-1].split(':', 1)[-1].strip()
-            # 提取字母（A/B/C/D/E）
+        # Support both English and Chinese formats
+        if line.startswith('Answer:') or line.startswith('Answer:'):
+            answer = line.split(':', 1)[-1].strip()
+            # Extract letter (A/B/C/D/E)
             if answer and len(answer) > 0:
                 answer = answer[0].upper()
-        elif line.startswith('理由：') or line.startswith('理由:') or \
-             line.startswith('Explanation:') or line.startswith('Explanation：'):
-            explanation = line.split('：', 1)[-1].split(':', 1)[-1].strip()
+        elif line.startswith('Explanation:'):
+            explanation = line.split(':', 1)[-1].strip()
 
     return {
         "answer": answer,
@@ -220,20 +218,20 @@ def parse_model_output(response_text: str) -> Dict:
     }
 
 
-# ============ 处理单个问题 ============
+# ============ Process Single Question ============
 def process_single_question(question_data: Dict) -> Dict:
     """
-    处理单个问题：提取视频帧 -> 调用API -> 解析结果
+    Process single question: extract frames -> call API -> parse result
 
     Args:
-        question_data: 问题数据
+        question_data: Question data
 
     Returns:
-        结果字典
+        Result dictionary
     """
     start_time = time.time()
 
-    # 构建视频路径
+    # Build video path
     video_file = question_data["video_file"]
     video_path = os.path.join(VIDEO_BASE_PATH, video_file)
 
@@ -241,8 +239,6 @@ def process_single_question(question_data: Dict) -> Dict:
         "question_id": question_data["id"],
         "question": question_data["question"],
         "video_file": video_file,
-        "correct_answer_index": question_data["correct_answer_index"],
-        "correct_answer": question_data["correct_answer"],
         "model_answer": None,
         "model_answer_index": None,
         "model_explanation": None,
@@ -253,64 +249,60 @@ def process_single_question(question_data: Dict) -> Dict:
     }
 
     try:
-        # 1. 提取视频帧
+        # 1. Extract video frames
         frames = extract_frames_from_video(video_path, NUM_FRAMES)
 
         if len(frames) == 0:
-            result["error"] = "无法提取视频帧"
+            result["error"] = "Failed to extract video frames"
             return result
 
-        # 2. 调用API
-        api_result = call_qwen_api(question_data, frames)
+        # 2. Call API
+        api_result = call_model_api(question_data, frames)
 
         if not api_result["success"]:
             result["error"] = api_result["error"]
             return result
 
-        # 3. 解析输出
+        # 3. Parse output
         parsed = parse_model_output(api_result["response"])
         result["model_answer"] = parsed["answer"]
         result["model_explanation"] = parsed["explanation"]
         result["raw_response"] = api_result["response"]
 
-        # 4. 转换答案为索引
+        # 4. Convert answer to index
         if parsed["answer"] and parsed["answer"] in "ABCDE":
             result["model_answer_index"] = ord(parsed["answer"]) - ord('A')
-            result["is_correct"] = (result["model_answer_index"] == question_data["correct_answer_index"])
 
         result["success"] = True
 
     except Exception as e:
-        result["error"] = f"处理异常: {str(e)}"
+        result["error"] = f"Processing exception: {str(e)}"
 
     result["processing_time"] = time.time() - start_time
     return result
 
 
-# ============ 保存进度 ============
+# ============ Save Progress ============
 def save_progress(results: List[Dict], is_final: bool = False):
     """
-    保存当前进度到临时文件或最终文件
+    Save current progress to temporary or final file
 
     Args:
-        results: 当前结果列表
-        is_final: 是否为最终保存
+        results: Current results list
+        is_final: Whether this is the final save
     """
     output_file = OUTPUT_FILE if is_final else TEMP_FILE
 
-    # 按question_id排序
+    # Sort by question_id
     sorted_results = sorted(results, key=lambda x: x["question_id"])
 
-    # 计算统计信息
+    # Calculate statistics
     success_count = sum(1 for r in sorted_results if r["success"])
-    correct_count = sum(1 for r in sorted_results if r["is_correct"])
 
     output_data = {
         "metadata": {
             "total_questions": len(sorted_results),
             "success_count": success_count,
-            "correct_count": correct_count,
-            "accuracy": correct_count / success_count * 100 if success_count > 0 else 0,
             "model": MODEL,
             "num_frames": NUM_FRAMES,
             "num_workers": NUM_WORKERS,
@@ -323,17 +315,17 @@ def save_progress(results: List[Dict], is_final: bool = False):
         json.dump(output_data, f, indent=2, ensure_ascii=False)
 
 
-# ============ 加载已有进度 ============
+# ============ Load Existing Results ============
 def load_existing_results() -> Dict[int, Dict]:
     """
-    加载已有的结果（从临时文件或最终文件）
+    Load existing results from temporary or final file
 
     Returns:
-        字典 {question_id: result}
+        Dictionary {question_id: result}
     """
     existing_results = {}
 
-    # 优先从临时文件加载
+    # Try loading from temporary file first
     load_file = TEMP_FILE if os.path.exists(TEMP_FILE) else OUTPUT_FILE
 
     if os.path.exists(load_file):
@@ -341,62 +333,62 @@ def load_existing_results() -> Dict[int, Dict]:
             with open(load_file, 'r', encoding='utf-8') as f:
                 data = json.load(f)
                 for result in data.get("results", []):
-                    # 只加载成功的结果
+                    # Only load successful results
                     if result.get("success", False):
                         existing_results[result["question_id"]] = result
 
             if existing_results:
-                print(f"✓ 从 {load_file} 加载了 {len(existing_results)} 个已完成的问题")
+                print(f"Loaded {len(existing_results)} completed questions from {load_file}")
         except Exception as e:
-            print(f"⚠️  加载现有结果失败: {e}")
+            print(f"Warning: Failed to load existing results: {e}")
 
     return existing_results
 
 
-# ============ 批量处理 ============
+# ============ Batch Processing ============
 def process_questions_parallel(questions: List[Dict], num_workers: int = 20) -> List[Dict]:
     """
-    并行处理所有问题（支持断点续传）
+    Process all questions in parallel (supports resume)
 
     Args:
-        questions: 问题列表
-        num_workers: 并行线程数
+        questions: List of questions
+        num_workers: Number of parallel threads
 
     Returns:
-        结果列表
+        Results list
     """
-    # 加载已有结果
+    # Load existing results
     existing_results = load_existing_results()
 
-    # 过滤出需要处理的问题
+    # Filter questions to process
     questions_to_process = [
         q for q in questions
         if q["id"] not in existing_results
     ]
 
-    # 如果有已完成的问题，显示信息
+    # Display info if there are completed questions
     if existing_results:
-        print(f"📋 已完成: {len(existing_results)} 题")
-        print(f"🔄 待处理: {len(questions_to_process)} 题")
+        print(f"Completed: {len(existing_results)} questions")
+        print(f"To process: {len(questions_to_process)} questions")
 
-    # 结果列表（包含已有结果和新结果）
+    # Results list (including existing and new results)
     all_results = list(existing_results.values())
     results_lock = __import__('threading').Lock()
     completed_count = len(existing_results)
 
     if not questions_to_process:
-        print("✅ 所有问题已完成！")
+        print("All questions completed!")
         return all_results
 
     with ThreadPoolExecutor(max_workers=num_workers) as executor:
-        # 提交所有任务
+        # Submit all tasks
         future_to_idx = {
             executor.submit(process_single_question, q): idx
             for idx, q in enumerate(questions_to_process)
         }
 
-        # 使用进度条
-        with tqdm(total=len(questions_to_process), desc="处理问题") as pbar:
+        # Use progress bar
+        with tqdm(total=len(questions_to_process), desc="Processing questions") as pbar:
             for future in as_completed(future_to_idx):
                 idx = future_to_idx[future]
                 try:
@@ -406,96 +398,90 @@ def process_questions_parallel(questions: List[Dict], num_workers: int = 20) -> 
                         all_results.append(result)
                         completed_count += 1
 
-                        # 定期保存
+                        # Save periodically
                         if completed_count % SAVE_INTERVAL == 0:
                             save_progress(all_results, is_final=False)
-                            pbar.set_postfix_str(f"💾 已保存 {completed_count} 题")
+                            pbar.set_postfix_str(f"Saved {completed_count} questions")
 
                     pbar.update(1)
 
-                    # 显示进度信息
+                    # Display progress info
                     if result["success"]:
-                        status = "✓" if result["is_correct"] else "✗"
+                        status = "✓" if result.get("is_correct", False) else "✗"
                         pbar.set_postfix_str(
                             f"ID={result['question_id']} {status}"
                         )
                 except Exception as e:
-                    print(f"\n处理问题 {idx} 时发生异常: {e}")
+                    print(f"\nException processing question {idx}: {e}")
                     pbar.update(1)
 
-    # 最后保存一次
+    # Save one last time
     save_progress(all_results, is_final=False)
 
-    # 按照原始顺序排序
+    # Sort by original order
     all_results.sort(key=lambda x: x["question_id"])
     return all_results
 
 
-# ============ 主函数 ============
+# ============ Main Function ============
 def main():
     print("=" * 70)
-    print("Qwen Video Model Evaluation - Parallel Processing")
+    print("Frame-based Video Model Evaluation - Parallel Processing")
     print("=" * 70)
 
-    # 1. 加载问题
-    questions_file = "./questions_en.json"
-    print(f"\n📖 加载问题文件: {questions_file}")
+    # 1. Load questions
+    questions_file = "./data/questions.json"
+    print(f"\nLoading questions file: {questions_file}")
 
     with open(questions_file, 'r', encoding='utf-8') as f:
         questions = json.load(f)
 
-    print(f"✓ 成功加载 {len(questions)} 道问题")
+    print(f"Successfully loaded {len(questions)} questions")
 
-    # 2. 并行处理
-    print(f"\n🚀 开始并行处理 (线程数: {NUM_WORKERS})")
-    print(f"   - 每个视频提取 {NUM_FRAMES} 帧")
-    print(f"   - 使用模型: {MODEL}")
+    # 2. Parallel processing
+    print(f"\nStarting parallel processing (threads: {NUM_WORKERS})")
+    print(f"   - Extracting {NUM_FRAMES} frames per video")
+    print(f"   - Using model: {MODEL}")
     print()
 
     start_time = time.time()
     results = process_questions_parallel(questions, num_workers=NUM_WORKERS)
     total_time = time.time() - start_time
 
-    # 3. 统计结果
+    # 3. Statistics
     print("\n" + "=" * 70)
-    print("📊 评估结果统计")
+    print("Evaluation Results Statistics")
     print("=" * 70)
 
     success_count = sum(1 for r in results if r["success"])
-    correct_count = sum(1 for r in results if r["is_correct"])
 
-    print(f"总问题数:      {len(results)}")
-    print(f"成功处理:      {success_count} ({success_count/len(results)*100:.1f}%)")
-    print(f"回答正确:      {correct_count} ({correct_count/len(results)*100:.1f}%)")
+    print(f"Total questions:       {len(results)}")
+    print(f"Successfully processed: {success_count} ({success_count/len(results)*100:.1f}%)")
 
-    if success_count > 0:
-        accuracy = correct_count / success_count * 100
-        print(f"准确率:        {accuracy:.2f}%")
+    print(f"\nTotal time:            {total_time:.1f} seconds")
+    print(f"Average per question:  {total_time/len(results):.1f} seconds")
 
-    print(f"\n总耗时:        {total_time:.1f} 秒")
-    print(f"平均每题:      {total_time/len(results):.1f} 秒")
-
-    # 4. 保存最终结果
-    print(f"\n💾 保存最终结果到: {OUTPUT_FILE}")
+    # 4. Save final results
+    print(f"\nSaving final results to: {OUTPUT_FILE}")
 
     save_progress(results, is_final=True)
 
-    print(f"✓ 结果已保存")
+    print(f"Results saved")
 
-    # 清理临时文件
+    # Clean up temporary file
     if os.path.exists(TEMP_FILE):
         os.remove(TEMP_FILE)
-        print(f"✓ 已清理临时文件")
+        print(f"Temporary file cleaned up")
 
-    # 5. 显示部分错误案例
+    # 5. Display some error cases
     failed_results = [r for r in results if not r["success"]]
     if failed_results:
-        print(f"\n⚠️  失败案例 ({len(failed_results)} 个):")
-        for r in failed_results[:5]:  # 只显示前5个
-            print(f"   - 问题ID {r['question_id']}: {r['error']}")
+        print(f"\nFailed cases ({len(failed_results)} total):")
+        for r in failed_results[:5]:  # Show first 5
+            print(f"   - Question ID {r['question_id']}: {r['error']}")
 
     print("\n" + "=" * 70)
-    print("✅ 评估完成！")
+    print("Evaluation complete!")
     print("=" * 70)
 
 

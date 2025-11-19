@@ -1,6 +1,6 @@
-# Human Evaluation Benchmark - Setup Instructions
+# SIV-Bench-Hard
 
-This directory contains the code for evaluating video understanding models on social relation reasoning tasks.
+This directory contains the code for evaluating video understanding models on SIV-Bench-Hard.
 
 ## Configuration
 

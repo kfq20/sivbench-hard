@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Gemini Video Model Evaluation with Parallel Processing
-使用Gemini模型并行测试200道视频问答题
+Parallel evaluation of 200 video Q&A questions using Gemini
 """
 
 import os
@@ -12,55 +12,51 @@ from typing import List, Dict
 from tqdm import tqdm
 from google import genai
 
-# ============ 配置 ============
-API_KEY = "YOUR_GEMINI_API_KEY_HERE"  # 单个API key
+API_KEY = "YOUR_GEMINI_API_KEY_HERE"  # totalAPI key
 
 MODEL = "gemini-3-pro-preview"  # or "gemini-2.5-pro-preview-03-25"
 VIDEO_BASE_PATH = "./videos/"
 
-# 并行配置
-NUM_WORKERS = 10  # Gemini并发限制较低，使用3个线程
+# Parallel processing configuration
+NUM_WORKERS = 10  # Gemini，3total
 MAX_RETRIES = 5
 RETRY_DELAY = 2  # seconds
 
-# 输出配置
+# Output configuration
 OUTPUT_FILE = f"./{MODEL}_results.json"
 TEMP_FILE = f"./{MODEL}_results_temp.json"
-SAVE_INTERVAL = 5  # 每处理5个问题保存一次
+SAVE_INTERVAL = 5  # 5totalquestions
 
 
-# ============ 创建全局客户端 ============
 client = genai.Client(api_key=API_KEY)
 
 
-# ============ API调用函数 ============
 def call_gemini_api(question_data: Dict) -> Dict:
     """
-    调用Gemini API进行视频问答（直接上传视频文件）
+    Call Gemini API for video Q&A (direct video upload)
 
     Args:
-        question_data: 问题数据（包含question, options等）
+        question_data: questions（question, options）
 
     Returns:
-        包含答案的字典
     """
 
-    # 构建视频路径
+    # Build video path
     video_file = question_data["video_file"]
     video_path = os.path.join(VIDEO_BASE_PATH, video_file)
 
     if not os.path.exists(video_path):
         return {
             "success": False,
-            "error": f"视频文件不存在: {video_path}",
+            "error": f"Video file not found: {video_path}",
             "response": ""
         }
 
-    # 构建提示词（与qwen完全相同的格式）
+    # Build prompt (same format as qwen)
     question = question_data["question"]
     options = question_data["options"]
 
-    # 格式化选项
+    # Format options
     options_text = "\n".join([f"{chr(65+i)}. {opt}" for i, opt in enumerate(options)])
 
     prompt = f"""Please watch the video and answer the following multiple-choice question.
@@ -81,12 +77,12 @@ Important:
 3. Strictly follow the format above"""
 
     try:
-        # 1. 上传视频文件
+        # 1. Upload video file
         for attempt in range(MAX_RETRIES):
             try:
                 video_file_obj = client.files.upload(file=video_path)
 
-                # 等待视频处理完成
+                # Wait for video processing
                 while video_file_obj.state.name == "PROCESSING":
                     time.sleep(1)
                     video_file_obj = client.files.get(name=video_file_obj.name)
@@ -94,7 +90,7 @@ Important:
                 if video_file_obj.state.name == "FAILED":
                     return {
                         "success": False,
-                        "error": "视频上传失败",
+                        "error": "Video upload failed",
                         "response": ""
                     }
                 break
@@ -105,11 +101,11 @@ Important:
                 else:
                     return {
                         "success": False,
-                        "error": f"视频上传失败: {str(e)}",
+                        "error": f"Video upload failed: {str(e)}",
                         "response": ""
                     }
 
-        # 2. 调用API生成回答
+        # 2. Call API to generate response
         for attempt in range(MAX_RETRIES):
             try:
                 response = client.models.generate_content(
@@ -120,7 +116,7 @@ Important:
                 return {
                     "success": True,
                     "response": response.text,
-                    "usage": {}  # Gemini API不直接返回usage信息
+                    "usage": {}  # Gemini APIusage
                 }
 
             except Exception as e:
@@ -129,28 +125,27 @@ Important:
                 else:
                     return {
                         "success": False,
-                        "error": f"API调用失败: {str(e)}",
+                        "error": f"API call failed: {str(e)}",
                         "response": ""
                     }
 
     except Exception as e:
         return {
             "success": False,
-            "error": f"请求异常: {str(e)}",
+            "error": f"Request exception: {str(e)}",
             "response": ""
         }
 
 
-# ============ 解析模型输出 ============
 def parse_model_output(response_text: str) -> Dict:
     """
-    解析模型输出，提取答案和理由（与qwen完全相同的解析逻辑）
+    Parse model output to extract answer and explanation
 
     Args:
-        response_text: 模型的原始输出
+        response_text: 
 
     Returns:
-        包含answer和explanation的字典
+        answerexplanation
     """
     lines = response_text.strip().split('\n')
     answer = None
@@ -158,14 +153,14 @@ def parse_model_output(response_text: str) -> Dict:
 
     for line in lines:
         line = line.strip()
-        # 支持中英文格式
-        if line.startswith('答案：') or line.startswith('答案:') or \
+        # Support both English and Chinese formats
+        if line.startswith('：') or line.startswith(':') or \
            line.startswith('Answer:') or line.startswith('Answer：'):
             answer = line.split('：', 1)[-1].split(':', 1)[-1].strip()
-            # 提取字母（A/B/C/D/E）
+            # Extract letter (A/B/C/D/E)
             if answer and len(answer) > 0:
                 answer = answer[0].upper()
-        elif line.startswith('理由：') or line.startswith('理由:') or \
+        elif line.startswith('：') or line.startswith(':') or \
              line.startswith('Explanation:') or line.startswith('Explanation：'):
             explanation = line.split('：', 1)[-1].split(':', 1)[-1].strip()
 
@@ -175,16 +170,14 @@ def parse_model_output(response_text: str) -> Dict:
     }
 
 
-# ============ 处理单个问题 ============
 def process_single_question(question_data: Dict) -> Dict:
     """
-    处理单个问题：上传视频 -> 调用API -> 解析结果
+    Process single question: upload video -> call API -> parse result
 
     Args:
-        question_data: 问题数据
+        question_data: questions
 
     Returns:
-        结果字典
     """
     start_time = time.time()
 
@@ -204,20 +197,17 @@ def process_single_question(question_data: Dict) -> Dict:
     }
 
     try:
-        # 1. 调用API
         api_result = call_gemini_api(question_data)
 
         if not api_result["success"]:
             result["error"] = api_result["error"]
             return result
 
-        # 2. 解析输出
         parsed = parse_model_output(api_result["response"])
         result["model_answer"] = parsed["answer"]
         result["model_explanation"] = parsed["explanation"]
         result["raw_response"] = api_result["response"]
 
-        # 3. 转换答案为索引
         if parsed["answer"] and parsed["answer"] in "ABCDE":
             result["model_answer_index"] = ord(parsed["answer"]) - ord('A')
             result["is_correct"] = (result["model_answer_index"] == question_data["correct_answer_index"])
@@ -225,27 +215,26 @@ def process_single_question(question_data: Dict) -> Dict:
         result["success"] = True
 
     except Exception as e:
-        result["error"] = f"处理异常: {str(e)}"
+        result["error"] = f": {str(e)}"
 
     result["processing_time"] = time.time() - start_time
     return result
 
 
-# ============ 保存进度 ============
 def save_progress(results: List[Dict], is_final: bool = False):
     """
-    保存当前进度到临时文件或最终文件
+    Save current progress to temporary or final file
 
     Args:
-        results: 当前结果列表
-        is_final: 是否为最终保存
+        results: Results list
+        is_final: 
     """
     output_file = OUTPUT_FILE if is_final else TEMP_FILE
 
-    # 按question_id排序
+    # Sort by question_id
     sorted_results = sorted(results, key=lambda x: x["question_id"])
 
-    # 计算统计信息
+    # Calculate statistics
     success_count = sum(1 for r in sorted_results if r["success"])
     correct_count = sum(1 for r in sorted_results if r["is_correct"])
 
@@ -266,17 +255,16 @@ def save_progress(results: List[Dict], is_final: bool = False):
         json.dump(output_data, f, indent=2, ensure_ascii=False)
 
 
-# ============ 加载已有进度 ============
 def load_existing_results() -> Dict[int, Dict]:
     """
-    加载已有的结果（从临时文件或最终文件）
+    Load existing results from temporary or final file
 
     Returns:
-        字典 {question_id: result}
+        Dictionary {question_id: result}
     """
     existing_results = {}
 
-    # 优先从临时文件加载
+    # Try loading from temporary file first
     load_file = TEMP_FILE if os.path.exists(TEMP_FILE) else OUTPUT_FILE
 
     if os.path.exists(load_file):
@@ -284,62 +272,60 @@ def load_existing_results() -> Dict[int, Dict]:
             with open(load_file, 'r', encoding='utf-8') as f:
                 data = json.load(f)
                 for result in data.get("results", []):
-                    # 只加载成功的结果
+                    # Only load successful results
                     if result.get("success", False):
                         existing_results[result["question_id"]] = result
 
             if existing_results:
-                print(f"✓ 从 {load_file} 加载了 {len(existing_results)} 个已完成的问题")
+                print(f"✓  {load_file}  {len(existing_results)} totalCompletedquestions")
         except Exception as e:
-            print(f"⚠️  加载现有结果失败: {e}")
+            print(f"⚠️  Failed to load existing results: {e}")
 
     return existing_results
 
 
-# ============ 批量处理 ============
 def process_questions_parallel(questions: List[Dict], num_workers: int = 3) -> List[Dict]:
     """
-    并行处理所有问题（使用单个API key，支持断点续传）
+    Process all questions in parallel (supports resume)
 
     Args:
-        questions: 问题列表
-        num_workers: 并行线程数
+        questions: List of questions
+        num_workers: Number of parallel threads
 
     Returns:
-        结果列表
+        Results list
     """
-    # 加载已有结果
+    # Load existing results
     existing_results = load_existing_results()
 
-    # 过滤出需要处理的问题
+    # Filter questions to process
     questions_to_process = [
         q for q in questions
         if q["id"] not in existing_results
     ]
 
-    # 如果有已完成的问题，显示信息
+    # Display info if there are completed questions
     if existing_results:
-        print(f"📋 已完成: {len(existing_results)} 题")
-        print(f"🔄 待处理: {len(questions_to_process)} 题")
+        print(f"📋 Completed: {len(existing_results)} questions")
+        print(f"🔄 To process: {len(questions_to_process)} questions")
 
-    # 结果列表（包含已有结果和新结果）
     all_results = list(existing_results.values())
     results_lock = __import__('threading').Lock()
     completed_count = len(existing_results)
 
     if not questions_to_process:
-        print("✅ 所有问题已完成！")
+        print("✅ questionsCompleted！")
         return all_results
 
     with ThreadPoolExecutor(max_workers=num_workers) as executor:
-        # 提交所有任务
+        # Submit all tasks
         future_to_idx = {
             executor.submit(process_single_question, q): idx
             for idx, q in enumerate(questions_to_process)
         }
 
-        # 使用进度条
-        with tqdm(total=len(questions_to_process), desc="处理问题") as pbar:
+        # Use progress bar
+        with tqdm(total=len(questions_to_process), desc="questions") as pbar:
             for future in as_completed(future_to_idx):
                 idx = future_to_idx[future]
                 try:
@@ -349,96 +335,95 @@ def process_questions_parallel(questions: List[Dict], num_workers: int = 3) -> L
                         all_results.append(result)
                         completed_count += 1
 
-                        # 定期保存
+                        # Save periodically
                         if completed_count % SAVE_INTERVAL == 0:
                             save_progress(all_results, is_final=False)
-                            pbar.set_postfix_str(f"💾 已保存 {completed_count} 题")
+                            pbar.set_postfix_str(f"💾 Saved {completed_count} questions")
 
                     pbar.update(1)
 
-                    # 显示进度信息
+                    # Display progress info
                     if result["success"]:
                         status = "✓" if result["is_correct"] else "✗"
                         pbar.set_postfix_str(
                             f"ID={result['question_id']} {status}"
                         )
                 except Exception as e:
-                    print(f"\n处理问题 {idx} 时发生异常: {e}")
+                    print(f"\nquestions {idx} : {e}")
                     pbar.update(1)
 
-    # 最后保存一次
+    # Save one last time
     save_progress(all_results, is_final=False)
 
-    # 按照原始顺序排序
+    # Sort by original order
     all_results.sort(key=lambda x: x["question_id"])
     return all_results
 
 
-# ============ 主函数 ============
 def main():
     print("=" * 70)
     print("Gemini Video Model Evaluation - Parallel Processing")
     print("=" * 70)
 
-    # 1. 加载问题
+    # 1. Load questions
     questions_file = "./questions_en.json"
-    print(f"\n📖 加载问题文件: {questions_file}")
+    print(f"\n📖 Load questions: {questions_file}")
 
     with open(questions_file, 'r', encoding='utf-8') as f:
         questions = json.load(f)
 
-    print(f"✓ 成功加载 {len(questions)} 道问题")
+    print(f"✓  {len(questions)} questions")
 
-    # 2. 并行处理
-    print(f"\n🚀 开始并行处理 (线程数: {NUM_WORKERS})")
-    print(f"   - Gemini直接处理完整视频")
-    print(f"   - 使用模型: {MODEL}")
+    # 2. Parallel processing
+    print(f"\n🚀 Parallel processing (threads: {NUM_WORKERS})")
+    print(f"   - Gemini processes complete videos directly")
+    print(f"   - Using model: {MODEL}")
     print()
 
     start_time = time.time()
     results = process_questions_parallel(questions, num_workers=NUM_WORKERS)
     total_time = time.time() - start_time
 
-    # 3. 统计结果
+    # 3. Statistics
     print("\n" + "=" * 70)
-    print("📊 评估结果统计")
+    print("📊 Evaluation Results Statistics")
     print("=" * 70)
 
     success_count = sum(1 for r in results if r["success"])
     correct_count = sum(1 for r in results if r["is_correct"])
 
-    print(f"总问题数:      {len(results)}")
-    print(f"成功处理:      {success_count} ({success_count/len(results)*100:.1f}%)")
-    print(f"回答正确:      {correct_count} ({correct_count/len(results)*100:.1f}%)")
+    print(f"questions:      {len(results)}")
+    print(f"Successfully processed:      {success_count} ({success_count/len(results)*100:.1f}%)")
+    print(f"Correct answers:      {correct_count} ({correct_count/len(results)*100:.1f}%)")
 
     if success_count > 0:
         accuracy = correct_count / success_count * 100
-        print(f"准确率:        {accuracy:.2f}%")
+        print(f"Accuracy:        {accuracy:.2f}%")
 
-    print(f"\n总耗时:        {total_time:.1f} 秒")
-    print(f"平均每题:      {total_time/len(results):.1f} 秒")
+    print(f"\nTotal time:        {total_time:.1f} seconds")
+    print(f"questions:      {total_time/len(results):.1f} seconds")
 
-    # 4. 保存最终结果
-    print(f"\n💾 保存最终结果到: {OUTPUT_FILE}")
+    # 4. Save final results
+    print(f"\n💾 Save final results: {OUTPUT_FILE}")
 
     save_progress(results, is_final=True)
 
-    print(f"✓ 结果已保存")
+    print(f"✓ Saved")
 
-    # 清理临时文件
+    # Clean up temporary file
     if os.path.exists(TEMP_FILE):
         os.remove(TEMP_FILE)
-        print(f"✓ 已清理临时文件")
+        print(f"✓ Clean up temporary file")
 
-    # 5. 显示部分错误案例
+    # 5. Display some error cases
     failed_results = [r for r in results if not r["success"]]
     if failed_results:
-        print(f"\n⚠️  失败案例 ({len(failed_results)} 个):")
-        for r in failed_results[:5]:  # 只显示前5个
-            print(f"   - 问题ID {r['question_id']}: {r['error']}")
+        print(f"\n⚠️  Failed cases ({len(failed_results)} total):")
+        for r in failed_results[:5]:  # Show first 5
+            print(f"   - questionsID {r['question_id']}: {r['error']}")
 
     print("\n" + "=" * 70)
-    print("✅ 评估完成！")
+    print("✅ Evaluation complete!")
     print("=" * 70)
 
 

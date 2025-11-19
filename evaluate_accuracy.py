@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-使用人类标注结果作为 Ground Truth 来评估模型的准确率
+ Ground Truth Accuracy
 """
 
 import json
@@ -8,14 +8,13 @@ import argparse
 import os
 from typing import Dict, List
 
-# 默认文件路径
+# Default file paths
 DEFAULT_HUMAN_ANSWERS_FILE = "./data/human_gt.json"
 DEFAULT_MODEL_RESULTS_FILE = "./gemini_results.json"
 DEFAULT_OUTPUT_DIR = "./model_results"
 
 
 def load_data(human_file: str, model_file: str):
-    """加载人类答案和模型结果"""
     with open(human_file, 'r', encoding='utf-8') as f:
         human_data = json.load(f)
 
@@ -27,13 +26,13 @@ def load_data(human_file: str, model_file: str):
 
 def build_human_gt_dict(human_data: Dict) -> Dict[int, int]:
     """
-    构建人类答案字典：question_id -> selected_answer_index
+    ：question_id -> selected_answer_index
 
     Args:
-        human_data: 人类标注数据
+        human_data: 
 
     Returns:
-        字典，key为question_id，value为人类选择的答案索引
+        ，keyquestion_id，value
     """
     human_gt = {}
     for answer in human_data["answers"]:
@@ -49,15 +48,14 @@ def build_human_gt_dict(human_data: Dict) -> Dict[int, int]:
 
 def evaluate_model_with_human_gt(model_results: List[Dict], human_gt: Dict[int, int], model_name: str = "Model") -> Dict:
     """
-    使用人类标注作为GT评估模型的准确率
+    GTAccuracy
 
     Args:
-        model_results: 模型的结果列表
-        human_gt: 人类标注的ground truth字典
-        model_name: 模型名称，用于显示
+        model_results: Results list
+        human_gt: ground truth
+        model_name: ，
 
     Returns:
-        评估结果字典
     """
     evaluated_results = []
     correct_count = 0
@@ -66,25 +64,20 @@ def evaluate_model_with_human_gt(model_results: List[Dict], human_gt: Dict[int, 
     for result in model_results:
         question_id = result["question_id"]
 
-        # 只评估人类已标注的问题
         if question_id not in human_gt:
             continue
 
         total_evaluated += 1
 
-        # 获取人类标注的正确答案
         human_answer_index = human_gt[question_id]
 
-        # 获取模型的答案
         model_answer_index = result.get("model_answer_index")
 
-        # 判断是否正确（与人类答案一致）
         is_correct = (model_answer_index == human_answer_index)
 
         if is_correct:
             correct_count += 1
 
-        # 构建评估结果
         evaluated_result = {
             "question_id": question_id,
             "video_file": result["video_file"],
@@ -101,7 +94,6 @@ def evaluate_model_with_human_gt(model_results: List[Dict], human_gt: Dict[int, 
 
         evaluated_results.append(evaluated_result)
 
-    # 计算准确率
     accuracy = (correct_count / total_evaluated * 100) if total_evaluated > 0 else 0
 
     return {
@@ -114,24 +106,19 @@ def evaluate_model_with_human_gt(model_results: List[Dict], human_gt: Dict[int, 
 
 
 def generate_detailed_report(evaluation: Dict):
-    """输出精简报告"""
     model_name = evaluation.get('model_name', 'Model')
     print(f"{model_name}: {evaluation['correct_count']}/{evaluation['total_evaluated']} ({evaluation['accuracy']:.2f}%)")
 
 def parse_arguments():
-    """解析命令行参数"""
     parser = argparse.ArgumentParser(
-        description='使用人类标注结果作为 Ground Truth 来评估模型的准确率',
+        description=' Ground Truth Accuracy',
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
-示例用法:
-  # 使用默认文件
+:
   python evaluate_qwen_vs_human.py
 
-  # 指定模型文件
   python evaluate_qwen_vs_human.py -m gemini_results.json -n Gemini
 
-  # 指定所有文件
   python evaluate_qwen_vs_human.py -h human1.json -m qwen_results.json -n Qwen -o output.json
         """
     )
@@ -140,40 +127,37 @@ def parse_arguments():
         '-m', '--model-file',
         type=str,
         default=DEFAULT_MODEL_RESULTS_FILE,
-        help=f'模型结果文件路径 (默认: {DEFAULT_MODEL_RESULTS_FILE})'
+        help=f' (: {DEFAULT_MODEL_RESULTS_FILE})'
     )
 
     parser.add_argument(
         '-H', '--human-file',
         type=str,
         default=DEFAULT_HUMAN_ANSWERS_FILE,
-        help=f'人类标注文件路径 (默认: {DEFAULT_HUMAN_ANSWERS_FILE})'
+        help=f' (: {DEFAULT_HUMAN_ANSWERS_FILE})'
     )
 
     parser.add_argument(
         '-n', '--model-name',
         type=str,
         default=None,
-        help='模型名称（用于报告显示，默认从文件名提取）'
+        help='（，）'
     )
 
     parser.add_argument(
         '-o', '--output-file',
         type=str,
         default=None,
-        help='输出文件路径（默认根据模型名称生成���'
+        help='（���'
     )
 
     return parser.parse_args()
 
 
 def extract_model_name_from_file(file_path: str) -> str:
-    """从文件路径中提取模型名称"""
     basename = os.path.basename(file_path)
-    # 移除 _results.json 后缀
     if basename.endswith('_results.json'):
         return basename[:-13].capitalize()
-    # 移除 .json 后缀
     elif basename.endswith('.json'):
         return basename[:-5].capitalize()
     return basename
@@ -211,7 +195,6 @@ def main():
         "evaluation_results": evaluation["evaluated_results"]
     }
 
-    # # 确保输出目录存在
     # os.makedirs(os.path.dirname(output_file), exist_ok=True)
 
     # with open(output_file, 'w', encoding='utf-8') as f:
